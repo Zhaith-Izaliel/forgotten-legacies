@@ -1,6 +1,6 @@
 {
   "type": "origins:modify_player_spawn",
   "dimension": "minecraft:the_end",
-  "biome": "minecraft:end_highlands",
+  "structure": "minecraft:end_city",
   "spawn_strategy": "center"
 }
