@@ -21,7 +21,7 @@
               gnumake
               ferium
               zip
-              jq
+              yq
               packwiz
             ];
           };

@@ -15,10 +15,17 @@ function zip-datapacks() {
     pushd "$i" || exit
     zip -r "$TMP_DIR/datapacks/${datapack_name}.zip" "."
     popd || exit
-    cp "$TMP_DIR/datapacks/$datapack_name.zip" "$BUILD_DIR"
+    cp "$TMP_DIR/datapacks/$datapack_name.zip" "$BUILD_DIR/kubejs/data"
   done
 
   rm -r "$TMP_DIR"
 }
 
-zip-datapacks
+function build-modpack() {
+  rm -rf "$BUILD_DIR"
+  mkdir -p "$BUILD_DIR"
+  cp -r -t "$BUILD_DIR" "$SRC_DIR/config" "$SRC_DIR/kubejs"
+  zip-datapacks
+}
+
+build-modpack

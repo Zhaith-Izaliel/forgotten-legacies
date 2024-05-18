@@ -39,6 +39,7 @@ function registerOriginsMeat(event) {
 
 function registerOriginsStrongArmsBlocks(event) {
   items = [
+    "minecraft:end_stone",
     "betterend:sandy_jadestone",
     "betterend:azure_jadestone",
     "betterend:virid_jadestone",
@@ -134,6 +135,7 @@ function registerOresTags(event) {
 ServerEvents.tags("item", (event) => {
   registerOresTags(event);
   registerOriginsMeat(event);
+  event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 
 ServerEvents.tags("block", (event) => {
