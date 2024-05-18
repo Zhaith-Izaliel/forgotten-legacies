@@ -21,6 +21,7 @@
               gnumake
               ferium
               zip
+              jq
             ];
           };
         };
