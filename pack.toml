@@ -1,0 +1,13 @@
+name = "Forgotten Legacies"
+author = "Zhaith Izaliel"
+version = "1.0.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "src/index.toml"
+hash-format = "sha256"
+hash = "01fd6afb45da2c9789909f90bb29f62cc3387f16aeea7276f7b37714ef866fdb"
+
+[versions]
+fabric = "0.15.11"
+minecraft = "1.20.1"
