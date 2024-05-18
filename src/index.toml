@@ -126,7 +126,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "a1b025c2d30f86cdb4f9d4dbc9398b50ff830d776ef8a345072c4ab6ecadc847"
+hash = "dcf7bd28eefb3a3bc729a8c25bc4b9767dbc5586fc5738273fbb04c381a8bfd5"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -354,11 +354,6 @@ metafile = true
 [[files]]
 file = "mods/emized-botany-pots.pw.toml"
 hash = "ca8bd3458c9c45df26d11c331c7f8dcd4846bed100520f797b91c824bfe482c8"
-metafile = true
-
-[[files]]
-file = "mods/enchanted-vertical-slabs.pw.toml"
-hash = "48f422e0435d5a3fc58a03fe9a35369719ad439bdcc6fb6b5c856ea1979eb2ad"
 metafile = true
 
 [[files]]

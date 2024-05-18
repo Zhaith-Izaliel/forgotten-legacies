@@ -20,6 +20,60 @@ function addMissingOresType(event, type, ores) {
   });
 }
 
+function allowOriginsStrongArms(event, items) {
+  items.forEach((item) => {
+    event.add("origins:natural_stone", item);
+  });
+}
+
+function defineOriginsMeat(event, items) {
+  items.forEach((item) => {
+    event.add("origins:meat", item);
+  });
+}
+
+function registerOriginsMeat(event) {
+  const items = [];
+  defineOriginsMeat(event, items);
+}
+
+function registerOriginsStrongArmsBlocks(event) {
+  items = [
+    "betterend:sandy_jadestone",
+    "betterend:azure_jadestone",
+    "betterend:virid_jadestone",
+    "betterend:flavolite",
+    "betterend:umbralith",
+    "betterend:violecite",
+    "betterend:brimstone",
+    "betterend:sulphuric_rock",
+    "betterend:pallidium_tiny",
+    "betterend:pallidium_thin",
+    "betterend:pallidium_heavy",
+    "betterend:pallidium_full",
+    "betterend:end_mycelium",
+    "betterend:end_moss",
+    "betterend:chorus_nylium",
+    "betterend:cave_moss",
+    "betterend:crystal_moss",
+    "betterend:pink_moss",
+    "betterend:shadow_grass",
+    "betterend:amber_moss",
+    "betterend:jungle_moss",
+    "betterend:sangnum",
+    "betterend:rutiscus",
+    "betternether:soul_sandstone",
+    "betternether:soul_sandstone_smooth",
+    "betternether:nether_moss",
+    "betternether:jungle_grass",
+    "betternether:mushroom_grass",
+    "betternether:sepia_mushroom_grass",
+    "betternether:ceiling_mushrooms",
+    "betternether:nether_mycelium",
+  ];
+  allowOriginsStrongArms(event, items);
+}
+
 function registerOresTags(event) {
   const netherOres = [
     "netherandend:nether_iron_ore",
@@ -79,4 +133,9 @@ function registerOresTags(event) {
 
 ServerEvents.tags("item", (event) => {
   registerOresTags(event);
+  registerOriginsMeat(event);
+});
+
+ServerEvents.tags("block", (event) => {
+  registerOriginsStrongArmsBlocks(event);
 });
