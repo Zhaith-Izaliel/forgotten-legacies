@@ -30,7 +30,8 @@
     "netherandend:chorus_door",
     "netherandend:chorus_trapdoor",
     "netherandend:chorus_pressure_plate",
-    "netherandend:chorus_button"
+    "netherandend:chorus_button",
+    "naturalist:cooked_egg"
   ],
   // -----------------------------------------------------------
   // Removes an item if it contains certain nbt tag. If the whole entry (or expression) is present, the item gets removed.

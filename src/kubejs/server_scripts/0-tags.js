@@ -20,25 +20,57 @@ function addMissingOresType(event, type, ores) {
   });
 }
 
-function allowOriginsStrongArms(event, items) {
+function registerEggs(event) {
+  const items = ["naturalist:tortoise_egg", "naturalist:alligator_egg"];
+
   items.forEach((item) => {
-    event.add("origins:natural_stone", item);
+    event.add("c:eggs", item);
   });
 }
 
-function defineOriginsMeat(event, items) {
+function registerOriginsMeat(event) {
+  const items = [
+    "farmersdelight:minced_beef",
+    "farmersdelight:beef_patty",
+    "farmersdelight:chicken_cuts",
+    "farmersdelight:cooked_chicken_cuts",
+    "farmersdelight:bacon",
+    "farmersdelight:cooked_bacon",
+    "farmersdelight:cod_slice",
+    "farmersdelight:cooked_cod_slice",
+    "farmersdelight:salmon_slice",
+    "farmersdelight:cooked_salmon_slice",
+    "farmersdelight:mutton_chops",
+    "farmersdelight:cooked_mutton_chops",
+    "farmersdelight:ham",
+    "farmersdelight:fried_egg",
+    "farmersdelight:smoked_ham",
+    "farmersdelight:barbecue_stick",
+    "farmersdelight:egg_sandwich",
+    "farmersdelight:bacon_sandwich",
+    "farmersdelight:chicken_sandwich",
+    "farmersdelight:hamburger",
+    "farmersdelight:mutton_wrap",
+    "farmersdelight:dog_food",
+    "naturalist:bass",
+    "naturalist:cooked_bass",
+    "naturalist:duck",
+    "naturalist:cooked_duck",
+    "naturalist:venison",
+    "naturalist:cooked_venison",
+    "naturalist:catfish",
+    "naturalist:cooked_catfish",
+    "naturalist:lizard_tail",
+    "naturalist:cooked_lizard_tail",
+  ];
+
   items.forEach((item) => {
     event.add("origins:meat", item);
   });
 }
 
-function registerOriginsMeat(event) {
-  const items = [];
-  defineOriginsMeat(event, items);
-}
-
 function registerOriginsStrongArmsBlocks(event) {
-  items = [
+  const items = [
     "minecraft:end_stone",
     "betterend:sandy_jadestone",
     "betterend:azure_jadestone",
@@ -72,7 +104,10 @@ function registerOriginsStrongArmsBlocks(event) {
     "betternether:ceiling_mushrooms",
     "betternether:nether_mycelium",
   ];
-  allowOriginsStrongArms(event, items);
+
+  items.forEach((item) => {
+    event.add("origins:natural_stone", item);
+  });
 }
 
 function registerOresTags(event) {
@@ -135,6 +170,7 @@ function registerOresTags(event) {
 ServerEvents.tags("item", (event) => {
   registerOresTags(event);
   registerOriginsMeat(event);
+  registerEggs(event);
   event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 

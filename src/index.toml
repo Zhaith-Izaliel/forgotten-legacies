@@ -17,84 +17,8 @@ file = "config/almostunified/unify.json"
 hash = "71a7d1f35154c4e840d8ce8297466f95b96ec09ca90e8a4638a6a131305aef70"
 
 [[files]]
-file = "config/bclib/biomes.json"
-hash = "e31ef59faee81b0cff9506c0b4137f6473f68ca469d2319203bc3ca50eed6d13"
-
-[[files]]
-file = "config/bclib/cache.json"
-hash = "66a151dbf2123ba09e0ec7c3aade37066dc98c153b692b20df7844c5a44c60b3"
-
-[[files]]
-file = "config/bclib/client.json"
-hash = "8eaf7ff063a459d1c95696e3e44a3add93a072eaec3269b4e633ea2b52c3b481"
-
-[[files]]
-file = "config/bclib/generator.json"
-hash = "218542dbc05094a216da6161849a631c4fd770cf5364395d521e15e00240e0bf"
-
-[[files]]
-file = "config/bclib/main.json"
-hash = "6c374c2361f59dbbace6322200613773ec01d5fb6e8fb70ac5d89463e3631f05"
-
-[[files]]
-file = "config/bclib/server.json"
-hash = "c802de6b28ac76f5d41c69a25a2c7a75f6162281bbba57a5d69dbbb6e8ff872c"
-
-[[files]]
-file = "config/betterend/blocks.json"
-hash = "eec67453561a2f4656c218c3eaa91691318a7b45a887cae065dcc70e045cff5b"
-
-[[files]]
-file = "config/betterend/client.json"
-hash = "b0c5fe0ddb608e1511f9fb145768bbf5308ffd3a58f54c1fb3734635384b9e01"
-
-[[files]]
-file = "config/betterend/enchantments.json"
-hash = "fe93e79aff2fc28279544d8578bc01206964d94cd404c9845ebe871128196803"
-
-[[files]]
-file = "config/betterend/entities.json"
-hash = "c88c23c520341d800c6403788d500a2c8db1eebf1cb3920f9809b31f00e6558b"
-
-[[files]]
-file = "config/betterend/generator.json"
-hash = "b3ac6eb58ed7643bad0dfcae589d8d6bf9e820e831c25ccfe6f81dbb02f0b091"
-
-[[files]]
-file = "config/betterend/items.json"
-hash = "5fb18af78d9d096929c49224dab452715b319de8dd433a274c54adb25ea7f005"
-
-[[files]]
-file = "config/betterend/portals.json"
-hash = "c0900ca41e9721a30bf49f00762f9fb80367908cd668d5c32ab2816e61ff51d7"
-
-[[files]]
-file = "config/betternether/biomes.json"
-hash = "2f4ba601eec41e84fba7249075e7636395cd0f74bb9233211820c117cb161ce3"
-
-[[files]]
-file = "config/betternether/blocks.json"
-hash = "d5753557e4c0c3a46e0db647cde26306bf469833d8617ecd9142b165988050ea"
-
-[[files]]
-file = "config/betternether/generator.json"
-hash = "787e6999e46c43c90f3ff5f13fb3d061e78949304d7c490ce6053056b2f2e1e0"
-
-[[files]]
-file = "config/betternether/items.json"
-hash = "13226f824e8f62c317928ccc585ed0a150a2678bb39bc8974ac9f30f0fef49f8"
-
-[[files]]
-file = "config/betternether/main.json"
-hash = "6d4f1aa22a4c974936e5e6924d644f1755fd995a87092e99e113bdd494371f02"
-
-[[files]]
-file = "config/betternether/mobs.json"
-hash = "6ce59f333ede885d055ee3fb3164f38cb609843ce279d00b4bba0d2a73347a5a"
-
-[[files]]
 file = "config/item_obliterator.json5"
-hash = "4b69e1fa0539ba99ad2c6cc29a2f2902c9710181c1a6e6256dae1a0abe1b7ea0"
+hash = "2edc3f8097a5bfc85140bdc48c795aecefdee98428d253f9ccfa6a324edb9172"
 
 [[files]]
 file = "config/potionblender/potion_blender_config.json"
@@ -110,7 +34,7 @@ hash = "989f3737ae4621b8ff6730bce4cbeeee756921e7e510e0c281c8a350501d98af"
 
 [[files]]
 file = "kubejs/assets/effects/lang/en_us.json"
-hash = "284c4a7923fead8da410bd8a2e03d748379da04ce0e75cf2d00d91692fcc604c"
+hash = "1b79c61f364023928cf72db4fc33d9423d1fe816f1b2d41026e63ae2215123fb"
 
 [[files]]
 file = "kubejs/assets/tweaked_origins/lang/en_us.json"
@@ -126,7 +50,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "d2288b309b2989caaa26e68a0bccf8d69fc2d0efc20d331f7ad389f2a536ac73"
+hash = "98b25412cfcf2712bd7b3cf6716068bf761a1fd015fa626ccf40618611b72444"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -135,6 +59,10 @@ hash = "6082028dab9e77ec169f83a12a3ce4e22fff67407378c95bd1d1468548aa8922"
 [[files]]
 file = "kubejs/server_scripts/create.js"
 hash = "6a6c22fc380e7a7853be48b9e6c3e5bf93e3d5266b1eea435ded3b9e7e4fcb52"
+
+[[files]]
+file = "kubejs/server_scripts/farmers-delight.js"
+hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
 
 [[files]]
 file = "mods/allaybottle.pw.toml"
@@ -427,11 +355,6 @@ hash = "a279b276bfeff8bf9b475d90cad4a7c1359e295cca6c5bf5b79e4e6746e3d704"
 metafile = true
 
 [[files]]
-file = "mods/fakerlib.pw.toml"
-hash = "c0a025f5c46533dc1dbd125f36e6ba6a3c761e91ace0c39e044e71afcfc7e73a"
-metafile = true
-
-[[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "e64cad200dfc6145b9822c7d7c7a89dd040e28bd8e79d4f827c02c9c348b08df"
 metafile = true
@@ -524,11 +447,6 @@ metafile = true
 [[files]]
 file = "mods/jade.pw.toml"
 hash = "d24bd05367fb73abe1e50347adc64ebe360b8f19019f37aeb991b9b722fe95a1"
-metafile = true
-
-[[files]]
-file = "mods/just-an-end-anchor.pw.toml"
-hash = "9eabdc90f3e1ed9bf27bbf942662a908cbb0e2d7b4a3f2d05518bc17f4946c4a"
 metafile = true
 
 [[files]]
@@ -674,11 +592,6 @@ metafile = true
 [[files]]
 file = "mods/snow-real-magic.pw.toml"
 hash = "23fde08c692adf1ef03b28acb2f398db7630df24f43969d60f2c9fd1c3cb6c3c"
-metafile = true
-
-[[files]]
-file = "mods/sodium-extra.pw.toml"
-hash = "5379b1da9fa50def37ede26e66dd963de3ce6f8576cd60a6b117998e09a5597c"
 metafile = true
 
 [[files]]
