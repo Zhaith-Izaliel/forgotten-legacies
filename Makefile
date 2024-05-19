@@ -6,7 +6,10 @@ install: build
 build:
 	./build.sh
 
-.PHONY: clean
+install-mods: build
+	./install.sh -I
+
+.PHONY: clean build
 
 clean:
 	$(RM) -r $(BUILD_DIR)
