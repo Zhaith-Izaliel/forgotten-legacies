@@ -16,7 +16,6 @@
   // Items here will be unusable completely
   //    Example: minecraft:diamond
   "blacklisted_items": [
-    "end_reborn:end_iron_ore",
     "betternether:nether_lapis_ore",
     "betternether:nether_redstone_ore",
     "betternether:lapis_pile",

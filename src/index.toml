@@ -18,7 +18,7 @@ hash = "71a7d1f35154c4e840d8ce8297466f95b96ec09ca90e8a4638a6a131305aef70"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "2edc3f8097a5bfc85140bdc48c795aecefdee98428d253f9ccfa6a324edb9172"
+hash = "42a25120235fc7c28b31dc0399134ee4b2112ce2b43a7b79d9c05568f8fb40d6"
 
 [[files]]
 file = "config/potionblender/potion_blender_config.json"
@@ -50,7 +50,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "98b25412cfcf2712bd7b3cf6716068bf761a1fd015fa626ccf40618611b72444"
+hash = "6e364e5628ee455c7e50081ea38da39bc94249c19a8385b9bafa9e35dd37669c"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -481,7 +481,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "c14f6130b0f0ecd7bd2407d1135328d4e017e7152438f994660eb56f6a2296da"
+hash = "ef68c90017bfeae65a461efc1fe85179669dc03b8c1154bb55617ca5a7ea6dbf"
 metafile = true
 
 [[files]]
@@ -677,11 +677,6 @@ metafile = true
 [[files]]
 file = "mods/whats-that-slot.pw.toml"
 hash = "71ff799bf12d2f63d932254d4fedefe6f14317823660ab003fe5b1ac2c57711d"
-metafile = true
-
-[[files]]
-file = "mods/yacl.pw.toml"
-hash = "34108efa4206b09f00d088be089236914a6fb04852aae5b6ce6293412ed6a6f7"
 metafile = true
 
 [[files]]

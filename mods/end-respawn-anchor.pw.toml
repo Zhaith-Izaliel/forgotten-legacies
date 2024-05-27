@@ -1,0 +1,13 @@
+name = "End Respawn Anchor"
+filename = "EndRespawnAnchorMod.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xmdHQIdW/versions/SMtbu9El/EndRespawnAnchorMod.jar"
+hash-format = "sha1"
+hash = "80194ae11546a66f2183f53765975c5b75a5dd06"
+
+[update]
+[update.modrinth]
+mod-id = "xmdHQIdW"
+version = "SMtbu9El"

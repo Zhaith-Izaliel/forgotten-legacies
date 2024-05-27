@@ -30,6 +30,7 @@ function registerEggs(event) {
 
 function registerOriginsMeat(event) {
   const items = [
+    // Farmer's Delight Items
     "farmersdelight:minced_beef",
     "farmersdelight:beef_patty",
     "farmersdelight:chicken_cuts",
@@ -52,6 +53,24 @@ function registerOriginsMeat(event) {
     "farmersdelight:hamburger",
     "farmersdelight:mutton_wrap",
     "farmersdelight:dog_food",
+
+    // Create: Food
+
+    // End's Delight Items
+    "ends_delight:shulker_meat",
+    "ends_delight:shulker_meat_slice",
+    "ends_delight:roasted_shulker_meat",
+    "ends_delight:roasted_shulker_meat_slice",
+    "ends_delight:dragon_leg",
+    "ends_delight:roasted_dragon_leg",
+    "ends_delight:dragon_meat",
+    "ends_delight:roasted_dragon_meat",
+    "ends_delight:dragon_meat_cuts",
+    "ends_delight:roasted_dragon_meat_cuts",
+    "ends_delight:raw_endermite_meat",
+    "ends_delight:dried_endermite_meat",
+
+    // Naturalist Items
     "naturalist:bass",
     "naturalist:cooked_bass",
     "naturalist:duck",
@@ -171,7 +190,7 @@ ServerEvents.tags("item", (event) => {
   registerOresTags(event);
   registerOriginsMeat(event);
   registerEggs(event);
-  event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
+  // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 
 ServerEvents.tags("block", (event) => {
