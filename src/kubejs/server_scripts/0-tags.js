@@ -190,6 +190,7 @@ ServerEvents.tags("item", (event) => {
   registerOresTags(event);
   registerOriginsMeat(event);
   registerEggs(event);
+  event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 

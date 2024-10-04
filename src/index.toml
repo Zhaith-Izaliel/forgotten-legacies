@@ -1,6 +1,26 @@
 hash-format = "sha256"
 
 [[files]]
+file = "../mods/configurable.pw.toml"
+hash = "4f216598d1629976b8f9c7bd37cf5e7de79199467353f3679ed2b569c8035ba7"
+metafile = true
+
+[[files]]
+file = "../mods/fzzy-config.pw.toml"
+hash = "c1d307683ecec9f225f54891c43641ef2a01ddeaa4f20466b7c02eab18f8ad9b"
+metafile = true
+
+[[files]]
+file = "../mods/supermartijn642s-config-lib.pw.toml"
+hash = "075b0a946ee6bc32d2eadde90257bdf53d09493978b3b7add5af49716691799e"
+metafile = true
+
+[[files]]
+file = "../mods/yacl.pw.toml"
+hash = "e012c2d48d8c2ef08e8a77a83476db46a81f9a5ee3aa90e5c57e2af508bd9089"
+metafile = true
+
+[[files]]
 file = "config/almostunified/debug.json"
 hash = "3e03a291b5310a6b94a45aff63e4731baa643701c42a968ed716483ccd1d5a37"
 
