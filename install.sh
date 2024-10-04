@@ -2,12 +2,11 @@
 
 SRC_DIR="src"
 BUILD_DIR="build"
-CONFIG_FILE="install.cfg"
 INSTANCE=""
 
 function load-config() {
-  if [ -f "$CONFIG_FILE" ]; then
-    source "./$CONFIG_FILE"
+  if [ -f "install.cfg" ]; then
+    source "install.cfg"
   fi
 }
 
