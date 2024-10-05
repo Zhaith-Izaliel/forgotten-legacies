@@ -1,26 +1,6 @@
 hash-format = "sha256"
 
 [[files]]
-file = "../mods/configurable.pw.toml"
-hash = "4f216598d1629976b8f9c7bd37cf5e7de79199467353f3679ed2b569c8035ba7"
-metafile = true
-
-[[files]]
-file = "../mods/fzzy-config.pw.toml"
-hash = "c1d307683ecec9f225f54891c43641ef2a01ddeaa4f20466b7c02eab18f8ad9b"
-metafile = true
-
-[[files]]
-file = "../mods/supermartijn642s-config-lib.pw.toml"
-hash = "075b0a946ee6bc32d2eadde90257bdf53d09493978b3b7add5af49716691799e"
-metafile = true
-
-[[files]]
-file = "../mods/yacl.pw.toml"
-hash = "e012c2d48d8c2ef08e8a77a83476db46a81f9a5ee3aa90e5c57e2af508bd9089"
-metafile = true
-
-[[files]]
 file = "config/almostunified/debug.json"
 hash = "3e03a291b5310a6b94a45aff63e4731baa643701c42a968ed716483ccd1d5a37"
 
@@ -70,7 +50,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "6e364e5628ee455c7e50081ea38da39bc94249c19a8385b9bafa9e35dd37669c"
+hash = "60c8cb3490241d7be584f8f5153b19caac09797bff2499635d0b52d77b432c9e"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -205,6 +185,11 @@ hash = "b2d6595b73bd66167a4d7ace472c54c0eab45f55e1769f4ff7da72ce8b58872a"
 metafile = true
 
 [[files]]
+file = "mods/configurable.pw.toml"
+hash = "4f216598d1629976b8f9c7bd37cf5e7de79199467353f3679ed2b569c8035ba7"
+metafile = true
+
+[[files]]
 file = "mods/continuity.pw.toml"
 hash = "acbde04e67f2f0970a6b81e3c818a5f8ed3eceab4f3a04330d80c70c24d03afe"
 metafile = true
@@ -310,6 +295,11 @@ hash = "a6b87f63429f4558272ce9d17cac84018c413163ac89aea8547c93856632000b"
 metafile = true
 
 [[files]]
+file = "mods/end-respawn-anchor.pw.toml"
+hash = "a4f4e009b40ab3efddeb829c3e6bbd24560dc94a35867e8570f4dc313ba0c0a0"
+metafile = true
+
+[[files]]
 file = "mods/enderchests.pw.toml"
 hash = "3c20ab637590cb3b34132ab095d260cce7672938a6e298d541ec490292fd442d"
 metafile = true
@@ -342,6 +332,11 @@ metafile = true
 [[files]]
 file = "mods/expanded-ecosphere.pw.toml"
 hash = "ca4e172d98568eab3635b9182a6e9b30ebd359f8025ace71e169f638bb097e36"
+metafile = true
+
+[[files]]
+file = "mods/extended-drawers.pw.toml"
+hash = "06859e85abd86899e44b38c090d53f5804550aca2a23924fbb6bb1867d0b859a"
 metafile = true
 
 [[files]]
@@ -407,6 +402,11 @@ metafile = true
 [[files]]
 file = "mods/fwaystones.pw.toml"
 hash = "a0fd071193ac4bfe985100641f46dcdbf328952336b16e6abfc732971cd69af6"
+metafile = true
+
+[[files]]
+file = "mods/fzzy-config.pw.toml"
+hash = "c1d307683ecec9f225f54891c43641ef2a01ddeaa4f20466b7c02eab18f8ad9b"
 metafile = true
 
 [[files]]
@@ -635,6 +635,11 @@ hash = "71cc40b2c2cf30f2ca2b23a6c89da2d32fc7f542b52994790c6a57e284aaf964"
 metafile = true
 
 [[files]]
+file = "mods/supermartijn642s-config-lib.pw.toml"
+hash = "075b0a946ee6bc32d2eadde90257bdf53d09493978b3b7add5af49716691799e"
+metafile = true
+
+[[files]]
 file = "mods/surveyor.pw.toml"
 hash = "8057ab65e227873389ae3ce246fe3e39bf39213b58c7170bdb6801899ea280ee"
 metafile = true
@@ -697,6 +702,11 @@ metafile = true
 [[files]]
 file = "mods/whats-that-slot.pw.toml"
 hash = "71ff799bf12d2f63d932254d4fedefe6f14317823660ab003fe5b1ac2c57711d"
+metafile = true
+
+[[files]]
+file = "mods/yacl.pw.toml"
+hash = "e012c2d48d8c2ef08e8a77a83476db46a81f9a5ee3aa90e5c57e2af508bd9089"
 metafile = true
 
 [[files]]
