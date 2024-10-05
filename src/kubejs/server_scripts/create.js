@@ -119,91 +119,97 @@ function registerBetterArcheologyRecipes(event) {
 function registerOresEveryDimensionRecipes(event) {
   const ores = [
     {
-      item: "netherandend:nether_iron_ore",
+      item: "mysticrift_endnether_ores:netherrack_iron_ore",
       resultItem: "create:crushed_raw_iron",
       count: 3,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_iron_ore",
+      item: "mysticrift_endnether_ores:iron_end_ore",
       resultItem: "create:crushed_raw_iron",
       count: 3,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:end_copper_ore",
+      item: "mysticrift_endnether_ores:copper_end_ore",
       resultItem: "create:crushed_raw_copper",
       count: 8,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_copper_ore",
+      item: "mysticrift_endnether_ores:netherrack_copper_ore",
       resultItem: "create:crushed_raw_copper",
       count: 3,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_gold_ore",
+      item: "mysticrift_endnether_ores:gold_end_ore",
       resultItem: "create:crushed_raw_gold",
       count: 3,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:end_coal_ore",
+      item: "mysticrift_endnether_ores:coal_end_ore",
       resultItem: "minecraft:coal",
       count: 3,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_coal_ore",
+      item: "mysticrift_endnether_ores:netherrack_coal_ore",
       resultItem: "minecraft:coal",
       count: 3,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_redstone_ore",
+      item: "mysticrift_endnether_ores:redstone_end_ore",
       resultItem: "minecraft:redstone",
       count: 8,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_redstone_ore",
+      item: "mysticrift_endnether_ores:netherrack_redstone_ore",
       resultItem: "minecraft:redstone",
       count: 8,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_emerald_ore",
+      item: "mysticrift_endnether_ores:emerald_end_ore",
       resultItem: "minecraft:emerald",
       count: 3,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_emerald_ore",
+      item: "mysticrift_endnether_ores:netherrack_emerald_ore",
       resultItem: "minecraft:emerald",
       count: 3,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_diamond_ore",
+      item: "mysticrift_endnether_ores:diamond_end_ore",
       resultItem: "minecraft:diamond",
       count: 3,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_diamond_ore",
+      item: "mysticrift_endnether_ores:netherite_end_ore",
+      resultItem: "minecraft:netherite_scrap",
+      count: 3,
+      stone: "minecraft:end_stone",
+    },
+    {
+      item: "mysticrift_endnether_ores:netherrack_diamond_ore",
       resultItem: "minecraft:diamond",
       count: 3,
       stone: "minecraft:netherrack",
     },
     {
-      item: "netherandend:end_lapis_ore",
+      item: "mysticrift_endnether_ores:lapis_end_ore",
       resultItem: "minecraft:lapis_lazuli",
       count: 14,
       stone: "minecraft:end_stone",
     },
     {
-      item: "netherandend:nether_lapis_ore",
+      item: "mysticrift_endnether_ores:netherrack_lapis_ore",
       resultItem: "minecraft:lapis_lazuli",
       count: 14,
       stone: "minecraft:netherrack",
@@ -280,20 +286,6 @@ function registerEndRecipes(event) {
     event,
     [{ item: "betterend:ender_ore" }],
     getOreCrushingResult("betterend:ender_shard", 4, "minecraft:end_stone"),
-    350,
-  );
-
-  addCrushingRecipe(
-    event,
-    [{ item: "netherandend:ender_pearl_cluster" }],
-    getOreCrushingResult(
-      "minecraft:ender_pearl",
-      3,
-      "minecraft:end_stone",
-    ).concat([
-      { item: "betterend:ender_dust", count: 2, chance: 0.125 },
-      { item: "betterend:ender_shard", chance: 0.225 },
-    ]),
     350,
   );
 

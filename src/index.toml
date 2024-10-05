@@ -18,7 +18,11 @@ hash = "71a7d1f35154c4e840d8ce8297466f95b96ec09ca90e8a4638a6a131305aef70"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "42a25120235fc7c28b31dc0399134ee4b2112ce2b43a7b79d9c05568f8fb40d6"
+hash = "798a67c7a50ea7d7e840de1a75c6474c60807312b9d492a1e9b525e0f9b06117"
+
+[[files]]
+file = "config/modpack-update-checker/config.json"
+hash = "bda73a45ab585d3e60f271a440dc57ba0823ab6a994628b6bb21e4aea7a24ecf"
 
 [[files]]
 file = "config/potionblender/potion_blender_config.json"
@@ -50,7 +54,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "60c8cb3490241d7be584f8f5153b19caac09797bff2499635d0b52d77b432c9e"
+hash = "89edc0a6dd97e006942b096c9d3d94911053fc9c80908db7b95aec1f6d30507f"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -58,7 +62,7 @@ hash = "6082028dab9e77ec169f83a12a3ce4e22fff67407378c95bd1d1468548aa8922"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "6a6c22fc380e7a7853be48b9e6c3e5bf93e3d5266b1eea435ded3b9e7e4fcb52"
+hash = "87aad7a4f9684f94f9eb1307242432faf4d67af65ec273ffe42d8d6e639ae153"
 
 [[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
@@ -555,18 +559,8 @@ hash = "f9fe86a83038923380291d8016b9fa69e294f70ed7010dd4634f1798b1acec6c"
 metafile = true
 
 [[files]]
-file = "mods/netherandend.pw.toml"
-hash = "54b646ef1f3d39454c75836e6aa57878d4762ab9bc902d89b22f2091803d44f9"
-metafile = true
-
-[[files]]
 file = "mods/nethers-delight-refabricated.pw.toml"
 hash = "daca71df0455767c7b6400c99f76c983b6a55bf50163e954519ce2355b42af35"
-metafile = true
-
-[[files]]
-file = "mods/ores-every-dimension.pw.toml"
-hash = "c0a9baf78de403e0af7e1d16e6ab9d3a234a38a3ffaedf31ebfd3c82ff419cb3"
 metafile = true
 
 [[files]]

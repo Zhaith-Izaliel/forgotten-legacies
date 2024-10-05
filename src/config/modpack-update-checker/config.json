@@ -1,10 +1,10 @@
 {
   "schemaVersion": 7,
   "currentVersion": "1.0.0",
-  "modpackName": "Modpack Name Goes Here",
-  "modpackAuthor": "My Modpack Studio",
+  "modpackName": "Forgotten Legacies",
+  "modpackAuthor": "Zhaith Izaliel",
   "modpackReleaseType": "stable",
-  "updateCheckerId": "https://raw.githubusercontent.com/Jab125/TestModpackUpdateChecker/simple/",
+  "updateCheckerId": "https://gitlab.com/Zhaith-Izaliel/forgotten-legacies/-/raw/master",
   "advanced": {
     "bccEnabled": false,
     "expandButton": false,
