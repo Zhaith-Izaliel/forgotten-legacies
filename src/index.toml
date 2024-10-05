@@ -150,6 +150,11 @@ hash = "e81be593b3c0ce2d96db8c3342e42cb740cef058dcdf89bdd79231999cb1d9b6"
 metafile = true
 
 [[files]]
+file = "mods/biomes-o-plenty.pw.toml"
+hash = "8f6ea9b059d4b86f78c6b9f70068ee4cdc41cc54959dfb070af9271c34116a24"
+metafile = true
+
+[[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "9a9190378ed3f2dcedb262fe971cfb4f1ee2f404f6c68d35970d29d413ed7645"
 metafile = true
@@ -415,6 +420,11 @@ hash = "bd0c76f438f67e2611fa8458ab153be304acfb4aaed4acebd0dcdfbbb74f1388"
 metafile = true
 
 [[files]]
+file = "mods/glitchcore.pw.toml"
+hash = "919b302146668bcd3e0116d38e74b5959f210cae0ee08d44587ae2655b6ce889"
+metafile = true
+
+[[files]]
 file = "mods/heracles.pw.toml"
 hash = "b9012cd40181be144e60d904d6f387443fea89b4b334515e902e8b00c5e588d6"
 metafile = true
@@ -520,6 +530,11 @@ hash = "d29d5519a5a3ee2b47f2afd96d0ea8a3d8003c873e9ed8b1f8d1c9e5801797fd"
 metafile = true
 
 [[files]]
+file = "mods/mysticrift-end-nether-ores.pw.toml"
+hash = "0f93adf92eb3575818385363295f359ea1098c682b4636d67a97bdd09b0c0d95"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "6cef110f567b6957a35aa4224c70e7e4ad22dd25f852b2a39d2457fdb804edff"
 metafile = true
@@ -535,6 +550,11 @@ hash = "85be70c9a70416034724164bc1ee727f715fe9c6729ece0cfd0d0a30a61e9a6d"
 metafile = true
 
 [[files]]
+file = "mods/nether-depths-upgrade.pw.toml"
+hash = "f9fe86a83038923380291d8016b9fa69e294f70ed7010dd4634f1798b1acec6c"
+metafile = true
+
+[[files]]
 file = "mods/netherandend.pw.toml"
 hash = "54b646ef1f3d39454c75836e6aa57878d4762ab9bc902d89b22f2091803d44f9"
 metafile = true
@@ -542,6 +562,11 @@ metafile = true
 [[files]]
 file = "mods/nethers-delight-refabricated.pw.toml"
 hash = "daca71df0455767c7b6400c99f76c983b6a55bf50163e954519ce2355b42af35"
+metafile = true
+
+[[files]]
+file = "mods/ores-every-dimension.pw.toml"
+hash = "c0a9baf78de403e0af7e1d16e6ab9d3a234a38a3ffaedf31ebfd3c82ff419cb3"
 metafile = true
 
 [[files]]

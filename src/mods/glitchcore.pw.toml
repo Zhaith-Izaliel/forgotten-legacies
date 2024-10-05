@@ -1,0 +1,13 @@
+name = "GlitchCore"
+filename = "GlitchCore-fabric-1.20.1-0.0.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/s3dmwKy5/versions/bCDl02BW/GlitchCore-fabric-1.20.1-0.0.1.0.jar"
+hash-format = "sha1"
+hash = "59b162321227b751ca0ef9ccdaa7ca5d283d14e1"
+
+[update]
+[update.modrinth]
+mod-id = "s3dmwKy5"
+version = "bCDl02BW"

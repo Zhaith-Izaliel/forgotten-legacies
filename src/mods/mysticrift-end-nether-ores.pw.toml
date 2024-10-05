@@ -1,0 +1,13 @@
+name = "MysticRift: End & Nether Ores"
+filename = "mysticrift_endnether_ores-2.5.9-fabric-1.20.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NOsMdVv5/versions/MheVpOjK/mysticrift_endnether_ores-2.5.9-fabric-1.20.1.jar"
+hash-format = "sha1"
+hash = "83949c4489422ae5337ba62e98cb52f6942a9898"
+
+[update]
+[update.modrinth]
+mod-id = "NOsMdVv5"
+version = "MheVpOjK"
