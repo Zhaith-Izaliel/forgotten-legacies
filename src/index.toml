@@ -82,11 +82,21 @@ hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "a607ca3adce8fefbbc4c24a2072e2074adb0ffde461a2d09c48184c1ac60a677"
+hash = "11aa0de170774aa500ba443acb0c41fc8f1e5adcdf434d4a12fea6d6320ca26e"
 
 [[files]]
 file = "mods/allaybottle.pw.toml"
 hash = "9c63592028d71ac6b09fda2ee27e7c35713bfac1f465b4f390c988e01e31ad04"
+metafile = true
+
+[[files]]
+file = "mods/alloy-forgery.pw.toml"
+hash = "6fbfd9a00b617f2205c9b7739240201809eba8754093f5321aeb241f6ef6e1b4"
+metafile = true
+
+[[files]]
+file = "mods/allthetrims.pw.toml"
+hash = "48a1f0b47e4f84a954843228f825f16674959d1d318617fa97c0c76232b50110"
 metafile = true
 
 [[files]]
@@ -565,6 +575,11 @@ hash = "d29d5519a5a3ee2b47f2afd96d0ea8a3d8003c873e9ed8b1f8d1c9e5801797fd"
 metafile = true
 
 [[files]]
+file = "mods/mythicmetals.pw.toml"
+hash = "b95a1453b512d4d4f84cf4641e411f80b154de44d47ba3ce5721cbcd19fd4832"
+metafile = true
+
+[[files]]
 file = "mods/naturalist.pw.toml"
 hash = "6cef110f567b6957a35aa4224c70e7e4ad22dd25f852b2a39d2457fdb804edff"
 metafile = true
@@ -712,11 +727,6 @@ metafile = true
 [[files]]
 file = "mods/totw-modded.pw.toml"
 hash = "d9cb22297a6a0c136d018781d9eabc772045c90e3718803cddb7922e344fd4d6"
-metafile = true
-
-[[files]]
-file = "mods/trims-expanded.pw.toml"
-hash = "fe0aa4e65b175827ab5532e1f46af48822ea2436c8e6c14baf5b661e3f60b552"
 metafile = true
 
 [[files]]
