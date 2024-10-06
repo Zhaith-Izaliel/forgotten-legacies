@@ -265,6 +265,11 @@ hash = "f0323722f66e5b288875294fb083404998a5891751e9460c1f4a4f44626bcc2c"
 metafile = true
 
 [[files]]
+file = "mods/create_oxidized.pw.toml"
+hash = "d475bec9205c4d449195c219026853c05d468cf6897dd5e0b1c797df4411f5b0"
+metafile = true
+
+[[files]]
 file = "mods/creeper-overhaul.pw.toml"
 hash = "44c45b4769e2a419cb455b02fdb29fb763c09ec4cde3e4142fc0ab460c39fd35"
 metafile = true
@@ -535,6 +540,11 @@ hash = "fdd070ab3caa825f8cdcbc39ac210c6e824fa0ce6a015110ffc44b0809640e7a"
 metafile = true
 
 [[files]]
+file = "mods/koil.pw.toml"
+hash = "b94191c2d56cfdc440828928164e7f983e44ea54de070a0f509f722abd3e638a"
+metafile = true
+
+[[files]]
 file = "mods/kubejs.pw.toml"
 hash = "08466e36ec0585de1c99f28e5f91566160e06283e5d69ad47c74623f72ce9385"
 metafile = true
@@ -722,6 +732,11 @@ metafile = true
 [[files]]
 file = "mods/terrablender.pw.toml"
 hash = "99ae3a898041d9e7b6d2de55909287baacd6f71846e44f61f6a9420587fd7a09"
+metafile = true
+
+[[files]]
+file = "mods/the-depths-below-the-deep.pw.toml"
+hash = "1d2c0df4725e9490598ac308bcec5394d0159a9a37c25067c60d937f58659f48"
 metafile = true
 
 [[files]]

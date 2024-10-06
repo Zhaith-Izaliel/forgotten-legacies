@@ -1,0 +1,17 @@
+{
+  "type": "bclib:alloying",
+  "experience": 3.0,
+  "ingredients": [
+    {
+      "item": "minecraft:raw_copper"
+    },
+    {
+      "item": "mythicmetals:raw_tin"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "item": "mythicmetals:bronze_ingot"
+  },
+  "smelttime": 300
+}

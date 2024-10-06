@@ -1,0 +1,13 @@
+name = "Koil API"
+filename = "koil-structure-3.14.8.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DHcxhlKl/versions/DGRo2AEi/koil-structure-3.14.8.jar"
+hash-format = "sha1"
+hash = "2d76f03303470cff6e1064eb427eb74d89e78c8c"
+
+[update]
+[update.modrinth]
+mod-id = "DHcxhlKl"
+version = "DGRo2AEi"

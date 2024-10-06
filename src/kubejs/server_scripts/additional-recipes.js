@@ -36,7 +36,7 @@ ServerEvents.recipes((event) => {
       item: "minecraft:amethyst_shard",
     },
     addition: {
-      item: "minecraft:sculk_catalyst",
+      item: "minecraft:sculk",
     },
     template: {
       item: "minecraft:diamond",

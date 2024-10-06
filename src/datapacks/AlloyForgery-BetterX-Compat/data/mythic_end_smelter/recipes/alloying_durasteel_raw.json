@@ -1,0 +1,17 @@
+{
+  "type": "bclib:alloying",
+  "experience": 3.0,
+  "ingredients": [
+    {
+      "item": "mythicmetals:raw_quadrillum"
+    },
+    {
+      "item": "mythicmetals:raw_manganese"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "item": "mythicmetals:durasteel_ingot"
+  },
+  "smelttime": 300
+}

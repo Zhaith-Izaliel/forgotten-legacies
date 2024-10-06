@@ -1,0 +1,17 @@
+{
+  "type": "bclib:alloying",
+  "experience": 3.0,
+  "ingredients": [
+    {
+      "item": "mythicmetals:raw_platinum"
+    },
+    {
+      "item": "mythicmetals:starrite"
+    }
+  ],
+  "result": {
+    "count": 3,
+    "item": "mythicmetals:star_platinum"
+  },
+  "smelttime": 300
+}

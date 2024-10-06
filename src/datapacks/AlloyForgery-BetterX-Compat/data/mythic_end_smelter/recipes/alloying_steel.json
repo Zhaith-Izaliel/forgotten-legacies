@@ -1,0 +1,17 @@
+{
+  "type": "bclib:alloying",
+  "experience": 2.0,
+  "ingredients": [
+    {
+      "item": "minecraft:iron_ingot"
+    },
+    {
+      "item": "minecraft:coal_ingot"
+    }
+  ],
+  "result": {
+    "count": 2,
+    "item": "mythicmetals:steel_ingot"
+  },
+  "smelttime": 150
+}

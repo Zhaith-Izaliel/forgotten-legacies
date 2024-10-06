@@ -1,0 +1,8 @@
+{
+  "fuels": [
+    {
+      "item": "betterend:charcoal_block",
+      "fuel": 9000
+    }
+  ]
+}

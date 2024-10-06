@@ -1,0 +1,20 @@
+{
+  "type": "alloy_forgery:forging",
+  "fuel_per_tick": 20,
+  "inputs": [
+    {
+      "count": 2,
+      "item": "betternether:cincinnasite_block"
+    }
+  ],
+  "min_forge_tier": 1,
+  "output": {
+    "count": 3,
+    "id": "betternether:cincinnasite_forged"
+  },
+  "overrides": {
+    "2+": {
+      "count": 4
+    }
+  }
+}

@@ -23,10 +23,7 @@
 
     // Remove unused ores from Basic End Ore
     "beo:end_uranium_ore",
-    "beo:end_osmium_ore",
-    "beo:end_silver_ore",
     "beo:end_lead_ore",
-    "beo:end_tin_ore",
     "beo:end_nickel_ore",
     "beo:end_aluminum_ore",
 
@@ -78,10 +75,7 @@
 
     // Remove unused ores from Basic Nether Ore
     "bno:nether_uranium_ore",
-    "bno:nether_osmium_ore",
-    "bno:nether_silver_ore",
     "bno:nether_lead_ore",
-    "bno:nether_tin_ore",
     "bno:nether_nickel_ore",
     "bno:nether_aluminum_ore",
 
@@ -130,6 +124,11 @@
     "bno:nickel_nugget",
     "bno:aluminum_nugget",
     "bno:copper_nugget",
+
+    "create:crushed_raw_uranium",
+    "create:crushed_raw_lead",
+    "create:crushed_raw_aluminum",
+    "create:crushed_raw_nickel",
 
     "create:dough",
     "naturalist:cooked_egg"

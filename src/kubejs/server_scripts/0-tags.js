@@ -766,6 +766,10 @@ function registerOresTags(event) {
     "bno:nether_redstone_ore",
     "bno:nether_emerald_ore",
     "bno:nether_lapis_ore",
+    "bno:nether_zinc_ore",
+    "bno:nether_tin_ore",
+    "bno:nether_silver_ore",
+    "bno:nether_osmium_ore",
   ];
 
   const endOres = [
@@ -777,6 +781,10 @@ function registerOresTags(event) {
     "beo:end_emerald_ore",
     "beo:end_lapis_ore",
     "beo:end_gold_ore",
+    "beo:end_zinc_ore",
+    "beo:end_tin_ore",
+    "beo:end_silver_ore",
+    "beo:end_osmium_ore",
   ];
 
   addMissingDimensionOres(event, "nether", netherOres);
@@ -788,7 +796,9 @@ ServerEvents.tags("item", (event) => {
   registerOriginsMeat(event);
   registerEggs(event);
   registerImmersiveWeatheringFlammable(event);
+  registerNonFlammableWoods(event);
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
+  event.add("origins:shield", "mythicmetals:stormyx_shield");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 

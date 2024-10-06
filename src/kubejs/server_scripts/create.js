@@ -222,6 +222,14 @@ function registerOresEveryDimensionRecipes(event) {
     },
   ];
 
+  event.remove({
+    input: "#c:ores_in_ground/end_stone",
+    type: "create:crushing",
+  });
+  event.remove({
+    input: "#c:ores_in_ground/netherrack",
+    type: "create:crushing",
+  });
   ores.forEach((ore) => {
     const { stone, item, resultItem, count } = ore;
     addCrushingRecipe(
