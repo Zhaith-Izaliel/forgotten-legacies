@@ -346,7 +346,7 @@ metafile = true
 
 [[files]]
 file = "mods/end-respawn-anchor.pw.toml"
-hash = "a4f4e009b40ab3efddeb829c3e6bbd24560dc94a35867e8570f4dc313ba0c0a0"
+hash = "be67f9c12f97db98ef2c36dd526176f263e2390354109bf9aa7c113ce3c443fb"
 metafile = true
 
 [[files]]
@@ -466,7 +466,7 @@ metafile = true
 
 [[files]]
 file = "mods/glitchcore.pw.toml"
-hash = "919b302146668bcd3e0116d38e74b5959f210cae0ee08d44587ae2655b6ce889"
+hash = "ce32d8b4c3dce5b957678b6db62316ad998d20b39bf1d5d0a9110fc390296d69"
 metafile = true
 
 [[files]]
@@ -561,7 +561,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "18f0f608c23f3dcaa9dfc79534bcfba4ef09087664cafde4c2efd2ddee3ab165"
+hash = "f26f910e08ca5590882280b6fec28516492b0a229d8dd9fcfaf3df054de12cad"
 metafile = true
 
 [[files]]
@@ -646,7 +646,12 @@ metafile = true
 
 [[files]]
 file = "mods/puzzles-lib.pw.toml"
-hash = "e0718fa0563cabd944fddf89bcef0e30aad2d5e511e3a746afa6ed2a9c3d076b"
+hash = "5dbd17b4eb5a496d819cc5d02c683733735bbdc30cd3cc79d3ad1873a9ec67e4"
+metafile = true
+
+[[files]]
+file = "mods/ready-player-fun.pw.toml"
+hash = "18e5db664e5141260b0fb595a99f13557779b0faf7f9c894010690f63c977c90"
 metafile = true
 
 [[files]]
