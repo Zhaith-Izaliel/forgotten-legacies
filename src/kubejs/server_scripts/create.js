@@ -99,13 +99,19 @@ function addMixingRecipe(event, ingredients, results, heatRequirement) {
  * @param {String} stone - The stone the crushing recipe should return when crushing the ore.
  * @returns {Array} - The array of results
  **/
-function getOreCrushingResult(item, count, stone) {
-  return [
+function getOreCrushingResult(item, count, stone, bonus) {
+  const result = [
     { item: item, count: count },
     { item: item, chance: 0.25 },
     { item: "create:experience_nugget", chance: 0.75 },
     { item: stone, chance: 0.125 },
   ];
+
+  if (bonus) {
+    result.push(bonus);
+  }
+
+  return result;
 }
 
 function registerBetterArcheologyRecipes(event) {
@@ -116,7 +122,7 @@ function registerBetterArcheologyRecipes(event) {
   );
 }
 
-function registerOresEveryDimensionRecipes(event) {
+function registerOresCrushing(event) {
   const ores = [
     {
       item: "beo:end_zinc_ore",
@@ -127,6 +133,42 @@ function registerOresEveryDimensionRecipes(event) {
     {
       item: "bno:nether_zinc_ore",
       resultItem: "create:crushed_raw_zinc",
+      count: 3,
+      stone: "minecraft:netherrack",
+    },
+    {
+      item: "beo:end_tin_ore",
+      resultItem: "create:crushed_raw_tin",
+      count: 3,
+      stone: "minecraft:end_stone",
+    },
+    {
+      item: "bno:nether_tin_ore",
+      resultItem: "create:crushed_raw_tin",
+      count: 3,
+      stone: "minecraft:netherrack",
+    },
+    {
+      item: "beo:end_osmium_ore",
+      resultItem: "create:crushed_raw_osmium",
+      count: 2,
+      stone: "minecraft:end_stone",
+    },
+    {
+      item: "bno:nether_osmium_ore",
+      resultItem: "create:crushed_raw_osmium",
+      count: 2,
+      stone: "minecraft:netherrack",
+    },
+    {
+      item: "beo:end_silver_ore",
+      resultItem: "create:crushed_raw_silver",
+      count: 3,
+      stone: "minecraft:end_stone",
+    },
+    {
+      item: "bno:nether_silver_ore",
+      resultItem: "create:crushed_raw_silver",
       count: 3,
       stone: "minecraft:netherrack",
     },
@@ -220,22 +262,263 @@ function registerOresEveryDimensionRecipes(event) {
       count: 14,
       stone: "minecraft:netherrack",
     },
+
+    {
+      item: "mythicmetals:adamantite_ore",
+      resultItem: "mythicmetals:raw_adamantite",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_adamantite_ore",
+      resultItem: "mythicmetals:raw_adamantite",
+      count: 2,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:aquarium_ore",
+      resultItem: "mythicmetals:raw_aquarium",
+      count: 2,
+      stone: "minecraft:cobblestone",
+      bonus: {
+        item: "mythicmetals:aquarium_pearl",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:banglum_ore",
+      resultItem: "mythicmetals:raw_banglum",
+      count: 2,
+      stone: "minecraft:cobblestone",
+      bonus: {
+        item: "mythicmetals:banglum_chunk",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:nether_banglum_ore",
+      resultItem: "mythicmetals:raw_banglum",
+      count: 2,
+      stone: "minecraft:netherrack",
+      bonus: {
+        item: "mythicmetals:banglum_chunk",
+        chance: 0.07,
+      },
+    },
+    {
+      item: "mythicmetals:carmot_ore",
+      resultItem: "mythicmetals:raw_carmot",
+      count: 1,
+      stone: "minecraft:cobblestone",
+      bonus: {
+        item: "mythicmetals:carmot_stone",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:deepslate_carmot_ore",
+      resultItem: "mythicmetals:raw_carmot",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+      bonus: {
+        item: "mythicmetals:carmot_stone",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:stormyx_ore",
+      resultItem: "mythicmetals:raw_stormyx",
+      count: 1,
+      stone: "minecraft:netherrack",
+      bonus: {
+        item: "mythicmetals:stormyx_shell",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:blackstone_stormyx_ore",
+      resultItem: "mythicmetals:raw_stormyx",
+      count: 1,
+      stone: "minecraft:blackstone",
+      bonus: {
+        item: "mythicmetals:stormyx_shell",
+        chance: 0.05,
+      },
+    },
+    {
+      item: "mythicmetals:tin_ore",
+      resultItem: "create:crushed_raw_tin",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:osmium_ore",
+      resultItem: "create:crushed_raw_osmium",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:silver_ore",
+      resultItem: "create:crushed_raw_silver",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:manganese_ore",
+      resultItem: "mythicmetals:raw_manganese",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:quadrillum_ore",
+      resultItem: "mythicmetals:raw_quadrillum",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:midas_gold_ore",
+      resultItem: "mythicmetals:raw_midas_gold",
+      count: 2,
+      stone: "minecraft:netherrack",
+    },
+    {
+      item: "mythicmetals:palladium_ore",
+      resultItem: "mythicmetals:raw_palladium",
+      count: 1,
+      stone: "minecraft:netherrack",
+    },
+    {
+      item: "mythicmetals:kyber_ore",
+      resultItem: "mythicmetals:raw_kyber",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:calcite_kyber_ore",
+      resultItem: "mythicmetals:raw_kyber",
+      count: 1,
+      stone: "minecraft:calcite",
+    },
+    {
+      item: "mythicmetals:starrite_ore",
+      resultItem: "mythicmetals:starrite",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:calcite_starrite_ore",
+      resultItem: "mythicmetals:starrite",
+      count: 1,
+      stone: "minecraft:calcite",
+    },
+    {
+      item: "mythicmetals:end_stone_starrite_ore",
+      resultItem: "mythicmetals:starrite",
+      count: 1,
+      stone: "minecraft:end_stone",
+    },
+    {
+      item: "mythicmetals:mythril_ore",
+      resultItem: "mythicmetals:raw_mythril",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_mythril_ore",
+      resultItem: "mythicmetals:raw_mythril",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:orichalcum_ore",
+      resultItem: "mythicmetals:raw_orichalcum",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_orichalcum_ore",
+      resultItem: "mythicmetals:raw_orichalcum",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:tuff_orichalcum_ore",
+      resultItem: "mythicmetals:raw_orichalcum",
+      count: 1,
+      stone: "minecraft:tuff",
+    },
+    {
+      item: "mythicmetals:smooth_basalt_orichalcum_ore",
+      resultItem: "mythicmetals:raw_orichalcum",
+      count: 1,
+      stone: "minecraft:basalt",
+    },
+    {
+      item: "mythicmetals:morkite_ore",
+      resultItem: "mythicmetals:morkite",
+      count: 2,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_morkite_ore",
+      resultItem: "mythicmetals:morkite",
+      count: 2,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:prometheum_ore",
+      resultItem: "mythicmetals:raw_prometheum",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_prometheum_ore",
+      resultItem: "mythicmetals:raw_prometheum",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:runite_ore",
+      resultItem: "mythicmetals:raw_runite",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_runite_ore",
+      resultItem: "mythicmetals:raw_runite",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+    },
+    {
+      item: "mythicmetals:unobtainium_ore",
+      resultItem: "mythicmetals:unobtainium",
+      count: 1,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "mythicmetals:deepslate_unobtainium_ore",
+      resultItem: "mythicmetals:unobtainium",
+      count: 1,
+      stone: "minecraft:cobbled_deepslate",
+    },
   ];
 
   event.remove({
     input: "#c:ores_in_ground/end_stone",
     type: "create:crushing",
   });
+
   event.remove({
     input: "#c:ores_in_ground/netherrack",
     type: "create:crushing",
   });
+
   ores.forEach((ore) => {
-    const { stone, item, resultItem, count } = ore;
+    const { stone, item, resultItem, count, bonus } = ore;
     addCrushingRecipe(
       event,
       [{ item: item }],
-      getOreCrushingResult(resultItem, count, stone),
+      getOreCrushingResult(resultItem, count, stone, bonus),
       350,
     );
   });
@@ -353,7 +636,7 @@ function registerBetternetherRecipes(event) {
 
 ServerEvents.recipes((event) => {
   registerBetterArcheologyRecipes(event);
-  registerOresEveryDimensionRecipes(event);
+  registerOresCrushing(event);
   registerEndRecipes(event);
   registerBetternetherRecipes(event);
 });

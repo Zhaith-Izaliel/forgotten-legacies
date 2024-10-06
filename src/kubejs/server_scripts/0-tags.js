@@ -43,7 +43,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:nether_reed_planks",
     "betternether:nether_reed_fence",
-    "betternether:nether_reed_fence_gate",
+    "betternether:netherfence_gate",
     "betternether:nether_reed_stairs",
     "betternether:nether_reed_slab",
     "betternether:nether_reed_button",
@@ -57,7 +57,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:stalagnate_planks",
     "betternether:stalagnate_fence",
-    "betternether:stalagnate_fence_gate",
+    "betternether:stalagence_gate",
     "betternether:stalagnate_stairs",
     "betternether:stalagnate_slab",
     "betternether:stalagnate_button",
@@ -71,7 +71,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:willow_planks",
     "betternether:willow_fence",
-    "betternether:willow_fence_gate",
+    "betternether:willow_gate",
     "betternether:willow_stairs",
     "betternether:willow_slab",
     "betternether:willow_button",
@@ -85,7 +85,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:wart_planks",
     "betternether:wart_fence",
-    "betternether:wart_fence_gate",
+    "betternether:wart_gate",
     "betternether:wart_stairs",
     "betternether:wart_slab",
     "betternether:wart_button",
@@ -99,7 +99,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:rubeus_planks",
     "betternether:rubeus_fence",
-    "betternether:rubeus_fence_gate",
+    "betternether:rubeus_gate",
     "betternether:rubeus_stairs",
     "betternether:rubeus_slab",
     "betternether:rubeus_button",
@@ -113,7 +113,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:anchor_tree_planks",
     "betternether:anchor_tree_fence",
-    "betternether:anchor_tree_fence_gate",
+    "betternether:anchor_gate",
     "betternether:anchor_tree_stairs",
     "betternether:anchor_tree_slab",
     "betternether:anchor_tree_button",
@@ -127,7 +127,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:nether_sakura_planks",
     "betternether:nether_sakura_fence",
-    "betternether:nether_sakura_fence_gate",
+    "betternether:nether_sakura_gate",
     "betternether:nether_sakura_stairs",
     "betternether:nether_sakura_slab",
     "betternether:nether_sakura_button",
@@ -141,7 +141,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:nether_mushroom_planks",
     "betternether:nether_mushroom_fence",
-    "betternether:nether_mushroom_fence_gate",
+    "betternether:nethe_mushroom_gate",
     "betternether:nether_mushroom_stairs",
     "betternether:nether_mushroom_slab",
     "betternether:nether_mushroom_button",
@@ -155,7 +155,7 @@ function registerNonFlammableWoods(event) {
 
     "betternether:mushroom_fir_planks",
     "betternether:mushroom_fir_fence",
-    "betternether:mushroom_fir_fence_gate",
+    "betternether:mushroom_fir_gate",
     "betternether:mushroom_fir_stairs",
     "betternether:mushroom_fir_slab",
     "betternether:mushroom_fir_button",
@@ -183,30 +183,136 @@ function registerImmersiveWeatheringFlammable(event) {
       item: "minecraft:bamboo_fence",
       type: "fences",
     },
+
+    // Bewitchment: Juniper Wood
+    {
+      item: "bewitchment:juniper_fence",
+      type: "fences",
+    },
+    {
+      item: "bewitchment:juniper_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "bewitchment:juniper_slab",
+      type: "slabs",
+    },
+    {
+      item: "bewitchment:juniper_stairs",
+      type: "stairs",
+    },
+    {
+      item: "bewitchment:juniper_planks",
+      type: "planks",
+    },
+
+    // Bewitchment: Cypress Wood
+    {
+      item: "bewitchment:cypress_fence",
+      type: "fences",
+    },
+    {
+      item: "bewitchment:cypress_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "bewitchment:cypress_slab",
+      type: "slabs",
+    },
+    {
+      item: "bewitchment:cypress_stairs",
+      type: "stairs",
+    },
+    {
+      item: "bewitchment:cypress_planks",
+      type: "planks",
+    },
+
+    // Bewitchment: Elder Wood
+    {
+      item: "bewitchment:elder_fence",
+      type: "fences",
+    },
+    {
+      item: "bewitchment:elder_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "bewitchment:elder_slab",
+      type: "slabs",
+    },
+    {
+      item: "bewitchment:elder_stairs",
+      type: "stairs",
+    },
+    {
+      item: "bewitchment:elder_planks",
+      type: "planks",
+    },
+
+    // Bewitchment: Dragon's Blood Wood
+    {
+      item: "bewitchment:dragons_blood_fence",
+      type: "fences",
+    },
+    {
+      item: "bewitchment:dragons_blood_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "bewitchment:dragons_blood_slab",
+      type: "slabs",
+    },
+    {
+      item: "bewitchment:dragons_blood_stairs",
+      type: "stairs",
+    },
+    {
+      item: "bewitchment:dragons_blood_planks",
+      type: "planks",
+    },
+
+    // Better Archeology: Rotten wood
     {
       item: "betterarcheology:rotten_fence",
       type: "fences",
     },
-
-    // Better End: Pythaendron
     {
-      item: "betterend:pythaendron_fence",
-      type: "fences",
-    },
-    {
-      item: "betterend:pythaendron_fence_gate",
+      item: "betterarcheology:rotten_fence_gate",
       type: "fence_gates",
     },
     {
-      item: "betterend:pythaendron_slab",
+      item: "betterarcheology:rotten_slab",
       type: "slabs",
     },
     {
-      item: "betterend:pythaendron_stairs",
+      item: "betterarcheology:rotten_stairs",
       type: "stairs",
     },
     {
-      item: "betterend:pythaendron_planks",
+      item: "betterarcheology:rotten_planks",
+      type: "planks",
+    },
+
+    // Better End: Pythaendron
+    {
+      item: "betterend:pythadendron_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:pythadendron_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:pythadendron_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:pythadendron_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:pythadendron_planks",
       type: "planks",
     },
 
@@ -216,7 +322,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:dragon_tree_fence_gate",
+      item: "betterend:dragon_tree_gate",
       type: "fence_gates",
     },
     {
@@ -238,7 +344,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:helix_tree_fence_gate",
+      item: "betterend:helix_tree_gate",
       type: "fence_gates",
     },
     {
@@ -260,7 +366,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:umbrella_tree_fence_gate",
+      item: "betterend:umbrella_tree_gate",
       type: "fence_gates",
     },
     {
@@ -282,7 +388,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:mossy_glowshroom_fence_gate",
+      item: "betterend:mossy_glowshroom_gate",
       type: "fence_gates",
     },
     {
@@ -304,7 +410,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:tenanea_fence_gate",
+      item: "betterend:tenanea_gate",
       type: "fence_gates",
     },
     {
@@ -326,7 +432,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:jellyshroom_fence_gate",
+      item: "betterend:jellyshroom_gate",
       type: "fence_gates",
     },
     {
@@ -348,7 +454,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:lucernia_fence_gate",
+      item: "betterend:lucernia_gate",
       type: "fence_gates",
     },
     {
@@ -370,7 +476,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:lacugrove_fence_gate",
+      item: "betterend:lacugrove_gate",
       type: "fence_gates",
     },
     {
@@ -392,7 +498,7 @@ function registerImmersiveWeatheringFlammable(event) {
       type: "fences",
     },
     {
-      item: "betterend:end_lotus_fence_gate",
+      item: "betterend:end_lotus_gate",
       type: "fence_gates",
     },
     {
@@ -799,6 +905,7 @@ ServerEvents.tags("item", (event) => {
   registerNonFlammableWoods(event);
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   event.add("origins:shield", "mythicmetals:stormyx_shield");
+  event.add("bewitchment:barks", "#immersive_weathering:bark");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 

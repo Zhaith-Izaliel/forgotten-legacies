@@ -66,7 +66,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "e8b9e6df301285252af7aaa3a93802d22ec84ba2d76d994733e56acf6523d787"
+hash = "c91289282c80a85d9f65916f5d507ac71d09e023415373879add08c704fc93bc"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -74,11 +74,15 @@ hash = "0b28cb2e7596f3062c97f156eb16d152033a8beb11c74da9f7e413de55801206"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "1d9c4e4b458ecca1e69a0af31d58bc6e8e8d87988c3de331d2915a97def2ecf8"
+hash = "1496354f5c434bc8649578d31d331b09a65b4528d0db27148b0424a1734198d2"
 
 [[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
 hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
+
+[[files]]
+file = "kubejs/server_scripts/immersive_weathering.js"
+hash = "52c2774f8d8c5a9888dcecd8f6ec3c11e6bf21491d1ad1a31d67d9daa8d190d6"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
@@ -107,6 +111,11 @@ metafile = true
 [[files]]
 file = "mods/altorigingui.pw.toml"
 hash = "611eabdbd20a918d55e648b024d6c961fd6774de3ce014739871886d1bebd131"
+metafile = true
+
+[[files]]
+file = "mods/amendments.pw.toml"
+hash = "7ba294e0897c1dd5017e83a45c9f39e5d01e935b72c647d4f10d489dbb50625e"
 metafile = true
 
 [[files]]
@@ -187,6 +196,11 @@ metafile = true
 [[files]]
 file = "mods/bettertrims.pw.toml"
 hash = "e81be593b3c0ce2d96db8c3342e42cb740cef058dcdf89bdd79231999cb1d9b6"
+metafile = true
+
+[[files]]
+file = "mods/bewitchment.pw.toml"
+hash = "2a2c7b00cfe1337318d55a4b8864dc14f6fc34c6d25825c3a23af983fe8abc89"
 metafile = true
 
 [[files]]
@@ -630,6 +644,11 @@ hash = "89e5cab6f92dbcfd6c2c058fc9381869fde193a431c284dbb828833e881cd344"
 metafile = true
 
 [[files]]
+file = "mods/pehkui.pw.toml"
+hash = "db2ef0d18557d56570c504142912af0d519814bf047165aa04bf24bddf026fdc"
+metafile = true
+
+[[files]]
 file = "mods/potion-blender.pw.toml"
 hash = "8e7286f80f3def0890a1237d9e3e915c31bcd82c73cfd397828b12e48aae8346"
 metafile = true
@@ -637,6 +656,11 @@ metafile = true
 [[files]]
 file = "mods/potion-cauldron.pw.toml"
 hash = "f433a39ad08a8c52dcdc52e8fbbccc407367916d8e531da5e755b65819862aed"
+metafile = true
+
+[[files]]
+file = "mods/potion-sauce.pw.toml"
+hash = "6e476294da64aac202610ef74e6cba5bf55a5278b3c6303af1e4e4a1dc5cd048"
 metafile = true
 
 [[files]]
@@ -712,6 +736,11 @@ metafile = true
 [[files]]
 file = "mods/supermartijn642s-config-lib.pw.toml"
 hash = "075b0a946ee6bc32d2eadde90257bdf53d09493978b3b7add5af49716691799e"
+metafile = true
+
+[[files]]
+file = "mods/supplementaries.pw.toml"
+hash = "97acb27ee8b31a8877f74d9376a5e2d6c81b54a3359c85e9d3cb545050b98481"
 metafile = true
 
 [[files]]
