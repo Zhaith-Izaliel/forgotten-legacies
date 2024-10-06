@@ -13,12 +13,12 @@ function addMissingDimensionOres(event, dimension, ores) {
   });
 }
 
-function addMissingOresType(event, type, ores) {
-  ores.forEach((item) => {
-    event.add(`minecraft:${type}_ores`, item);
-    event.add(`c:${type}_ores`, item);
-  });
-}
+// function addMissingOresType(event, type, ores) {
+//   ores.forEach((item) => {
+//     event.add(`minecraft:${type}_ores`, item);
+//     event.add(`c:${type}_ores`, item);
+//   });
+// }
 
 function registerEggs(event) {
   const items = ["naturalist:tortoise_egg", "naturalist:alligator_egg"];
@@ -131,58 +131,28 @@ function registerOriginsStrongArmsBlocks(event) {
 
 function registerOresTags(event) {
   const netherOres = [
-    "mysticrift_endnether_ores:netherrack_iron_ore",
-    "mysticrift_endnether_ores:netherrack_coal_ore",
-    "mysticrift_endnether_ores:netherrack_copper_ore",
-    "mysticrift_endnether_ores:netherrack_diamond_ore",
-    "mysticrift_endnether_ores:netherrack_redstone_ore",
-    "mysticrift_endnether_ores:netherrack_emerald_ore",
-    "mysticrift_endnether_ores:netherrack_lapis_ore",
+    "bno:nether_iron_ore",
+    "bno:nether_coal_ore",
+    "bno:nether_copper_ore",
+    "bno:nether_diamond_ore",
+    "bno:nether_redstone_ore",
+    "bno:nether_emerald_ore",
+    "bno:nether_lapis_ore",
   ];
 
   const endOres = [
-    "mysticrift_endnether_ores:iron_end_ore",
-    "mysticrift_endnether_ores:coal_end_ore",
-    "mysticrift_endnether_ores:copper_end_ore",
-    "mysticrift_endnether_ores:diamond_end_ore",
-    "mysticrift_endnether_ores:redstone_end_ore",
-    "mysticrift_endnether_ores:emerald_end_ore",
-    "mysticrift_endnether_ores:lapis_end_ore",
-    "mysticrift_endnether_ores:gold_end_ore",
+    "beo:end_iron_ore",
+    "beo:end_coal_ore",
+    "beo:end_copper_ore",
+    "beo:end_diamond_ore",
+    "beo:end_redstone_ore",
+    "beo:end_emerald_ore",
+    "beo:end_lapis_ore",
+    "beo:end_gold_ore",
   ];
 
   addMissingDimensionOres(event, "nether", netherOres);
   addMissingDimensionOres(event, "end", endOres);
-
-  addMissingOresType(event, "iron", [
-    "mysticrift_endnether_ores:netherrack_iron_ore",
-    "mysticrift_endnether_ores:iron_end_ore",
-  ]);
-  addMissingOresType(event, "gold", ["mysticrift_endnether_ores:gold_end_ore"]);
-  addMissingOresType(event, "copper", [
-    "mysticrift_endnether_ores:netherrack_copper_ore",
-    "mysticrift_endnether_ores:copper_end_ore",
-  ]);
-  addMissingOresType(event, "coal", [
-    "mysticrift_endnether_ores:netherrack_coal_ore",
-    "mysticrift_endnether_ores:coal_end_ore",
-  ]);
-  addMissingOresType(event, "diamond", [
-    "mysticrift_endnether_ores:netherrack_diamond_ore",
-    "mysticrift_endnether_ores:diamond_end_ore",
-  ]);
-  addMissingOresType(event, "emerald", [
-    "mysticrift_endnether_ores:netherrack_emerald_ore",
-    "mysticrift_endnether_ores:emerald_end_ore",
-  ]);
-  addMissingOresType(event, "lapis", [
-    "mysticrift_endnether_ores:netherrack_lapis_ore",
-    "mysticrift_endnether_ores:lapis_end_ore",
-  ]);
-  addMissingOresType(event, "redstone", [
-    "mysticrift_endnether_ores:netherrack_redstone_ore",
-    "mysticrift_endnether_ores:redstone_end_ore",
-  ]);
 }
 
 ServerEvents.tags("item", (event) => {

@@ -14,11 +14,23 @@ hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "71a7d1f35154c4e840d8ce8297466f95b96ec09ca90e8a4638a6a131305aef70"
+hash = "d2a6e10f2912f0174dac9b1729bfdb390308af39a2b778106a88f4e98708d0bd"
+
+[[files]]
+file = "config/beo-common.json5"
+hash = "3a44de823ce2f09bfab23f97acda3e74a2a36881d1169ad6bd7d9cb9c231e015"
+
+[[files]]
+file = "config/bno-common.json5"
+hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "798a67c7a50ea7d7e840de1a75c6474c60807312b9d492a1e9b525e0f9b06117"
+hash = "13eb61bc23e050d137303ba111dee76efc70253eb1b01e582ea91d52635cda24"
+
+[[files]]
+file = "config/modpack-update-checker-info.txt"
+hash = "9c8e32f8a9db652822db7b6ebe9ac833813600ec60a09c122aa413397068f0f0"
 
 [[files]]
 file = "config/modpack-update-checker/config.json"
@@ -54,7 +66,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "89edc0a6dd97e006942b096c9d3d94911053fc9c80908db7b95aec1f6d30507f"
+hash = "db5237c94e66a8dc183b1be10d911833529f4da4ad3dd930eb166475c5233ce2"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -62,11 +74,15 @@ hash = "6082028dab9e77ec169f83a12a3ce4e22fff67407378c95bd1d1468548aa8922"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "87aad7a4f9684f94f9eb1307242432faf4d67af65ec273ffe42d8d6e639ae153"
+hash = "8b1d047454f6832235e148e971b0496933c368a012ac920261312f8a50bbd697"
 
 [[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
 hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
+
+[[files]]
+file = "kubejs/server_scripts/loot.js"
+hash = "a607ca3adce8fefbbc4c24a2072e2074adb0ffde461a2d09c48184c1ac60a677"
 
 [[files]]
 file = "mods/allaybottle.pw.toml"
@@ -111,6 +127,16 @@ metafile = true
 [[files]]
 file = "mods/bartering-station.pw.toml"
 hash = "3f3094de80c370f4cdbc1a3ffeaed34c65d1a151ae7b5204ee00ab78fe9f5e8e"
+metafile = true
+
+[[files]]
+file = "mods/basic-end-ores.pw.toml"
+hash = "c8a8325fcc44fdba216f9dda964093702086e14c398eef6a071cbd3733a231c2"
+metafile = true
+
+[[files]]
+file = "mods/basic-nether-ores.pw.toml"
+hash = "b3160e7e97591b1be8d51b818b9e9991cb2a43360c1ee84c860c10b4145804c3"
 metafile = true
 
 [[files]]
@@ -241,6 +267,11 @@ metafile = true
 [[files]]
 file = "mods/debugify.pw.toml"
 hash = "4ba45966a267b774f5d83442c3c43d740f55e11a910e117e50c046b4f77b5c66"
+metafile = true
+
+[[files]]
+file = "mods/difficulty.pw.toml"
+hash = "64fbd73858e5efb40c661e81e00cf24cb3009210639b739c1da61cecfb756d00"
 metafile = true
 
 [[files]]
@@ -531,11 +562,6 @@ metafile = true
 [[files]]
 file = "mods/mysticpotions.pw.toml"
 hash = "d29d5519a5a3ee2b47f2afd96d0ea8a3d8003c873e9ed8b1f8d1c9e5801797fd"
-metafile = true
-
-[[files]]
-file = "mods/mysticrift-end-nether-ores.pw.toml"
-hash = "0f93adf92eb3575818385363295f359ea1098c682b4636d67a97bdd09b0c0d95"
 metafile = true
 
 [[files]]
