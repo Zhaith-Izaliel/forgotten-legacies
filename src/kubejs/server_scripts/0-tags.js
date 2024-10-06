@@ -13,6 +13,10 @@ function addMissingDimensionOres(event, dimension, ores) {
   });
 }
 
+function addImmersiveWeatheringFlammable(event, item, type) {
+  event.add(`immersive_weathering:flammable_${type}`, item);
+}
+
 // function addMissingOresType(event, type, ores) {
 //   ores.forEach((item) => {
 //     event.add(`minecraft:${type}_ores`, item);
@@ -25,6 +29,630 @@ function registerEggs(event) {
 
   items.forEach((item) => {
     event.add("c:eggs", item);
+  });
+}
+
+function registerNonFlammableWoods(event) {
+  const items = [
+    "betternether:warped_door",
+    "betternether:warped_chest",
+    "betternether:warped_barrel",
+    "betternether:crimson_door",
+    "betternether:crimson_chest",
+    "betternether:crimson_barrel",
+
+    "betternether:nether_reed_planks",
+    "betternether:nether_reed_fence",
+    "betternether:nether_reed_fence_gate",
+    "betternether:nether_reed_stairs",
+    "betternether:nether_reed_slab",
+    "betternether:nether_reed_button",
+    "betternether:nether_reed_plate",
+    "betternether:nether_reed_trapdoor",
+    "betternether:nether_reed_door",
+    "betternether:nether_reed_chest",
+    "betternether:nether_reed_barrel",
+    "betternether:nether_reed_roof_stairs",
+    "betternether:nether_reed_roof_slab",
+
+    "betternether:stalagnate_planks",
+    "betternether:stalagnate_fence",
+    "betternether:stalagnate_fence_gate",
+    "betternether:stalagnate_stairs",
+    "betternether:stalagnate_slab",
+    "betternether:stalagnate_button",
+    "betternether:stalagnate_plate",
+    "betternether:stalagnate_trapdoor",
+    "betternether:stalagnate_door",
+    "betternether:stalagnate_chest",
+    "betternether:stalagnate_barrel",
+    "betternether:stalagnate_roof_stairs",
+    "betternether:stalagnate_roof_slab",
+
+    "betternether:willow_planks",
+    "betternether:willow_fence",
+    "betternether:willow_fence_gate",
+    "betternether:willow_stairs",
+    "betternether:willow_slab",
+    "betternether:willow_button",
+    "betternether:willow_plate",
+    "betternether:willow_trapdoor",
+    "betternether:willow_door",
+    "betternether:willow_chest",
+    "betternether:willow_barrel",
+    "betternether:willow_roof_stairs",
+    "betternether:willow_roof_slab",
+
+    "betternether:wart_planks",
+    "betternether:wart_fence",
+    "betternether:wart_fence_gate",
+    "betternether:wart_stairs",
+    "betternether:wart_slab",
+    "betternether:wart_button",
+    "betternether:wart_plate",
+    "betternether:wart_trapdoor",
+    "betternether:wart_door",
+    "betternether:wart_chest",
+    "betternether:wart_barrel",
+    "betternether:wart_roof_stairs",
+    "betternether:wart_roof_slab",
+
+    "betternether:rubeus_planks",
+    "betternether:rubeus_fence",
+    "betternether:rubeus_fence_gate",
+    "betternether:rubeus_stairs",
+    "betternether:rubeus_slab",
+    "betternether:rubeus_button",
+    "betternether:rubeus_plate",
+    "betternether:rubeus_trapdoor",
+    "betternether:rubeus_door",
+    "betternether:rubeus_chest",
+    "betternether:rubeus_barrel",
+    "betternether:rubeus_roof_stairs",
+    "betternether:rubeus_roof_slab",
+
+    "betternether:anchor_tree_planks",
+    "betternether:anchor_tree_fence",
+    "betternether:anchor_tree_fence_gate",
+    "betternether:anchor_tree_stairs",
+    "betternether:anchor_tree_slab",
+    "betternether:anchor_tree_button",
+    "betternether:anchor_tree_plate",
+    "betternether:anchor_tree_trapdoor",
+    "betternether:anchor_tree_door",
+    "betternether:anchor_tree_chest",
+    "betternether:anchor_tree_barrel",
+    "betternether:anchor_tree_roof_stairs",
+    "betternether:anchor_tree_roof_slab",
+
+    "betternether:nether_sakura_planks",
+    "betternether:nether_sakura_fence",
+    "betternether:nether_sakura_fence_gate",
+    "betternether:nether_sakura_stairs",
+    "betternether:nether_sakura_slab",
+    "betternether:nether_sakura_button",
+    "betternether:nether_sakura_plate",
+    "betternether:nether_sakura_trapdoor",
+    "betternether:nether_sakura_door",
+    "betternether:nether_sakura_chest",
+    "betternether:nether_sakura_barrel",
+    "betternether:nether_sakura_roof_stairs",
+    "betternether:nether_sakura_roof_slab",
+
+    "betternether:nether_mushroom_planks",
+    "betternether:nether_mushroom_fence",
+    "betternether:nether_mushroom_fence_gate",
+    "betternether:nether_mushroom_stairs",
+    "betternether:nether_mushroom_slab",
+    "betternether:nether_mushroom_button",
+    "betternether:nether_mushroom_plate",
+    "betternether:nether_mushroom_trapdoor",
+    "betternether:nether_mushroom_door",
+    "betternether:nether_mushroom_chest",
+    "betternether:nether_mushroom_barrel",
+    "betternether:nether_mushroom_roof_stairs",
+    "betternether:nether_mushroom_roof_slab",
+
+    "betternether:mushroom_fir_planks",
+    "betternether:mushroom_fir_fence",
+    "betternether:mushroom_fir_fence_gate",
+    "betternether:mushroom_fir_stairs",
+    "betternether:mushroom_fir_slab",
+    "betternether:mushroom_fir_button",
+    "betternether:mushroom_fir_plate",
+    "betternether:mushroom_fir_trapdoor",
+    "betternether:mushroom_fir_door",
+    "betternether:mushroom_fir_chest",
+    "betternether:mushroom_fir_barrel",
+    "betternether:mushroom_fir_roof_stairs",
+    "betternether:mushroom_fir_roof_slab",
+  ];
+
+  items.forEach((item) => {
+    event.add("minecraft:non_flammable_wood", item);
+  });
+}
+
+function registerImmersiveWeatheringFlammable(event) {
+  const items = [
+    {
+      item: "minecraft:cherry_fence",
+      type: "fences",
+    },
+    {
+      item: "minecraft:bamboo_fence",
+      type: "fences",
+    },
+    {
+      item: "betterarcheology:rotten_fence",
+      type: "fences",
+    },
+
+    // Better End: Pythaendron
+    {
+      item: "betterend:pythaendron_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:pythaendron_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:pythaendron_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:pythaendron_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:pythaendron_planks",
+      type: "planks",
+    },
+
+    // Better End: Dragon Tree
+    {
+      item: "betterend:dragon_tree_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:dragon_tree_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:dragon_tree_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:dragon_tree_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:dragon_tree_planks",
+      type: "planks",
+    },
+
+    // Better End: Helix Tree
+    {
+      item: "betterend:helix_tree_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:helix_tree_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:helix_tree_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:helix_tree_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:helix_tree_planks",
+      type: "planks",
+    },
+
+    // Better End: Umbrella Tree
+    {
+      item: "betterend:umbrella_tree_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:umbrella_tree_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:umbrella_tree_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:umbrella_tree_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:umbrella_tree_planks",
+      type: "planks",
+    },
+
+    // Better End: Mossy Glowshroom
+    {
+      item: "betterend:mossy_glowshroom_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:mossy_glowshroom_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:mossy_glowshroom_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:mossy_glowshroom_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:mossy_glowshroom_planks",
+      type: "planks",
+    },
+
+    // Better End: Tenanea
+    {
+      item: "betterend:tenanea_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:tenanea_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:tenanea_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:tenanea_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:tenanea_planks",
+      type: "planks",
+    },
+
+    // Better End: Jellyshroom
+    {
+      item: "betterend:jellyshroom_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:jellyshroom_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:jellyshroom_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:jellyshroom_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:jellyshroom_planks",
+      type: "planks",
+    },
+
+    // Better End: Lucernia
+    {
+      item: "betterend:lucernia_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:lucernia_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:lucernia_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:lucernia_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:lucernia_planks",
+      type: "planks",
+    },
+
+    // Better End: Lacugrove
+    {
+      item: "betterend:lacugrove_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:lacugrove_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:lacugrove_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:lacugrove_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:lacugrove_planks",
+      type: "planks",
+    },
+
+    // Better End: End Lotus
+    {
+      item: "betterend:end_lotus_fence",
+      type: "fences",
+    },
+    {
+      item: "betterend:end_lotus_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "betterend:end_lotus_slab",
+      type: "slabs",
+    },
+    {
+      item: "betterend:end_lotus_stairs",
+      type: "stairs",
+    },
+    {
+      item: "betterend:end_lotus_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Fir
+    {
+      item: "biomesoplenty:fir_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:fir_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:fir_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:fir_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:fir_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Pine
+    {
+      item: "biomesoplenty:pine_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:pine_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:pine_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:pine_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:pine_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Magic
+    {
+      item: "biomesoplenty:magic_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:magic_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:magic_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:magic_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:magic_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Redwood
+    {
+      item: "biomesoplenty:redwood_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:redwood_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:redwood_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:redwood_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:redwood_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Mahogany
+    {
+      item: "biomesoplenty:mahogany_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:mahogany_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:mahogany_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:mahogany_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:mahogany_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Jacaranda
+    {
+      item: "biomesoplenty:jacaranda_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:jacaranda_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:jacaranda_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:jacaranda_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:jacaranda_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Palm
+    {
+      item: "biomesoplenty:palm_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:palm_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:palm_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:palm_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:palm_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Willow
+    {
+      item: "biomesoplenty:willow_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:willow_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:willow_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:willow_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:willow_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Dead
+    {
+      item: "biomesoplenty:dead_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:dead_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:dead_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:dead_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:dead_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Umbran
+    {
+      item: "biomesoplenty:umbran_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:umbran_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:umbran_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:umbran_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:umbran_planks",
+      type: "planks",
+    },
+
+    // Biomes'o Plenty: Empyreal
+    {
+      item: "biomesoplenty:empyreal_fence",
+      type: "fences",
+    },
+    {
+      item: "biomesoplenty:empyreal_fence_gate",
+      type: "fence_gates",
+    },
+    {
+      item: "biomesoplenty:empyreal_slab",
+      type: "slabs",
+    },
+    {
+      item: "biomesoplenty:empyreal_stairs",
+      type: "stairs",
+    },
+    {
+      item: "biomesoplenty:empyreal_planks",
+      type: "planks",
+    },
+  ];
+
+  items.forEach((item) => {
+    addImmersiveWeatheringFlammable(event, item.item, item.type);
   });
 }
 
@@ -159,6 +787,7 @@ ServerEvents.tags("item", (event) => {
   registerOresTags(event);
   registerOriginsMeat(event);
   registerEggs(event);
+  registerImmersiveWeatheringFlammable(event);
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
