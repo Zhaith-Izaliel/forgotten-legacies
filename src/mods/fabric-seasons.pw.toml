@@ -1,13 +1,13 @@
 name = "Fabric Seasons"
-filename = "fabric-seasons-2.4.1-BETA+1.20.jar"
+filename = "fabric-seasons-2.4.2-BETA+1.20.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/KJe6y9Eu/versions/AoFUONjx/fabric-seasons-2.4.1-BETA%2B1.20.jar"
+url = "https://cdn.modrinth.com/data/KJe6y9Eu/versions/sdV8aBn8/fabric-seasons-2.4.2-BETA%2B1.20.jar"
 hash-format = "sha1"
-hash = "cfb02a0c6938a276c10e4e4d616730f0b153991a"
+hash = "635c16010a0e9003c99154b15dfc53ac0d28fd3b"
 
 [update]
 [update.modrinth]
 mod-id = "KJe6y9Eu"
-version = "AoFUONjx"
+version = "sdV8aBn8"

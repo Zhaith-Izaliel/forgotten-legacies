@@ -195,7 +195,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettertrims.pw.toml"
-hash = "e81be593b3c0ce2d96db8c3342e42cb740cef058dcdf89bdd79231999cb1d9b6"
+hash = "13d41eaa89ec5f469fb456c0ac70dea59f93ebf639007809d700cfea9a4fd3bb"
 metafile = true
 
 [[files]]
@@ -395,7 +395,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "7ccb6308ee2984751ee8dc0264bf7e00e71f36241606df020397d3a6f1ff607a"
+hash = "d2e3b2de0a7b60c43f7cbb0ec7a1203f8a9e0ddb3f59319284a52e24ef0e3a4f"
 metafile = true
 
 [[files]]
@@ -435,7 +435,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-seasons.pw.toml"
-hash = "bf85dfb8fd62da71694b9f96c76eddc80b8b2e555b4d7a366b884160510e30b9"
+hash = "d3806be21cac350030f45d22598308029b3e132702ab8ca403e384db101c33e1"
 metafile = true
 
 [[files]]
@@ -520,7 +520,7 @@ metafile = true
 
 [[files]]
 file = "mods/iris.pw.toml"
-hash = "aac37788ac1acd537a8b5b32fc2489cddf8034f196f7f38c0755837764b4f01d"
+hash = "a4ead715d6d053581edbbecac7d8cdae57d941503d0ccec8aca5ef26ba3b1341"
 metafile = true
 
 [[files]]

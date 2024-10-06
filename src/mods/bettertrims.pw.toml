@@ -1,13 +1,13 @@
 name = "BetterTrims"
-filename = "BetterTrims-3.2.4-fabric+1.20.1.jar"
+filename = "BetterTrims-3.2.5-fabric+1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/98ytUvlc/versions/M6mlkA3t/BetterTrims-3.2.4-fabric%2B1.20.1.jar"
+url = "https://cdn.modrinth.com/data/98ytUvlc/versions/kFToMrGp/BetterTrims-3.2.5-fabric%2B1.20.1.jar"
 hash-format = "sha1"
-hash = "2b9888da7ec1af21f247fc1a86c3b715bf317c99"
+hash = "2d7d3044f33f6351ccedb0b90732d37881016699"
 
 [update]
 [update.modrinth]
 mod-id = "98ytUvlc"
-version = "M6mlkA3t"
+version = "kFToMrGp"
