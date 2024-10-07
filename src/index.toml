@@ -684,11 +684,6 @@ hash = "4407cfe2230b77e9c014117744b6389178c3e33dd70cac59f93acee19d05e325"
 metafile = true
 
 [[files]]
-file = "mods/purecoppertools.pw.toml"
-hash = "1b379a473653ba6c6672835d5a67d68b5492057af361a6c3c8a72a4442c75f8c"
-metafile = true
-
-[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "5dbd17b4eb5a496d819cc5d02c683733735bbdc30cd3cc79d3ad1873a9ec67e4"
 metafile = true
