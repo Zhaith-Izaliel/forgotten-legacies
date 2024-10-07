@@ -16,7 +16,7 @@ function processIngredientsWithCount(ingredients) {
   const processedIngredients = [];
 
   ingredients.forEach((item) => {
-    if (item.count !== null) {
+    if (item.count) {
       const { count } = item;
       delete item.count;
       for (let i = 0; i < count; i++) {
@@ -84,9 +84,8 @@ function addPressingRecipe(event, ingredients, results) {
  * @param {'none'|'heated'|'superheated'} heatRequirement - The heat requirement of the recipe.
  */
 function addMixingRecipe(event, ingredients, results, heatRequirement) {
-  const processedIngredients = processIngredientsWithCount(ingredients);
   addCreateRecipe(event, "create:mixing", {
-    ingredients: processedIngredients,
+    ingredients: ingredients,
     results: results,
     heatRequirement: heatRequirement,
   });
@@ -124,6 +123,18 @@ function registerBetterArcheologyRecipes(event) {
 
 function registerOresCrushing(event) {
   const ores = [
+    {
+      item: "bewitchment:salt_ore",
+      resultItem: "bewitchment:salt",
+      count: 3,
+      stone: "minecraft:cobblestone",
+    },
+    {
+      item: "bewitchment:deepslate_salt_ore",
+      resultItem: "bewitchment:salt",
+      count: 3,
+      stone: "minecraft:cobbled_deepslate",
+    },
     {
       item: "beo:end_zinc_ore",
       resultItem: "create:crushed_raw_zinc",
@@ -614,6 +625,15 @@ function registerEndRecipes(event) {
   );
 }
 
+function registerSaltRecipes(event) {
+  addMixingRecipe(
+    event,
+    [{ amount: 6750, fluid: "minecraft:water", nbt: {} }],
+    [{ item: "bewitchment:salt" }],
+    "heated",
+  );
+}
+
 function registerBetternetherRecipes(event) {
   addCrushingRecipe(
     event,
@@ -639,4 +659,5 @@ ServerEvents.recipes((event) => {
   registerOresCrushing(event);
   registerEndRecipes(event);
   registerBetternetherRecipes(event);
+  registerSaltRecipes(event);
 });

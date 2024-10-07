@@ -89,6 +89,11 @@ file = "kubejs/server_scripts/loot.js"
 hash = "11aa0de170774aa500ba443acb0c41fc8f1e5adcdf434d4a12fea6d6320ca26e"
 
 [[files]]
+file = "mods/adaptive-tooltips.pw.toml"
+hash = "32d8577e634fc4084a8e3bcd1171ed1921580a020efeea2f52fe8b4a8580cade"
+metafile = true
+
+[[files]]
 file = "mods/allaybottle.pw.toml"
 hash = "9c63592028d71ac6b09fda2ee27e7c35713bfac1f465b4f390c988e01e31ad04"
 metafile = true
@@ -129,8 +134,18 @@ hash = "e3dfb2478e6bb096667d4ec89b0ddfef627747939373bdefee02f358d6e3dee1"
 metafile = true
 
 [[files]]
+file = "mods/aquamirae.pw.toml"
+hash = "ea42747450c6c385925895e98de7c1347c6e24b034bbaee198d5dfda4bb8eb1d"
+metafile = true
+
+[[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "0cbcd58c49decc0ecbccd330fcc8326e3b8769e22e1740e229f09541acf3df7f"
+metafile = true
+
+[[files]]
+file = "mods/archon.pw.toml"
+hash = "cc289958627a9104e9b916d879723b6731084675c4eab60b016132ed49dd065f"
 metafile = true
 
 [[files]]
@@ -624,6 +639,11 @@ hash = "daca71df0455767c7b6400c99f76c983b6a55bf50163e954519ce2355b42af35"
 metafile = true
 
 [[files]]
+file = "mods/obscure-api.pw.toml"
+hash = "5b96aa24048b1cea2e05b91954a25579f41c83c7008afd5c48426b579664288a"
+metafile = true
+
+[[files]]
 file = "mods/origin-furs.pw.toml"
 hash = "b206404eac25ffb0066eeb3592c2a51ef989147064b8063d41a5c82da6c5238a"
 metafile = true
@@ -716,6 +736,11 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
+metafile = true
+
+[[files]]
+file = "mods/spell-power.pw.toml"
+hash = "706cd603362fec004317ab9882101c71a27e5634d058b516c5d87fc1ddc48636"
 metafile = true
 
 [[files]]

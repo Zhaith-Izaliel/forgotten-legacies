@@ -1,3 +1,8 @@
+function addSaltTags(event, item) {
+  event.add("c:salt", item);
+  event.add("c:salt_compat", item);
+}
+
 function addMissingDimensionOres(event, dimension, ores) {
   ores.forEach((item) => {
     event.add(`c:${dimension}_ores`, item);
@@ -906,6 +911,7 @@ ServerEvents.tags("item", (event) => {
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   event.add("origins:shield", "mythicmetals:stormyx_shield");
   event.add("bewitchment:barks", "#immersive_weathering:bark");
+  addSaltTags(event, "bewitchment:salt");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 
