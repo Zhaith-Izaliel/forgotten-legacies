@@ -26,7 +26,7 @@ hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "90a803d1bc103fc4f3175ecb1b0ab876d0a33c368ee39fecaf4382d2e6709124"
+hash = "9976d3ec8ad797ff1709ca8d33a2a5f2f3b533c0f9638d56d9e24e3bfbd996fd"
 
 [[files]]
 file = "config/modpack-update-checker-info.txt"
@@ -66,7 +66,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "c91289282c80a85d9f65916f5d507ac71d09e023415373879add08c704fc93bc"
+hash = "f68055b8993435c082fd203898c07cb1a3f78e27a66793f7809c508b549184bc"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -74,11 +74,11 @@ hash = "0b28cb2e7596f3062c97f156eb16d152033a8beb11c74da9f7e413de55801206"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "1496354f5c434bc8649578d31d331b09a65b4528d0db27148b0424a1734198d2"
+hash = "29f2ea5e949bd58d5c979fe17c1fdfca8a6dc8e133b9d3b306389584f31badf3"
 
 [[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
-hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
+hash = "eb1c080ed417eca23a9febc53d9cdabb3385f751b4a0dfcb8c97bc975ad5d4f9"
 
 [[files]]
 file = "kubejs/server_scripts/immersive_weathering.js"
@@ -86,7 +86,7 @@ hash = "52c2774f8d8c5a9888dcecd8f6ec3c11e6bf21491d1ad1a31d67d9daa8d190d6"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
-hash = "11aa0de170774aa500ba443acb0c41fc8f1e5adcdf434d4a12fea6d6320ca26e"
+hash = "bcb47443fa7178730e5bf360a79eb9be461062a9dc0752a8e0b5ec4d87dd7f65"
 
 [[files]]
 file = "mods/adaptive-tooltips.pw.toml"
@@ -141,11 +141,6 @@ metafile = true
 [[files]]
 file = "mods/architectury-api.pw.toml"
 hash = "0cbcd58c49decc0ecbccd330fcc8326e3b8769e22e1740e229f09541acf3df7f"
-metafile = true
-
-[[files]]
-file = "mods/archon.pw.toml"
-hash = "cc289958627a9104e9b916d879723b6731084675c4eab60b016132ed49dd065f"
 metafile = true
 
 [[files]]
@@ -414,11 +409,6 @@ hash = "d2e3b2de0a7b60c43f7cbb0ec7a1203f8a9e0ddb3f59319284a52e24ef0e3a4f"
 metafile = true
 
 [[files]]
-file = "mods/expanded-ecosphere.pw.toml"
-hash = "ca4e172d98568eab3635b9182a6e9b30ebd359f8025ace71e169f638bb097e36"
-metafile = true
-
-[[files]]
 file = "mods/extended-drawers.pw.toml"
 hash = "06859e85abd86899e44b38c090d53f5804550aca2a23924fbb6bb1867d0b859a"
 metafile = true
@@ -511,6 +501,11 @@ metafile = true
 [[files]]
 file = "mods/iceberg.pw.toml"
 hash = "b60c351dc27fdfefbbce5c51e964e02aac963ae203f8ec3f203d841af449d3a3"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "4853c3181c353feffbe018e22ef0da37cf91e645a895067bd50de38c883bd53b"
 metafile = true
 
 [[files]]
@@ -739,11 +734,6 @@ hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
 metafile = true
 
 [[files]]
-file = "mods/spell-power.pw.toml"
-hash = "706cd603362fec004317ab9882101c71a27e5634d058b516c5d87fc1ddc48636"
-metafile = true
-
-[[files]]
 file = "mods/spice-of-fabric.pw.toml"
 hash = "6fbcbd33edab029f2bdab8c4086d8eaefc1898d3e6f3ede884f890e4f17e93b0"
 metafile = true
@@ -779,13 +769,18 @@ hash = "71231674397cc6e977caef10afa9fdd39be3b09cc0121c5168ffa8c48e65c3b6"
 metafile = true
 
 [[files]]
+file = "mods/tectonic.pw.toml"
+hash = "526b9f0b2d1128862a05ff3ffc5e039a006571e716daff753821e0f5c768a0c2"
+metafile = true
+
+[[files]]
 file = "mods/terrablender.pw.toml"
 hash = "99ae3a898041d9e7b6d2de55909287baacd6f71846e44f61f6a9420587fd7a09"
 metafile = true
 
 [[files]]
-file = "mods/tooltipfix.pw.toml"
-hash = "fe592547ec2aedf1de7add34f747f7845e103de228e2426328e9e60fe93298cc"
+file = "mods/terralith.pw.toml"
+hash = "bd294726639dc8e4be6ea5c8c69ee6691a5d9554246b6ee5f5c23dc21d4f4b52"
 metafile = true
 
 [[files]]
@@ -826,6 +821,11 @@ metafile = true
 [[files]]
 file = "mods/whats-that-slot.pw.toml"
 hash = "71ff799bf12d2f63d932254d4fedefe6f14317823660ab003fe5b1ac2c57711d"
+metafile = true
+
+[[files]]
+file = "mods/wwoo.pw.toml"
+hash = "28df223dfb6b7f35f71487224bbb630fe6db6f03a3a357bf2f15a3fafb98dd63"
 metafile = true
 
 [[files]]
