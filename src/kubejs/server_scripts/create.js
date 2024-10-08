@@ -124,18 +124,6 @@ function registerBetterArcheologyRecipes(event) {
 function registerOresCrushing(event) {
   const ores = [
     {
-      item: "bewitchment:salt_ore",
-      resultItem: "bewitchment:salt",
-      count: 3,
-      stone: "minecraft:cobblestone",
-    },
-    {
-      item: "bewitchment:deepslate_salt_ore",
-      resultItem: "bewitchment:salt",
-      count: 3,
-      stone: "minecraft:cobbled_deepslate",
-    },
-    {
       item: "beo:end_zinc_ore",
       resultItem: "create:crushed_raw_zinc",
       count: 3,
@@ -625,15 +613,6 @@ function registerEndRecipes(event) {
   );
 }
 
-function registerSaltRecipes(event) {
-  addMixingRecipe(
-    event,
-    [{ amount: 6750, fluid: "minecraft:water", nbt: {} }],
-    [{ item: "bewitchment:salt" }],
-    "heated",
-  );
-}
-
 function registerBetternetherRecipes(event) {
   addCrushingRecipe(
     event,
@@ -659,5 +638,4 @@ ServerEvents.recipes((event) => {
   registerOresCrushing(event);
   registerEndRecipes(event);
   registerBetternetherRecipes(event);
-  registerSaltRecipes(event);
 });

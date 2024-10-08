@@ -1,8 +1,3 @@
-function addSaltTags(event, item) {
-  event.add("c:salt", item);
-  event.add("c:salt_compat", item);
-}
-
 function addMissingDimensionOres(event, dimension, ores) {
   ores.forEach((item) => {
     event.add(`c:${dimension}_ores`, item);
@@ -198,94 +193,6 @@ function registerImmersiveWeatheringFlammable(event) {
     {
       item: "minecraft:bamboo_fence",
       type: "fences",
-    },
-
-    // Bewitchment: Juniper Wood
-    {
-      item: "bewitchment:juniper_fence",
-      type: "fences",
-    },
-    {
-      item: "bewitchment:juniper_fence_gate",
-      type: "fence_gates",
-    },
-    {
-      item: "bewitchment:juniper_slab",
-      type: "slabs",
-    },
-    {
-      item: "bewitchment:juniper_stairs",
-      type: "stairs",
-    },
-    {
-      item: "bewitchment:juniper_planks",
-      type: "planks",
-    },
-
-    // Bewitchment: Cypress Wood
-    {
-      item: "bewitchment:cypress_fence",
-      type: "fences",
-    },
-    {
-      item: "bewitchment:cypress_fence_gate",
-      type: "fence_gates",
-    },
-    {
-      item: "bewitchment:cypress_slab",
-      type: "slabs",
-    },
-    {
-      item: "bewitchment:cypress_stairs",
-      type: "stairs",
-    },
-    {
-      item: "bewitchment:cypress_planks",
-      type: "planks",
-    },
-
-    // Bewitchment: Elder Wood
-    {
-      item: "bewitchment:elder_fence",
-      type: "fences",
-    },
-    {
-      item: "bewitchment:elder_fence_gate",
-      type: "fence_gates",
-    },
-    {
-      item: "bewitchment:elder_slab",
-      type: "slabs",
-    },
-    {
-      item: "bewitchment:elder_stairs",
-      type: "stairs",
-    },
-    {
-      item: "bewitchment:elder_planks",
-      type: "planks",
-    },
-
-    // Bewitchment: Dragon's Blood Wood
-    {
-      item: "bewitchment:dragons_blood_fence",
-      type: "fences",
-    },
-    {
-      item: "bewitchment:dragons_blood_fence_gate",
-      type: "fence_gates",
-    },
-    {
-      item: "bewitchment:dragons_blood_slab",
-      type: "slabs",
-    },
-    {
-      item: "bewitchment:dragons_blood_stairs",
-      type: "stairs",
-    },
-    {
-      item: "bewitchment:dragons_blood_planks",
-      type: "planks",
     },
 
     // Better Archeology: Rotten wood
@@ -921,8 +828,6 @@ ServerEvents.tags("item", (event) => {
   registerNonFlammableWoods(event);
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   event.add("origins:shield", "mythicmetals:stormyx_shield");
-  event.add("bewitchment:barks", "#immersive_weathering:bark");
-  addSaltTags(event, "bewitchment:salt");
   // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 

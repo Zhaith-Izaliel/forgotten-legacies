@@ -42,7 +42,7 @@ hash = "706c2bcb48e63d7ffe81aa1d88cd7043462abb57e4c9fbf0d87fb1ca8d60c5c1"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "9976d3ec8ad797ff1709ca8d33a2a5f2f3b533c0f9638d56d9e24e3bfbd996fd"
+hash = "90a803d1bc103fc4f3175ecb1b0ab876d0a33c368ee39fecaf4382d2e6709124"
 
 [[files]]
 file = "config/modpack-update-checker-info.txt"
@@ -82,7 +82,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "181ee3053edd8d881e610cb9ab10f920985e89f58ee9d78da5ce090769399a11"
+hash = "e03a0c74ba4d23120cd802828da15018ca83d3cb36d24881d65dd55db835cbbd"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -90,15 +90,15 @@ hash = "0b28cb2e7596f3062c97f156eb16d152033a8beb11c74da9f7e413de55801206"
 
 [[files]]
 file = "kubejs/server_scripts/create.js"
-hash = "29f2ea5e949bd58d5c979fe17c1fdfca8a6dc8e133b9d3b306389584f31badf3"
+hash = "c1cd8f608508c5b302c1ecad99e06d34fa2babfd3a43fa71f729589d558e05f7"
 
 [[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
-hash = "eb1c080ed417eca23a9febc53d9cdabb3385f751b4a0dfcb8c97bc975ad5d4f9"
+hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
 
 [[files]]
 file = "kubejs/server_scripts/immersive_weathering.js"
-hash = "52c2774f8d8c5a9888dcecd8f6ec3c11e6bf21491d1ad1a31d67d9daa8d190d6"
+hash = "22a553a286d6dc932ebfad86f30e643f6020d23c96278caf893bfeb83730e6b7"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
@@ -227,11 +227,6 @@ metafile = true
 [[files]]
 file = "mods/bettertrims.pw.toml"
 hash = "13d41eaa89ec5f469fb456c0ac70dea59f93ebf639007809d700cfea9a4fd3bb"
-metafile = true
-
-[[files]]
-file = "mods/bewitchment.pw.toml"
-hash = "2a2c7b00cfe1337318d55a4b8864dc14f6fc34c6d25825c3a23af983fe8abc89"
 metafile = true
 
 [[files]]
@@ -857,6 +852,11 @@ metafile = true
 [[files]]
 file = "mods/whats-that-slot.pw.toml"
 hash = "71ff799bf12d2f63d932254d4fedefe6f14317823660ab003fe5b1ac2c57711d"
+metafile = true
+
+[[files]]
+file = "mods/wildlife-fabric.pw.toml"
+hash = "1e587287bf4e47ef56eb87a1f3159b65b137e20e147d231a79a2874fade1f07f"
 metafile = true
 
 [[files]]

@@ -21,16 +21,6 @@
     "betternether:nether_redstone_ore",
     "betternether:lapis_pile",
 
-    "bewitchment:raw_silver",
-    // "bewitchment:raw_silver_block",
-    // "bewitchment:silver_block",
-    "mythicmetals:raw_silver_block",
-    "mythicmetals:silver_block",
-    "bewitchment:silver_ingot",
-    "bewitchment:silver_nugget",
-    "bewitchment:silver_ore",
-    "bewitchment:deepslate_silver_ore",
-
     // Remove unused ores from Basic End Ore
     "beo:end_uranium_ore",
     "beo:end_lead_ore",
@@ -141,7 +131,6 @@
     "create:crushed_raw_nickel",
 
     "create:dough",
-    "createfood:salt",
     "naturalist:cooked_egg"
   ],
   // -----------------------------------------------------------

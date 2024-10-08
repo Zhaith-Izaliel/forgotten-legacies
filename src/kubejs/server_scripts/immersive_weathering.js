@@ -29,22 +29,6 @@ function addBarkRecipe(event, modId, wood) {
 function registerBarkRecipe(event) {
   const items = [
     {
-      modId: "bewitchment",
-      item: "juniper",
-    },
-    {
-      modId: "bewitchment",
-      item: "cypress",
-    },
-    {
-      modId: "bewitchment",
-      item: "elder",
-    },
-    {
-      modId: "bewitchment",
-      item: "dragons_blood",
-    },
-    {
       modId: "betterend",
       item: "mossy_glowshroom",
     },
