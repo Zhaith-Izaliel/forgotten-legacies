@@ -292,7 +292,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "c6cc756702ee4111192ef331f5cfef1df630e963380a78dde0963b464362b922"
+hash = "bf9a3e444606c85014709f679944ba0de89a2ff5ddc1621c7d73796df769454d"
 metafile = true
 
 [[files]]
@@ -332,7 +332,7 @@ metafile = true
 
 [[files]]
 file = "mods/difficulty.pw.toml"
-hash = "64fbd73858e5efb40c661e81e00cf24cb3009210639b739c1da61cecfb756d00"
+hash = "3cc8bb12a790f3654eb00a0dd984c1b7a4132229fc02ce948d277ca26e083879"
 metafile = true
 
 [[files]]
@@ -382,7 +382,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi.pw.toml"
-hash = "5e3b287b4fa8c70294fe6c08893bc76e904130b1083fbb49551357f81da0f629"
+hash = "67181d8743b7c1ea634efd876aac5ae80ae46f7ec65f8f253bcde36f448966ad"
 metafile = true
 
 [[files]]
@@ -432,7 +432,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "d2e3b2de0a7b60c43f7cbb0ec7a1203f8a9e0ddb3f59319284a52e24ef0e3a4f"
+hash = "c7c3194a0694ed59c5f4548d6a6674f61b6a467b6af549772769f23f8c27910a"
 metafile = true
 
 [[files]]
