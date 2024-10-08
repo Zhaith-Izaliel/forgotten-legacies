@@ -29,6 +29,17 @@ function addImmersiveWeatheringFlammable(event, item, type) {
 //   });
 // }
 
+function registerCompostTag(event) {
+  event.add(
+    "nethersdelight:soul_compost_activators",
+    "immersive_weathering:nulch_block",
+  );
+  event.add(
+    "farmersdelight:compost_activators",
+    "immersive_weathering:mulch_block",
+  );
+}
+
 function registerEggs(event) {
   const items = ["naturalist:tortoise_egg", "naturalist:alligator_egg"];
 
@@ -917,4 +928,5 @@ ServerEvents.tags("item", (event) => {
 
 ServerEvents.tags("block", (event) => {
   registerOriginsStrongArmsBlocks(event);
+  registerCompostTag(event);
 });

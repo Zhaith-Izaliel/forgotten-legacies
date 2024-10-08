@@ -17,8 +17,20 @@ file = "config/almostunified/unify.json"
 hash = "c04c53b44641994c0c2ff44f302ac7a22c8b969cc2c0b02675a1f3b36fccaed5"
 
 [[files]]
+file = "config/beansbackpacks-client.json5"
+hash = "fd9c6e1ea0de05c223016c8885ddd84370c325328387f560154b8860db174b2d"
+
+[[files]]
+file = "config/beansbackpacks-common.json5"
+hash = "12993131f9b708753088523c1e08fe80da1c57ea288980632540c7243d9f23ed"
+
+[[files]]
 file = "config/beo-common.json5"
 hash = "3a44de823ce2f09bfab23f97acda3e74a2a36881d1169ad6bd7d9cb9c231e015"
+
+[[files]]
+file = "config/bewitchment.json"
+hash = "79878560ca322f2c7006fdd8df933384fb851a5d337e3dd3f614a6f1af24ec84"
 
 [[files]]
 file = "config/bno-common.json5"
@@ -66,7 +78,7 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "f68055b8993435c082fd203898c07cb1a3f78e27a66793f7809c508b549184bc"
+hash = "181ee3053edd8d881e610cb9ab10f920985e89f58ee9d78da5ce090769399a11"
 
 [[files]]
 file = "kubejs/server_scripts/additional-recipes.js"
@@ -151,6 +163,11 @@ metafile = true
 [[files]]
 file = "mods/azurelib.pw.toml"
 hash = "c7197bae2df4f4a95fdcd0016cab76518350a9c87c25e55b3856c85bb5bedc62"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "d8c757f4a1f9d3abef4a3b25a889af423003a9b8af300d6e3e243f3f53f4d152"
 metafile = true
 
 [[files]]
@@ -304,6 +321,11 @@ hash = "4548d136288d54fe93c2b688e7d45b108e49767b864d6fca29fafc62bde09078"
 metafile = true
 
 [[files]]
+file = "mods/custom-default-world-preset.pw.toml"
+hash = "52e72cf93d46f5067ec17827617029d52f13afe9b4b1de3871f74b3f70358cc1"
+metafile = true
+
+[[files]]
 file = "mods/debugify.pw.toml"
 hash = "4ba45966a267b774f5d83442c3c43d740f55e11a910e117e50c046b4f77b5c66"
 metafile = true
@@ -311,6 +333,11 @@ metafile = true
 [[files]]
 file = "mods/difficulty.pw.toml"
 hash = "64fbd73858e5efb40c661e81e00cf24cb3009210639b739c1da61cecfb756d00"
+metafile = true
+
+[[files]]
+file = "mods/do-api.pw.toml"
+hash = "aa1e63de697ec8db39b302c9bd21f78fde021dd0040d9162618c06c552bc0d04"
 metafile = true
 
 [[files]]
@@ -524,6 +551,11 @@ hash = "31278d67704a56eb32d93c240e4bfd9822e1ab6047ee14d752953dd0c24dca95"
 metafile = true
 
 [[files]]
+file = "mods/inventory-essentials.pw.toml"
+hash = "60e825eef31ca96c3e59e2ee54d826a8af729886c1f6ff455fc2a2a325e50cc5"
+metafile = true
+
+[[files]]
 file = "mods/inventory-sorting.pw.toml"
 hash = "cacd5a91708f799da27924f237b9252d05438de1f9b4e3e978bf3894e8574df0"
 metafile = true
@@ -566,6 +598,26 @@ metafile = true
 [[files]]
 file = "mods/kubejs.pw.toml"
 hash = "08466e36ec0585de1c99f28e5f91566160e06283e5d69ad47c74623f72ce9385"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-beachparty.pw.toml"
+hash = "4fbada201f2f97976e56f01040976cbe7de1c96153a1a240b7a9bae2f8ae1abe"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-bloomingnature.pw.toml"
+hash = "3cb50c3f498f74c53baa2c957829814d65a9daab56fd1723d6a828dc17be4c6b"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-emi-compat.pw.toml"
+hash = "7030bfd52fd71ad123d8a805fe8a5c36120002f67f61c52e41f8c0647e388dc5"
+metafile = true
+
+[[files]]
+file = "mods/lets-do-meadow.pw.toml"
+hash = "7a998266163b86c9b86db23fee75480da9c46830c818431812e7270e004e6208"
 metafile = true
 
 [[files]]
@@ -671,11 +723,6 @@ metafile = true
 [[files]]
 file = "mods/potion-cauldron.pw.toml"
 hash = "f433a39ad08a8c52dcdc52e8fbbccc407367916d8e531da5e755b65819862aed"
-metafile = true
-
-[[files]]
-file = "mods/potion-sauce.pw.toml"
-hash = "6e476294da64aac202610ef74e6cba5bf55a5278b3c6303af1e4e4a1dc5cd048"
 metafile = true
 
 [[files]]
@@ -786,6 +833,11 @@ metafile = true
 [[files]]
 file = "mods/terralith.pw.toml"
 hash = "bd294726639dc8e4be6ea5c8c69ee6691a5d9554246b6ee5f5c23dc21d4f4b52"
+metafile = true
+
+[[files]]
+file = "mods/the-graveyard-fabric.pw.toml"
+hash = "580b8db01c91a48bef9404bc4e21637f113fd7a706b88ff31be1d0eb7e1d97fa"
 metafile = true
 
 [[files]]
