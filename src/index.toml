@@ -325,21 +325,6 @@ hash = "4548d136288d54fe93c2b688e7d45b108e49767b864d6fca29fafc62bde09078"
 metafile = true
 
 [[files]]
-file = "mods/ct-overhaul-village.pw.toml"
-hash = "b1fcf4fe4058eef79dbc50e8c8b7f809a1a6d11131d5bfa8e61afd4c5ca27baa"
-metafile = true
-
-[[files]]
-file = "mods/ctov-beautify-compat.pw.toml"
-hash = "a1c94db18b2c206b3573e5614109ce23409ce2e667d6671dcaf82bef54124eed"
-metafile = true
-
-[[files]]
-file = "mods/ctov-friends-and-foes-compat.pw.toml"
-hash = "d32052d1510b96b5138e158f01bd5e6fcecd42ebce1af34b11aa211965800f98"
-metafile = true
-
-[[files]]
 file = "mods/custom-default-world-preset.pw.toml"
 hash = "52e72cf93d46f5067ec17827617029d52f13afe9b4b1de3871f74b3f70358cc1"
 metafile = true
@@ -617,11 +602,6 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "c239c951796882b9c93e649a0dba4f2d95804441faaed707b686381b7a5c67da"
-metafile = true
-
-[[files]]
-file = "mods/lithostitched.pw.toml"
-hash = "7705910aa226b4fff562f693c9eda4b64d9f34975fe8bd77eea807b813e270d5"
 metafile = true
 
 [[files]]
