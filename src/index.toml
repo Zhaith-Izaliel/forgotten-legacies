@@ -37,6 +37,10 @@ file = "config/bno-common.json5"
 hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
+file = "config/fwaystones/config.json5"
+hash = "706c2bcb48e63d7ffe81aa1d88cd7043462abb57e4c9fbf0d87fb1ca8d60c5c1"
+
+[[files]]
 file = "config/item_obliterator.json5"
 hash = "9976d3ec8ad797ff1709ca8d33a2a5f2f3b533c0f9638d56d9e24e3bfbd996fd"
 
@@ -286,6 +290,11 @@ hash = "0360f47c1afd7385518db9df5d809344e1bcdc163e940a8744ee61b6d745b6ce"
 metafile = true
 
 [[files]]
+file = "mods/corgilib.pw.toml"
+hash = "9f20c9a6430a13fedca4c4a0a6d39891c27683dd9746bdc91465852d10d9fc42"
+metafile = true
+
+[[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "26394151533372bce2229f31c8df7f65e2deb751cc823f317cd30682381acc8f"
 metafile = true
@@ -321,6 +330,21 @@ hash = "4548d136288d54fe93c2b688e7d45b108e49767b864d6fca29fafc62bde09078"
 metafile = true
 
 [[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "b1fcf4fe4058eef79dbc50e8c8b7f809a1a6d11131d5bfa8e61afd4c5ca27baa"
+metafile = true
+
+[[files]]
+file = "mods/ctov-beautify-compat.pw.toml"
+hash = "a1c94db18b2c206b3573e5614109ce23409ce2e667d6671dcaf82bef54124eed"
+metafile = true
+
+[[files]]
+file = "mods/ctov-friends-and-foes-compat.pw.toml"
+hash = "d32052d1510b96b5138e158f01bd5e6fcecd42ebce1af34b11aa211965800f98"
+metafile = true
+
+[[files]]
 file = "mods/custom-default-world-preset.pw.toml"
 hash = "52e72cf93d46f5067ec17827617029d52f13afe9b4b1de3871f74b3f70358cc1"
 metafile = true
@@ -333,11 +357,6 @@ metafile = true
 [[files]]
 file = "mods/difficulty.pw.toml"
 hash = "3cc8bb12a790f3654eb00a0dd984c1b7a4132229fc02ce948d277ca26e083879"
-metafile = true
-
-[[files]]
-file = "mods/do-api.pw.toml"
-hash = "aa1e63de697ec8db39b302c9bd21f78fde021dd0040d9162618c06c552bc0d04"
 metafile = true
 
 [[files]]
@@ -601,28 +620,13 @@ hash = "08466e36ec0585de1c99f28e5f91566160e06283e5d69ad47c74623f72ce9385"
 metafile = true
 
 [[files]]
-file = "mods/lets-do-beachparty.pw.toml"
-hash = "4fbada201f2f97976e56f01040976cbe7de1c96153a1a240b7a9bae2f8ae1abe"
-metafile = true
-
-[[files]]
-file = "mods/lets-do-bloomingnature.pw.toml"
-hash = "3cb50c3f498f74c53baa2c957829814d65a9daab56fd1723d6a828dc17be4c6b"
-metafile = true
-
-[[files]]
-file = "mods/lets-do-emi-compat.pw.toml"
-hash = "7030bfd52fd71ad123d8a805fe8a5c36120002f67f61c52e41f8c0647e388dc5"
-metafile = true
-
-[[files]]
-file = "mods/lets-do-meadow.pw.toml"
-hash = "7a998266163b86c9b86db23fee75480da9c46830c818431812e7270e004e6208"
-metafile = true
-
-[[files]]
 file = "mods/lithium.pw.toml"
 hash = "c239c951796882b9c93e649a0dba4f2d95804441faaed707b686381b7a5c67da"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "7705910aa226b4fff562f693c9eda4b64d9f34975fe8bd77eea807b813e270d5"
 metafile = true
 
 [[files]]
@@ -688,6 +692,16 @@ metafile = true
 [[files]]
 file = "mods/obscure-api.pw.toml"
 hash = "5b96aa24048b1cea2e05b91954a25579f41c83c7008afd5c48426b579664288a"
+metafile = true
+
+[[files]]
+file = "mods/oh-the-biomes-weve-gone.pw.toml"
+hash = "1845db4b49c658c2f81c20cbe77219b4f1a3aef7cbdfa661cd569e7e5c094b43"
+metafile = true
+
+[[files]]
+file = "mods/oh-the-trees-youll-grow.pw.toml"
+hash = "0a8ec51bd99b9a569074eacd89cadf444630fceb1e6f64ffe9440069afdc1755"
 metafile = true
 
 [[files]]
