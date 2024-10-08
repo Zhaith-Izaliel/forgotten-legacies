@@ -290,11 +290,6 @@ hash = "0360f47c1afd7385518db9df5d809344e1bcdc163e940a8744ee61b6d745b6ce"
 metafile = true
 
 [[files]]
-file = "mods/corgilib.pw.toml"
-hash = "9f20c9a6430a13fedca4c4a0a6d39891c27683dd9746bdc91465852d10d9fc42"
-metafile = true
-
-[[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "26394151533372bce2229f31c8df7f65e2deb751cc823f317cd30682381acc8f"
 metafile = true
@@ -692,16 +687,6 @@ metafile = true
 [[files]]
 file = "mods/obscure-api.pw.toml"
 hash = "5b96aa24048b1cea2e05b91954a25579f41c83c7008afd5c48426b579664288a"
-metafile = true
-
-[[files]]
-file = "mods/oh-the-biomes-weve-gone.pw.toml"
-hash = "1845db4b49c658c2f81c20cbe77219b4f1a3aef7cbdfa661cd569e7e5c094b43"
-metafile = true
-
-[[files]]
-file = "mods/oh-the-trees-youll-grow.pw.toml"
-hash = "0a8ec51bd99b9a569074eacd89cadf444630fceb1e6f64ffe9440069afdc1755"
 metafile = true
 
 [[files]]
