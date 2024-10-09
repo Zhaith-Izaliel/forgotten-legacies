@@ -3,11 +3,11 @@ filename = "create-food-1.20.1-1.1.3-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/4HnO3el1/versions/F6EfEEUS/create-food-1.20.1-1.1.3-fabric.jar"
+url = "https://cdn.modrinth.com/data/4HnO3el1/versions/8bg6KBnU/create-food-1.20.1-1.1.3-fabric.jar"
 hash-format = "sha1"
-hash = "4572fc50ea4f9d0ce69c76d625c64a9d5278bbb8"
+hash = "f749f49a8b1cb65e6338c90ce6991c57a43e3569"
 
 [update]
 [update.modrinth]
 mod-id = "4HnO3el1"
-version = "F6EfEEUS"
+version = "8bg6KBnU"

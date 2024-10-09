@@ -24,6 +24,7 @@ function zip-datapacks() {
 function build-modpack() {
   rm -rf "$BUILD_DIR"
   mkdir -p "$BUILD_DIR"
+  mkdir -p "$BUILD_DIR/kubejs/data"
   cp -r -t "$BUILD_DIR" "$SRC_DIR/config" "$SRC_DIR/kubejs"
   zip-datapacks
 }

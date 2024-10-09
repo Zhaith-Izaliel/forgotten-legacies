@@ -105,6 +105,16 @@ file = "kubejs/server_scripts/loot.js"
 hash = "bcb47443fa7178730e5bf360a79eb9be461062a9dc0752a8e0b5ec4d87dd7f65"
 
 [[files]]
+file = "mods/accessories-tc-layer.pw.toml"
+hash = "856c61ddccf4a4937eaac7f355e126a1ad6a7a08206198578146e24048450585"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "44ad431dd4e21bea0e75d79dd6add7e955a5a48fa0a8c5e252a62b1b07a28c90"
+metafile = true
+
+[[files]]
 file = "mods/adaptive-tooltips.pw.toml"
 hash = "32d8577e634fc4084a8e3bcd1171ed1921580a020efeea2f52fe8b4a8580cade"
 metafile = true
@@ -291,7 +301,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "bf9a3e444606c85014709f679944ba0de89a2ff5ddc1621c7d73796df769454d"
+hash = "2f4e52dc69865f07ee5f267d6e74712206704c0eb78a400d4dffcaaf855e64c0"
 metafile = true
 
 [[files]]
@@ -530,6 +540,11 @@ hash = "4853c3181c353feffbe018e22ef0da37cf91e645a895067bd50de38c883bd53b"
 metafile = true
 
 [[files]]
+file = "mods/immersive-lanterns.pw.toml"
+hash = "832d45098e79cdd195e0fd0916b88a667da52a8e23196b9b3e355bd64eaae042"
+metafile = true
+
+[[files]]
 file = "mods/immersive-snow.pw.toml"
 hash = "adc0ccaeb349ce8cbea71dbc33918e4bd9d77c5a7631defca225bc44935a0a63"
 metafile = true
@@ -605,6 +620,16 @@ hash = "33315b872164da7d6ecb69cb3996dc2ac6d126a33eb8b7e90425874f257aa93a"
 metafile = true
 
 [[files]]
+file = "mods/majrusz-library.pw.toml"
+hash = "c2e2f7409348534023bdbe5a0ebb8644832a9d24ef728a44ad2ed143df5ce581"
+metafile = true
+
+[[files]]
+file = "mods/majruszs-accessories.pw.toml"
+hash = "c46ff8da3736b1de792bce46442d44d3e07cc88a5dc9986964eee579048883cf"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "4cd171d3f5f3e1d2948cb1b0062e742a5e85110c9e9a668f9aed5b0cebcb9c97"
 metafile = true
@@ -616,7 +641,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "f26f910e08ca5590882280b6fec28516492b0a229d8dd9fcfaf3df054de12cad"
+hash = "c85a801cd1683fb88c6292a979ae5974292763a9ea3bedae34759853e724e22d"
 metafile = true
 
 [[files]]
@@ -755,6 +780,11 @@ hash = "48690c42cc45a7dd3b94caf81d377effd119078253a158e57d60ae5de8c2e448"
 metafile = true
 
 [[files]]
+file = "mods/sodium-dynamic-lights.pw.toml"
+hash = "628982d6f9fa5cb43811d7839bc25856a20eac2a3e6438dd178dac1211bca7ba"
+metafile = true
+
+[[files]]
 file = "mods/sodium.pw.toml"
 hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
 metafile = true
@@ -820,13 +850,13 @@ hash = "d9cb22297a6a0c136d018781d9eabc772045c90e3718803cddb7922e344fd4d6"
 metafile = true
 
 [[files]]
-file = "mods/trinkets.pw.toml"
-hash = "07619668821f2aad9dbd40084ad80f25595d8715a9ef204a4a9629225729a7d9"
+file = "mods/twigs.pw.toml"
+hash = "5eff195b29b04ef06e84dc37cf1c193b70ae90b365c2c5622b76397fbdda9f45"
 metafile = true
 
 [[files]]
-file = "mods/twigs.pw.toml"
-hash = "5eff195b29b04ef06e84dc37cf1c193b70ae90b365c2c5622b76397fbdda9f45"
+file = "mods/txnilib.pw.toml"
+hash = "64e415d5f3c71d778fcb08fafeb2d444a95114dcfa74f40b1282601f5892cc6d"
 metafile = true
 
 [[files]]
@@ -842,6 +872,11 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "a7f4c9db27e6d88dff443299ba7b04418f17a60316678b14719c767194b43ff3"
+metafile = true
+
+[[files]]
+file = "mods/wakes.pw.toml"
+hash = "2c27fa315f6a06c0c56b12151417d5b3c2f6f1a551b881ffa3a54f010c63956c"
 metafile = true
 
 [[files]]
