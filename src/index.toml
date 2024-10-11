@@ -107,7 +107,7 @@ metafile = true
 
 [[files]]
 file = "mods/accessories.pw.toml"
-hash = "44ad431dd4e21bea0e75d79dd6add7e955a5a48fa0a8c5e252a62b1b07a28c90"
+hash = "fbbc11c87b7ae83618bfee50410e89e06d13ddc3a8b523d09d8307b00e58a820"
 metafile = true
 
 [[files]]
@@ -147,7 +147,7 @@ metafile = true
 
 [[files]]
 file = "mods/antique-atlas-4.pw.toml"
-hash = "dde40088d01daa55acfb09bf799cd36b44b580a20ea25dc41724d93c38c979af"
+hash = "81eb15f2c0ad52076b141fed58782a92140e1584ea31b457d65a3f53e2045aba"
 metafile = true
 
 [[files]]
@@ -452,7 +452,7 @@ metafile = true
 
 [[files]]
 file = "mods/fabric-language-kotlin.pw.toml"
-hash = "4827c2c799732112b14c0edf55062c1f33bef97d7f7d866491bb1d7d4b97e1c8"
+hash = "07620e0acf742955b2f10e73244e1828836dd8737ea6142c7c4cd03243a78b7e"
 metafile = true
 
 [[files]]
@@ -532,7 +532,7 @@ metafile = true
 
 [[files]]
 file = "mods/immersive-lanterns.pw.toml"
-hash = "832d45098e79cdd195e0fd0916b88a667da52a8e23196b9b3e355bd64eaae042"
+hash = "ffff2909d95b6892f0e79d5feff310fd1f883f0472ab801f3f160c53508aaa32"
 metafile = true
 
 [[files]]
@@ -637,7 +637,7 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "c85a801cd1683fb88c6292a979ae5974292763a9ea3bedae34759853e724e22d"
+hash = "dd7b9d6ee5966c5e5a480cbcfda7268e9b80c2cb744690889aa8430f75159e2c"
 metafile = true
 
 [[files]]
@@ -807,7 +807,7 @@ metafile = true
 
 [[files]]
 file = "mods/surveyor.pw.toml"
-hash = "8057ab65e227873389ae3ce246fe3e39bf39213b58c7170bdb6801899ea280ee"
+hash = "0a60a93056efb640a60c504f6f9f70da5dd2f792baca25a954480087a3766d57"
 metafile = true
 
 [[files]]
