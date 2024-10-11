@@ -27,8 +27,19 @@
           ]
         },
         {
+          "type": "item",
+          "name": "endrem:cryptic_eye",
+          "weight": 2.5,
+          "functions": [
+            {
+              "function": "set_count",
+              "count": 1
+            }
+          ]
+        },
+        {
           "type": "empty",
-          "weight": 92.5
+          "weight": 90
         }
       ]
     }

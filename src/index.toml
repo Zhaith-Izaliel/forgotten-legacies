@@ -93,6 +93,10 @@ file = "kubejs/server_scripts/create.js"
 hash = "c1cd8f608508c5b302c1ecad99e06d34fa2babfd3a43fa71f729589d558e05f7"
 
 [[files]]
+file = "kubejs/server_scripts/end-remastered.js"
+hash = "0efb79390df31ff48bf6bdaac183530fb2a63de70d1128dda8ad2b93d864b42b"
+
+[[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
 hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
 
@@ -615,6 +619,11 @@ hash = "c239c951796882b9c93e649a0dba4f2d95804441faaed707b686381b7a5c67da"
 metafile = true
 
 [[files]]
+file = "mods/loot-patcher.pw.toml"
+hash = "05b478749ee35d2e0347b02e7d4240b8edcb8e0dbdf899051a198a12477dc87f"
+metafile = true
+
+[[files]]
 file = "mods/lootjs.pw.toml"
 hash = "33315b872164da7d6ecb69cb3996dc2ac6d126a33eb8b7e90425874f257aa93a"
 metafile = true
@@ -707,11 +716,6 @@ metafile = true
 [[files]]
 file = "mods/patchouli.pw.toml"
 hash = "89e5cab6f92dbcfd6c2c058fc9381869fde193a431c284dbb828833e881cd344"
-metafile = true
-
-[[files]]
-file = "mods/pehkui.pw.toml"
-hash = "db2ef0d18557d56570c504142912af0d519814bf047165aa04bf24bddf026fdc"
 metafile = true
 
 [[files]]

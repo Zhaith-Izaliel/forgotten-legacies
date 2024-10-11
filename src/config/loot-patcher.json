@@ -1,0 +1,132 @@
+{
+  "patches": [
+    {
+      "target_tables": [
+        "betterdeserttemples:chests/lab"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdeserttemples/chests/lab"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdeserttemples:chests/library"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdeserttemples/chests/library"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdeserttemples:chests/pharaoh_hidden"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdeserttemples/chests/pharaoh_hidden"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdeserttemples:chests/statue"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdeserttemples/chests/statue"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdeserttemples:chests/tomb_pharaoh"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdeserttemples/chests/tomb_pharaoh"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterjungletemples:chests/treasure"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterjungletemples/chests/treasure"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterfortresses:chests/worship"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterfortresses/chests/worship"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterfortresses:chests/obsidian"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterfortresses/chests/obsidian"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:skeleton_dungeon/chests/common"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/skeleton_dungeon/chests/common"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:skeleton_dungeon/chests/middle"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/skeleton_dungeon/chests/middle"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:zombie_dungeon/chests/common"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/common"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:zombie_dungeon/chests/special"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/special"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:zombie_dungeon/chests/tombstone"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/tombstone"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:spider_dungeon/chests/egg_room"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/spider_dungeon/chests/egg_room"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:small_nether_dungeon/chests/common"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/small_nether_dungeon/chests/common"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterdungeons:small_dungeon/chests/common"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterdungeons/small_dungeon/chests/common"
+      ]
+    }
+  ]
+}
