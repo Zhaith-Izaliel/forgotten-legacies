@@ -2,6 +2,94 @@
   "patches": [
     {
       "target_tables": [
+        "betternether:chests/ghast_hive"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betternether/chests/ghast_hive"
+      ]
+    },
+    {
+      "target_tables": [
+        "betternether:chests/library"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betternether/chests/library"
+      ]
+    },
+    {
+      "target_tables": [
+        "betternether:chests/wither_tower"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betternether/chests/wither_tower"
+      ]
+    },
+    {
+      "target_tables": [
+        "betternether:chests/wither_tower_bonus"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betternether/chests/wither_tower_bonus"
+      ]
+    },
+    {
+      "target_tables": [
+        "aquamirae:chests/frozen_chest"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:aquamirae/chests/frozen_chest"
+      ]
+    },
+    {
+      "target_tables": [
+        "aquamirae:chests/maze_camp_chest"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:aquamirae/chests/maze_camp_chest"
+      ]
+    },
+    {
+      "target_tables": [
+        "aquamirae:chests/maze_common_chest"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:aquamirae/chests/maze_common_chest"
+      ]
+    },
+    {
+      "target_tables": [
+        "aquamirae:chests/ship_1"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:aquamirae/chests/ship_1"
+      ]
+    },
+    {
+      "target_tables": [
+        "aquamirae:chests/ship_2"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:aquamirae/chests/ship_2"
+      ]
+    },
+    {
+      "target_tables": [
+        "betteroceanmonuments:chests/upper_side_chamber"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betteroceanmonuments/chests/upper_side_chamber"
+      ]
+    },
+    {
+      "target_tables": [
+        "betterwitchhuts:chests/hut_0"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:betterwitchhut/chests/hut_0"
+      ]
+    },
+    {
+      "target_tables": [
         "betterdeserttemples:chests/lab"
       ],
       "extra_tables": [
@@ -126,6 +214,30 @@
       ],
       "extra_tables": [
         "endrem_loot_injection:betterdungeons/small_dungeon/chests/common"
+      ]
+    },
+    {
+      "target_tables": [
+        "terralith:igloo"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:terralith/igloo"
+      ]
+    },
+    {
+      "target_tables": [
+        "terralith:mage/treasure"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:terralith/mage/treasure"
+      ]
+    },
+    {
+      "target_tables": [
+        "terralith:ruin/glacial/main_cs"
+      ],
+      "extra_tables": [
+        "endrem_loot_injection:terralith/ruin/glacial/main_cs"
       ]
     }
   ]

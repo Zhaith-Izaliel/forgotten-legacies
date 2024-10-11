@@ -1,0 +1,19 @@
+{
+  "pools": [
+    {
+      "name": "eye_pool",
+      "rolls": 3,
+      "entries": [
+        {
+          "type": "item",
+          "name": "endrem:witch_eye",
+          "weight": 5
+        },
+        {
+          "type": "empty",
+          "weight": 95
+        }
+      ]
+    }
+  ]
+}
