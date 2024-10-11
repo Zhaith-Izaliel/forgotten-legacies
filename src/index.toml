@@ -90,31 +90,15 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
-hash = "e03a0c74ba4d23120cd802828da15018ca83d3cb36d24881d65dd55db835cbbd"
-
-[[files]]
-file = "kubejs/server_scripts/additional-recipes.js"
-hash = "0b28cb2e7596f3062c97f156eb16d152033a8beb11c74da9f7e413de55801206"
-
-[[files]]
-file = "kubejs/server_scripts/create.js"
-hash = "c1cd8f608508c5b302c1ecad99e06d34fa2babfd3a43fa71f729589d558e05f7"
-
-[[files]]
-file = "kubejs/server_scripts/farmers-delight.js"
-hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
-
-[[files]]
-file = "kubejs/server_scripts/fix_recipes.js"
-hash = "725fccc7352009a9577cbed198fcd5b177ce6f57d5ff4dc1c5760062c02f6d63"
-
-[[files]]
-file = "kubejs/server_scripts/immersive_weathering.js"
-hash = "22a553a286d6dc932ebfad86f30e643f6020d23c96278caf893bfeb83730e6b7"
+hash = "2ac1bb7ac344df0f5d23cdaffffdaa4dfd9f424ff08a1f5e38158ce46790cd11"
 
 [[files]]
 file = "kubejs/server_scripts/loot.js"
 hash = "bcb47443fa7178730e5bf360a79eb9be461062a9dc0752a8e0b5ec4d87dd7f65"
+
+[[files]]
+file = "kubejs/server_scripts/recipes.js"
+hash = "40ef9d9c2806bf518ce19708b269f0b705c7d74557e90bb9dce5e9f9680ebfd4"
 
 [[files]]
 file = "mods/accessories-tc-layer.pw.toml"

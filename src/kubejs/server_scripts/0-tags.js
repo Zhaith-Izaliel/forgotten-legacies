@@ -17,13 +17,6 @@ function addImmersiveWeatheringFlammable(event, item, type) {
   event.add(`immersive_weathering:flammable_${type}`, item);
 }
 
-// function addMissingOresType(event, type, ores) {
-//   ores.forEach((item) => {
-//     event.add(`minecraft:${type}_ores`, item);
-//     event.add(`c:${type}_ores`, item);
-//   });
-// }
-
 function registerCompostTag(event) {
   event.add(
     "nethersdelight:soul_compost_activators",
@@ -40,147 +33,6 @@ function registerEggs(event) {
 
   items.forEach((item) => {
     event.add("c:eggs", item);
-  });
-}
-
-function registerNonFlammableWoods(event) {
-  const items = [
-    "betternether:warped_door",
-    "betternether:warped_chest",
-    "betternether:warped_barrel",
-    "betternether:crimson_door",
-    "betternether:crimson_chest",
-    "betternether:crimson_barrel",
-
-    "betternether:nether_reed_planks",
-    "betternether:nether_reed_fence",
-    "betternether:netherfence_gate",
-    "betternether:nether_reed_stairs",
-    "betternether:nether_reed_slab",
-    "betternether:nether_reed_button",
-    "betternether:nether_reed_plate",
-    "betternether:nether_reed_trapdoor",
-    "betternether:nether_reed_door",
-    "betternether:nether_reed_chest",
-    "betternether:nether_reed_barrel",
-    "betternether:nether_reed_roof_stairs",
-    "betternether:nether_reed_roof_slab",
-
-    "betternether:stalagnate_planks",
-    "betternether:stalagnate_fence",
-    "betternether:stalagence_gate",
-    "betternether:stalagnate_stairs",
-    "betternether:stalagnate_slab",
-    "betternether:stalagnate_button",
-    "betternether:stalagnate_plate",
-    "betternether:stalagnate_trapdoor",
-    "betternether:stalagnate_door",
-    "betternether:stalagnate_chest",
-    "betternether:stalagnate_barrel",
-    "betternether:stalagnate_roof_stairs",
-    "betternether:stalagnate_roof_slab",
-
-    "betternether:willow_planks",
-    "betternether:willow_fence",
-    "betternether:willow_gate",
-    "betternether:willow_stairs",
-    "betternether:willow_slab",
-    "betternether:willow_button",
-    "betternether:willow_plate",
-    "betternether:willow_trapdoor",
-    "betternether:willow_door",
-    "betternether:willow_chest",
-    "betternether:willow_barrel",
-    "betternether:willow_roof_stairs",
-    "betternether:willow_roof_slab",
-
-    "betternether:wart_planks",
-    "betternether:wart_fence",
-    "betternether:wart_gate",
-    "betternether:wart_stairs",
-    "betternether:wart_slab",
-    "betternether:wart_button",
-    "betternether:wart_plate",
-    "betternether:wart_trapdoor",
-    "betternether:wart_door",
-    "betternether:wart_chest",
-    "betternether:wart_barrel",
-    "betternether:wart_roof_stairs",
-    "betternether:wart_roof_slab",
-
-    "betternether:rubeus_planks",
-    "betternether:rubeus_fence",
-    "betternether:rubeus_gate",
-    "betternether:rubeus_stairs",
-    "betternether:rubeus_slab",
-    "betternether:rubeus_button",
-    "betternether:rubeus_plate",
-    "betternether:rubeus_trapdoor",
-    "betternether:rubeus_door",
-    "betternether:rubeus_chest",
-    "betternether:rubeus_barrel",
-    "betternether:rubeus_roof_stairs",
-    "betternether:rubeus_roof_slab",
-
-    "betternether:anchor_tree_planks",
-    "betternether:anchor_tree_fence",
-    "betternether:anchor_gate",
-    "betternether:anchor_tree_stairs",
-    "betternether:anchor_tree_slab",
-    "betternether:anchor_tree_button",
-    "betternether:anchor_tree_plate",
-    "betternether:anchor_tree_trapdoor",
-    "betternether:anchor_tree_door",
-    "betternether:anchor_tree_chest",
-    "betternether:anchor_tree_barrel",
-    "betternether:anchor_tree_roof_stairs",
-    "betternether:anchor_tree_roof_slab",
-
-    "betternether:nether_sakura_planks",
-    "betternether:nether_sakura_fence",
-    "betternether:nether_sakura_gate",
-    "betternether:nether_sakura_stairs",
-    "betternether:nether_sakura_slab",
-    "betternether:nether_sakura_button",
-    "betternether:nether_sakura_plate",
-    "betternether:nether_sakura_trapdoor",
-    "betternether:nether_sakura_door",
-    "betternether:nether_sakura_chest",
-    "betternether:nether_sakura_barrel",
-    "betternether:nether_sakura_roof_stairs",
-    "betternether:nether_sakura_roof_slab",
-
-    "betternether:nether_mushroom_planks",
-    "betternether:nether_mushroom_fence",
-    "betternether:nethe_mushroom_gate",
-    "betternether:nether_mushroom_stairs",
-    "betternether:nether_mushroom_slab",
-    "betternether:nether_mushroom_button",
-    "betternether:nether_mushroom_plate",
-    "betternether:nether_mushroom_trapdoor",
-    "betternether:nether_mushroom_door",
-    "betternether:nether_mushroom_chest",
-    "betternether:nether_mushroom_barrel",
-    "betternether:nether_mushroom_roof_stairs",
-    "betternether:nether_mushroom_roof_slab",
-
-    "betternether:mushroom_fir_planks",
-    "betternether:mushroom_fir_fence",
-    "betternether:mushroom_fir_gate",
-    "betternether:mushroom_fir_stairs",
-    "betternether:mushroom_fir_slab",
-    "betternether:mushroom_fir_button",
-    "betternether:mushroom_fir_plate",
-    "betternether:mushroom_fir_trapdoor",
-    "betternether:mushroom_fir_door",
-    "betternether:mushroom_fir_chest",
-    "betternether:mushroom_fir_barrel",
-    "betternether:mushroom_fir_roof_stairs",
-    "betternether:mushroom_fir_roof_slab",
-  ];
-
-  items.forEach((item) => {
-    event.add("minecraft:non_flammable_wood", item);
   });
 }
 
@@ -825,10 +677,8 @@ ServerEvents.tags("item", (event) => {
   registerOriginsMeat(event);
   registerEggs(event);
   registerImmersiveWeatheringFlammable(event);
-  registerNonFlammableWoods(event);
   event.add("origins:shield", "endermanoverhaul:corrupted_shield");
   event.add("origins:shield", "mythicmetals:stormyx_shield");
-  // event.add("minecraft:stone_crafting_material", "minecraft:netherrack");
 });
 
 ServerEvents.tags("block", (event) => {

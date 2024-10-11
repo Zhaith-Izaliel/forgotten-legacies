@@ -33,6 +33,10 @@ main() {
   fi
   ferium upgrade
   pushd "$BUILD_DIR" || exit
+
+  # Fix kubejs Inconsistencies
+  rm -r "$INSTANCE/kubejs"
+
   cp -r ./* "$INSTANCE"
   popd || exit
 }
