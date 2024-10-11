@@ -210,10 +210,10 @@
     },
     {
       "target_tables": [
-        "betterdungeons:small_dungeon/chests/common"
+        "betterdungeons:small_dungeon/chests/loot_piles"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/small_dungeon/chests/common"
+        "endrem_loot_injection:betterdungeons/small_dungeon/chests/loot_piles"
       ]
     },
     {

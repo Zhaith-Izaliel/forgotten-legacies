@@ -45,6 +45,10 @@ file = "config/item_obliterator.json5"
 hash = "90a803d1bc103fc4f3175ecb1b0ab876d0a33c368ee39fecaf4382d2e6709124"
 
 [[files]]
+file = "config/loot-patcher.json"
+hash = "b272d62185c9262a9f3ba602559f1670df46cddfdc457738e952ecf30aeeb826"
+
+[[files]]
 file = "config/modpack-update-checker-info.txt"
 hash = "9c8e32f8a9db652822db7b6ebe9ac833813600ec60a09c122aa413397068f0f0"
 
@@ -59,6 +63,10 @@ hash = "3a0614b920a9cc0cad99ff7e040ad1307ffa478bcf88f16a8169629a8cb3ae57"
 [[files]]
 file = "config/seasons.json"
 hash = "3d831a2240f176a3eeef2b240d9126e855dabd682285a34dadbc68a52433d935"
+
+[[files]]
+file = "config/spiceoffabric.hjson"
+hash = "ad28b6cc01eff9a90bd3ddfa78d42fb5247c4f7906499dd961d4c0b06e60390b"
 
 [[files]]
 file = "kubejs/README.txt"
@@ -93,12 +101,12 @@ file = "kubejs/server_scripts/create.js"
 hash = "c1cd8f608508c5b302c1ecad99e06d34fa2babfd3a43fa71f729589d558e05f7"
 
 [[files]]
-file = "kubejs/server_scripts/end-remastered.js"
-hash = "0efb79390df31ff48bf6bdaac183530fb2a63de70d1128dda8ad2b93d864b42b"
-
-[[files]]
 file = "kubejs/server_scripts/farmers-delight.js"
 hash = "68da40b24cb47f97386f190a44ca05167d76a8e54040f2d9b2495fd6a4e96c14"
+
+[[files]]
+file = "kubejs/server_scripts/fix_recipes.js"
+hash = "725fccc7352009a9577cbed198fcd5b177ce6f57d5ff4dc1c5760062c02f6d63"
 
 [[files]]
 file = "kubejs/server_scripts/immersive_weathering.js"
@@ -536,11 +544,6 @@ metafile = true
 [[files]]
 file = "mods/iceberg.pw.toml"
 hash = "b60c351dc27fdfefbbce5c51e964e02aac963ae203f8ec3f203d841af449d3a3"
-metafile = true
-
-[[files]]
-file = "mods/immediatelyfast.pw.toml"
-hash = "4853c3181c353feffbe018e22ef0da37cf91e645a895067bd50de38c883bd53b"
 metafile = true
 
 [[files]]

@@ -14,6 +14,8 @@ ServerEvents.recipes((event) => {
     },
   );
 
+  event.shapeless("9x minecraft:string", ["minecraft:cobweb"]);
+
   event.shaped(
     "origins:orb_of_origin",
     // prettier-ignore
