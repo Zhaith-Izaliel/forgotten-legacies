@@ -14,7 +14,7 @@ hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "c04c53b44641994c0c2ff44f302ac7a22c8b969cc2c0b02675a1f3b36fccaed5"
+hash = "308306c4158813146fe3cc7168c4fa06a3c103d6c9b1bcb5c7e11eff5a15f58e"
 
 [[files]]
 file = "config/beansbackpacks-client.json5"
@@ -38,11 +38,11 @@ hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
 file = "config/fwaystones/config.json5"
-hash = "706c2bcb48e63d7ffe81aa1d88cd7043462abb57e4c9fbf0d87fb1ca8d60c5c1"
+hash = "77be435618bc03aafb0c5dd1894741842d88be3f34317f5cfa21b794002b64b0"
 
 [[files]]
 file = "config/item_obliterator.json5"
-hash = "90a803d1bc103fc4f3175ecb1b0ab876d0a33c368ee39fecaf4382d2e6709124"
+hash = "9db29fa9efc61a34a82492b971c65e75b99a5a3c925bc1a8c88b16e0abad94eb"
 
 [[files]]
 file = "config/loot-patcher.json"
@@ -91,10 +91,6 @@ hash = "ed7f9c94a79b5a203cbabb7d3e47c5ad2c46315b69b143e8d4f26351fa705237"
 [[files]]
 file = "kubejs/server_scripts/0-tags.js"
 hash = "2ac1bb7ac344df0f5d23cdaffffdaa4dfd9f424ff08a1f5e38158ce46790cd11"
-
-[[files]]
-file = "kubejs/server_scripts/loot.js"
-hash = "bcb47443fa7178730e5bf360a79eb9be461062a9dc0752a8e0b5ec4d87dd7f65"
 
 [[files]]
 file = "kubejs/server_scripts/recipes.js"
@@ -431,8 +427,18 @@ hash = "9dc15a934ffe6b258bbd271cc67e6ce9354ae4f35421c516e32651e3b1368fb3"
 metafile = true
 
 [[files]]
+file = "mods/epic-dungeons-a-roguelike-minecraft.pw.toml"
+hash = "45467355025ccd29ab01ed502e05c4fcff08da826a046826e1b80863487c18cf"
+metafile = true
+
+[[files]]
 file = "mods/every-compat.pw.toml"
 hash = "c7c3194a0694ed59c5f4548d6a6674f61b6a467b6af549772769f23f8c27910a"
+metafile = true
+
+[[files]]
+file = "mods/expanded-storage.pw.toml"
+hash = "34cae8159356aa6257340c0cfa0e4f13df5ed1d9f58eb50e68062a5a4e39de88"
 metafile = true
 
 [[files]]
@@ -566,11 +572,6 @@ hash = "a4ead715d6d053581edbbecac7d8cdae57d941503d0ccec8aca5ef26ba3b1341"
 metafile = true
 
 [[files]]
-file = "mods/ironchests.pw.toml"
-hash = "3d7a6e5c73f9292286f772025984f3e039ed6eb31b3326c4b77edf221e6ee3fe"
-metafile = true
-
-[[files]]
 file = "mods/item-highlighter.pw.toml"
 hash = "d2fb9aba12d1c0bafcde37bc71ca679d10630386b01f235ea7ed651093c2905f"
 metafile = true
@@ -611,11 +612,6 @@ hash = "05b478749ee35d2e0347b02e7d4240b8edcb8e0dbdf899051a198a12477dc87f"
 metafile = true
 
 [[files]]
-file = "mods/lootjs.pw.toml"
-hash = "33315b872164da7d6ecb69cb3996dc2ac6d126a33eb8b7e90425874f257aa93a"
-metafile = true
-
-[[files]]
 file = "mods/majrusz-library.pw.toml"
 hash = "c2e2f7409348534023bdbe5a0ebb8644832a9d24ef728a44ad2ed143df5ce581"
 metafile = true
@@ -638,11 +634,6 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "dd7b9d6ee5966c5e5a480cbcfda7268e9b80c2cb744690889aa8430f75159e2c"
-metafile = true
-
-[[files]]
-file = "mods/morejs.pw.toml"
-hash = "bbc644aa76652e3c0db78be59e152df1de9a7072651639eadfca82415f6daf45"
 metafile = true
 
 [[files]]
@@ -748,11 +739,6 @@ metafile = true
 [[files]]
 file = "mods/rhino.pw.toml"
 hash = "75159247003092efc839be7e290102aacae32f4b3dcc31dbb3bfc1df7f54979a"
-metafile = true
-
-[[files]]
-file = "mods/roguelikedungeons.pw.toml"
-hash = "a7caaf5203b0c94349df4f71e284a8630034c13c761b14869cb7023a18e6be4d"
 metafile = true
 
 [[files]]

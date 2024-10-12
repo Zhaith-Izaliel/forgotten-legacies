@@ -1,24 +1,24 @@
 {
 	// default: NONE
-	show-last-eaten-tips: NONE
+	show-last-eaten-tips: EXTENDED
 	// default: false
 	enable-journal-command: false
 	respawn: {
 		// default: max(14, hunger)
 		// 	Must be a valid expression
-		hunger: max(14, hunger)
+		hunger: "20"
 		// default: saturation
 		// 	Must be a valid expression
-		saturation: saturation
+		saturation: "5"
 		// default: false
 		reset-history: true
 		// default: false
 		reset-carrot-mode: true
 	}
 	food: {
-		// default: hungerValue * power(0.7, timesEaten) + 2
+		// default: hungerValue * power(0.7, timesEaten)
 		// 	Must be a valid expression
-		hunger: hungerValue * power(0.7, timesEaten)
+		hunger: max(1, hungerValue * power(0.7, timesEaten))
 		// default: saturationValue
 		// 	Must be a valid expression
 		saturation: saturationValue

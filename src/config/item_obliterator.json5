@@ -28,11 +28,7 @@
     "beo:end_aluminum_ore",
 
     "beo:raw_uranium",
-    "beo:raw_osmium",
-    "beo:raw_silver",
-    "beo:raw_zinc",
     "beo:raw_lead",
-    "beo:raw_tin",
     "beo:raw_nickel",
     "beo:raw_aluminum",
 
@@ -80,11 +76,7 @@
     "bno:nether_aluminum_ore",
 
     "bno:raw_uranium",
-    "bno:raw_osmium",
-    "bno:raw_silver",
-    "bno:raw_zinc",
     "bno:raw_lead",
-    "bno:raw_tin",
     "bno:raw_nickel",
     "bno:raw_aluminum",
 
@@ -166,5 +158,5 @@
   //  
   // [!] Enabling this will disable all regular expressions
   // [!] Does not apply to NBT, only item blacklist / interaction / attack
-  "use_hashmap_optimizations": false
+  "use_hashmap_optimizations": true
 }

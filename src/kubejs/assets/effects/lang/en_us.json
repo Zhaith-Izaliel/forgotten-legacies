@@ -28,5 +28,8 @@
   "effect.minecraft.dolphins_grace.desc": "Increases swim speed.",
   "effect.minecraft.darkness.desc": "Reduces the view distance, engulffing it in darkness.",
   "effect.betterend.end_veil.desc": "Allows to look Endermen in the eyes.",
-  "effect.hwr.water_resistance.desc": "Gives immunity to water based damages."
+  "effect.hwr.water_resistance.desc": "Gives immunity to water based damages.",
+  "effect.farmersdelight.comfort.desc": "Maintains natural regeneration even if you're too hungry to do so.",
+  "effect.farmersdelight.nourishment.desc": "Prevents losing hunger or saturation.",
+  "effect.mythicmetals.combustion.desc": "Increases burning time and damages received."
 }
