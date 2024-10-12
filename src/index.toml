@@ -647,6 +647,11 @@ hash = "d29d5519a5a3ee2b47f2afd96d0ea8a3d8003c873e9ed8b1f8d1c9e5801797fd"
 metafile = true
 
 [[files]]
+file = "mods/mythicmetals-decorations.pw.toml"
+hash = "0ef2c1636618d9d6e0d0d8f15e267490a10e63591abd189ec47305e9712f4778"
+metafile = true
+
+[[files]]
 file = "mods/mythicmetals.pw.toml"
 hash = "b95a1453b512d4d4f84cf4641e411f80b154de44d47ba3ce5721cbcd19fd4832"
 metafile = true
