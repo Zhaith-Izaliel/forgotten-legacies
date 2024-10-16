@@ -1,13 +1,13 @@
 name = "Fzzy Config"
-filename = "fzzy_config-0.5.2+1.20.1.jar"
+filename = "fzzy_config-0.5.4+1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/hYykXjDp/versions/9MIpWBOR/fzzy_config-0.5.2%2B1.20.1.jar"
+url = "https://cdn.modrinth.com/data/hYykXjDp/versions/CK9npr4X/fzzy_config-0.5.4%2B1.20.1.jar"
 hash-format = "sha1"
-hash = "1f980cbcb0cd3a6e180dc29f1523a16189c0fc88"
+hash = "0b60a6fa8e52d43a6d24f179055f0f377a8ed8a8"
 
 [update]
 [update.modrinth]
 mod-id = "hYykXjDp"
-version = "9MIpWBOR"
+version = "CK9npr4X"

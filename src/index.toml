@@ -228,7 +228,7 @@ metafile = true
 
 [[files]]
 file = "mods/bettertrims.pw.toml"
-hash = "13d41eaa89ec5f469fb456c0ac70dea59f93ebf639007809d700cfea9a4fd3bb"
+hash = "2260959a932680a13037dfcef121c6b7907246416a36795f7e93d242a14d02cc"
 metafile = true
 
 [[files]]
@@ -273,7 +273,7 @@ metafile = true
 
 [[files]]
 file = "mods/configurable.pw.toml"
-hash = "4f216598d1629976b8f9c7bd37cf5e7de79199467353f3679ed2b569c8035ba7"
+hash = "be8c0dc75093189a9814e799252cdf158fa8ed831101b8691ed35f70665dc373"
 metafile = true
 
 [[files]]
@@ -293,7 +293,7 @@ metafile = true
 
 [[files]]
 file = "mods/create-food.pw.toml"
-hash = "2f4e52dc69865f07ee5f267d6e74712206704c0eb78a400d4dffcaaf855e64c0"
+hash = "412a99434e47fc5ace21ee23f66bb47e7a252bc53124113c34740ac7500836d4"
 metafile = true
 
 [[files]]
@@ -373,7 +373,7 @@ metafile = true
 
 [[files]]
 file = "mods/emi-ores.pw.toml"
-hash = "bf4caa5dc97f8220b13500269cc4b34b7ff9fb6e561dda3603cb05a3564e6d3e"
+hash = "764be244495fd4534d234c1c6a3251454d9c003ed944305d4caa1c0074c643ab"
 metafile = true
 
 [[files]]
@@ -433,7 +433,7 @@ metafile = true
 
 [[files]]
 file = "mods/every-compat.pw.toml"
-hash = "c7c3194a0694ed59c5f4548d6a6674f61b6a467b6af549772769f23f8c27910a"
+hash = "7a5f1495ec88e6ea7d953e2c7d35442417665d6cc08876aed081cdd46ae75273"
 metafile = true
 
 [[files]]
@@ -503,7 +503,7 @@ metafile = true
 
 [[files]]
 file = "mods/friends-and-foes.pw.toml"
-hash = "1e6e827d2533534a019d4361ee03d14972e0eb173f56576669af1488d6cef9a9"
+hash = "d182f5ad32528068baf63c45a7a345393d18f167caf57459277f146c951a2744"
 metafile = true
 
 [[files]]
@@ -513,7 +513,7 @@ metafile = true
 
 [[files]]
 file = "mods/fzzy-config.pw.toml"
-hash = "c1d307683ecec9f225f54891c43641ef2a01ddeaa4f20466b7c02eab18f8ad9b"
+hash = "aa656dfb3b6eadd386e3bd705301368572e37cd82b752584d294aaa55da94ccc"
 metafile = true
 
 [[files]]
@@ -598,7 +598,7 @@ metafile = true
 
 [[files]]
 file = "mods/kiwi.pw.toml"
-hash = "fdd070ab3caa825f8cdcbc39ac210c6e824fa0ce6a015110ffc44b0809640e7a"
+hash = "38f42760ce39a313356a3da028525b714bfd996adfae54beb56da090a519e3ac"
 metafile = true
 
 [[files]]
@@ -638,7 +638,12 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "dd7b9d6ee5966c5e5a480cbcfda7268e9b80c2cb744690889aa8430f75159e2c"
+hash = "e481f2f204be89303cd343f83476f3a30c2b2c3635501b24a5eafa49b1a428fe"
+metafile = true
+
+[[files]]
+file = "mods/my_totem_doll.pw.toml"
+hash = "5a38aa2d0be8cf9318beb22ce476f19337dbf68df5f191fc02e7d817202a9b56"
 metafile = true
 
 [[files]]
@@ -768,12 +773,17 @@ metafile = true
 
 [[files]]
 file = "mods/sodium-dynamic-lights.pw.toml"
-hash = "628982d6f9fa5cb43811d7839bc25856a20eac2a3e6438dd178dac1211bca7ba"
+hash = "a5b3156251b4b05f72628b844e084fcf59060b4f4bcd56bc8a8534133009b1ec"
 metafile = true
 
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
+metafile = true
+
+[[files]]
+file = "mods/spellbound.pw.toml"
+hash = "de45861b21d3c3cd12e538bc05a0b21fc6f2a1299ab35b7514a69e6bd9819574"
 metafile = true
 
 [[files]]
@@ -803,7 +813,7 @@ metafile = true
 
 [[files]]
 file = "mods/surveyor.pw.toml"
-hash = "0a60a93056efb640a60c504f6f9f70da5dd2f792baca25a954480087a3766d57"
+hash = "272d6f810e6ab5d2626b7822252558b68ed69237dd3f3906abcae3c347070735"
 metafile = true
 
 [[files]]
