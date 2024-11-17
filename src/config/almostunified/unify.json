@@ -14,7 +14,7 @@
     "nether",
     "blackstone",
     "deepslate",
-    "end_stone",
+    "end",
     "granite",
     "diorite",
     "andesite",
@@ -113,16 +113,151 @@
     "zinc"
   ],
   "priorityOverrides": {},
-  "customTags": {},
+  "customTags": {
+    "origins:shield": [
+      "endermanoverhaul:corrupted_shield",
+      "mythicmetals:stormyx_shield"
+    ],
+    "origins:meat": [
+      "farmersdelight:minced_beef",
+      "farmersdelight:beef_patty",
+      "farmersdelight:chicken_cuts",
+      "farmersdelight:cooked_chicken_cuts",
+      "farmersdelight:bacon",
+      "farmersdelight:cooked_bacon",
+      "farmersdelight:cod_slice",
+      "farmersdelight:cooked_cod_slice",
+      "farmersdelight:salmon_slice",
+      "farmersdelight:cooked_salmon_slice",
+      "farmersdelight:mutton_chops",
+      "farmersdelight:cooked_mutton_chops",
+      "farmersdelight:ham",
+      "farmersdelight:fried_egg",
+      "farmersdelight:smoked_ham",
+      "farmersdelight:barbecue_stick",
+      "farmersdelight:egg_sandwich",
+      "farmersdelight:bacon_sandwich",
+      "farmersdelight:chicken_sandwich",
+      "farmersdelight:hamburger",
+      "farmersdelight:mutton_wrap",
+      "farmersdelight:dog_food",
+      "ends_delight:shulker_meat",
+      "ends_delight:shulker_meat_slice",
+      "ends_delight:roasted_shulker_meat",
+      "ends_delight:roasted_shulker_meat_slice",
+      "ends_delight:dragon_leg",
+      "ends_delight:roasted_dragon_leg",
+      "ends_delight:dragon_meat",
+      "ends_delight:roasted_dragon_meat",
+      "ends_delight:dragon_meat_cuts",
+      "ends_delight:roasted_dragon_meat_cuts",
+      "ends_delight:raw_endermite_meat",
+      "ends_delight:dried_endermite_meat",
+      "naturalist:bass",
+      "naturalist:cooked_bass",
+      "naturalist:duck",
+      "naturalist:cooked_duck",
+      "naturalist:venison",
+      "naturalist:cooked_venison",
+      "naturalist:catfish",
+      "naturalist:cooked_catfish",
+      "naturalist:lizard_tail",
+      "naturalist:cooked_lizard_tail"
+    ],
+    "origins:item/natural_stone": [
+      "minecraft:end_stone",
+      "betterend:sandy_jadestone",
+      "betterend:azure_jadestone",
+      "betterend:virid_jadestone",
+      "betterend:flavolite",
+      "betterend:umbralith",
+      "betterend:violecite",
+      "betterend:brimstone",
+      "betterend:sulphuric_rock",
+      "betterend:pallidium_tiny",
+      "betterend:pallidium_thin",
+      "betterend:pallidium_heavy",
+      "betterend:pallidium_full",
+      "betterend:end_mycelium",
+      "betterend:end_moss",
+      "betterend:chorus_nylium",
+      "betterend:cave_moss",
+      "betterend:crystal_moss",
+      "betterend:pink_moss",
+      "betterend:shadow_grass",
+      "betterend:amber_moss",
+      "betterend:jungle_moss",
+      "betterend:sangnum",
+      "betterend:rutiscus",
+      "betternether:soul_sandstone",
+      "betternether:soul_sandstone_smooth",
+      "betternether:nether_moss",
+      "betternether:jungle_grass",
+      "betternether:mushroom_grass",
+      "betternether:sepia_mushroom_grass",
+      "betternether:ceiling_mushrooms",
+      "betternether:nether_mycelium"
+    ],
+    "c:eggs": [
+      "naturalist:tortoise_egg",
+      "naturalist:alligator_egg"
+    ],
+    "nethersdelight:item/soul_compost_activators": [
+      "immersive_weathering:nulch_block"
+    ],
+    "farmersdelight:item/compost_activators": [
+      "immersive_weathering:mulch_block"
+    ],
+    "c:ores_in_ground/netherrack": [
+      "bno:nether_iron_ore",
+      "bno:nether_coal_ore",
+      "bno:nether_copper_ore",
+      "bno:nether_diamond_ore",
+      "bno:nether_redstone_ore",
+      "bno:nether_emerald_ore",
+      "bno:nether_lapis_ore",
+      "bno:nether_zinc_ore",
+      "bno:nether_tin_ore",
+      "bno:nether_silver_ore",
+      "bno:nether_osmium_ore"
+    ],
+    "c:ores_in_ground/end_stone": [
+      "beo:end_iron_ore",
+      "beo:end_coal_ore",
+      "beo:end_copper_ore",
+      "beo:end_diamond_ore",
+      "beo:end_redstone_ore",
+      "beo:end_emerald_ore",
+      "beo:end_lapis_ore",
+      "beo:end_gold_ore",
+      "beo:end_zinc_ore",
+      "beo:end_tin_ore",
+      "beo:end_silver_ore",
+      "beo:end_osmium_ore"
+    ]
+  },
   "tagOwnerships": {},
   "itemTagInheritanceMode": "ALLOW",
   "itemTagInheritance": {},
   "blockTagInheritanceMode": "ALLOW",
-  "blockTagInheritance": {},
-  "ignoredTags": [],
+  "blockTagInheritance": {
+    "origins:natural_stone": [
+      "origins:item/natural_stone"
+    ],
+    "nethersdelight:soul_compost_activators": [
+      "nethersdelight:item/soul_compost_activators"
+    ],
+    "farmersdelight:compost_activators": [
+      "farmersdelight:item/compost_activators"
+    ]
+  },
+  "ignoredTags": [
+    "c:ores_in_ground/netherrack",
+    "c:ores_in_ground/end_stone"
+  ],
   "ignoredItems": [
-    "beo:.*_ore",
-    "bno:.*_ore",
+    "beo:end_{material}_ore",
+    "bno:nether_{material}_ore",
     ".*thallasium.*",
     ".*cincinnasite.*"
   ],

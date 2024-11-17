@@ -1,1 +1,1 @@
-{"type":"minecraft:campfire_cooking","ingredient":{"tag":"c:eggs"},"result":{"id":"farmersdelight:fried_egg"}}
+{"type":"minecraft:campfire_cooking","ingredient":{"tag":"c:eggs"},"result":"farmersdelight:fried_egg"}

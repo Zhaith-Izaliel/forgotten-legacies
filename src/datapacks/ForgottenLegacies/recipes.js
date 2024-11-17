@@ -922,9 +922,9 @@ function registerAdditionnalRecipes(event) {
       "ACA"
     ],
     {
-      A: "minecraft:glass",
-      B: "minecraft:ender_eye",
-      C: "minecraft:shulker_shell",
+      A: { item: "minecraft:glass" },
+      B: { item: "minecraft:ender_eye" },
+      C: { item: "minecraft:shulker_shell" },
     },
   );
 
@@ -938,10 +938,10 @@ function registerAdditionnalRecipes(event) {
       "EDE",
     ],
     {
-      E: "minecraft:echo_shard",
-      D: "minecraft:diamond",
-      A: "minecraft:amethyst_shard",
-      P: "minecraft:ender_pearl",
+      E: { item: "minecraft:echo_shard" },
+      D: { item: "minecraft:diamond" },
+      A: { item: "minecraft:amethyst_shard" },
+      P: { item: "minecraft:ender_pearl" },
     },
   );
 
@@ -1003,9 +1003,9 @@ function registerAdditionnalRecipes(event) {
       "ILL"
     ],
     {
-      I: "betterend:dense_emerald_ice",
-      L: "minecraft:echo_shard",
-      C: "minecraft:ender_eye",
+      I: { item: "betterend:dense_emerald_ice" },
+      L: { item: "minecraft:echo_shard" },
+      C: { item: "minecraft:ender_eye" },
     },
   );
 }
@@ -1023,7 +1023,7 @@ const myEvent = {
       pattern: grid,
       key: elements,
       result: {
-        id: result,
+        item: result,
       },
     };
     this.custom(name, object);
@@ -1034,7 +1034,7 @@ const myEvent = {
       type: "minecraft:crafting_shapeless",
       ingredients: parsedItems,
       result: {
-        id: result,
+        item: result,
       },
     };
     this.custom(name, object);
@@ -1045,9 +1045,7 @@ const myEvent = {
       ingredient: {
         tag: item,
       },
-      result: {
-        id: result,
-      },
+      result,
     };
     this.custom(name, object);
   },
@@ -1057,9 +1055,7 @@ const myEvent = {
       ingredient: {
         tag: item,
       },
-      result: {
-        id: result,
-      },
+      result,
     };
     this.custom(name, object);
   },
@@ -1069,9 +1065,7 @@ const myEvent = {
       ingredient: {
         tag: item,
       },
-      result: {
-        id: result,
-      },
+      result,
     };
     this.custom(name, object);
   },

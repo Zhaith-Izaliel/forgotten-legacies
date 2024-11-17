@@ -31,7 +31,6 @@ main() {
   if [ "$1" = "-I" ]; then
     install-mods
   fi
-  ferium upgrade
   pushd "$BUILD_DIR" || exit
 
   # Fix kubejs Inconsistencies
@@ -39,6 +38,9 @@ main() {
 
   cp -r ./* "$INSTANCE"
   popd || exit
+  if [ "$1" != "-c" ]; then
+    ferium upgrade
+  fi
 }
 
 main "$@"

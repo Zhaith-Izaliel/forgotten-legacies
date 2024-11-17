@@ -1,1 +1,1 @@
-{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"biomesoplenty:stripped_willow_wood"},{"item":"immersive_weathering:biomesoplenty/willow_bark"}],"result":{"id":"biomesoplenty:willow_wood"}}
+{"type":"minecraft:crafting_shapeless","ingredients":[{"item":"biomesoplenty:stripped_willow_log"},{"item":"immersive_weathering:biomesoplenty/willow_bark"}],"result":{"item":"biomesoplenty:willow_log"}}}}

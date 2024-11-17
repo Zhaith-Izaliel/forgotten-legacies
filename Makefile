@@ -1,5 +1,8 @@
 BUILD_DIR ?= "build"
 
+install-config: build
+	./install.sh -c
+
 install: build
 	./install.sh
 
