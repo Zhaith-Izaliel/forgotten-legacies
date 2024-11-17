@@ -1,0 +1,1 @@
+{"type":"minecraft:smithing_transform","base":{"item":"betternether:cincinnasite_ingot"},"addition":{"item":"betternether:nether_ruby"},"template":{"item":"minecraft:diamond"},"result":{"item":"minecraft:echo_shard"}}

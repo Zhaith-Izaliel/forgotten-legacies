@@ -1,13 +1,13 @@
 name = "Loot Patcher"
-filename = "loot-patcher-1.1.1.jar"
+filename = "loot-patcher-1.2.0.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/Qc3Wx1Hk/versions/LUCKaamP/loot-patcher-1.1.1.jar"
+url = "https://cdn.modrinth.com/data/Qc3Wx1Hk/versions/OP3W4ovr/loot-patcher-1.2.0.jar"
 hash-format = "sha1"
-hash = "b1178d2ea6554cd2e3bbf99af39ebbda50c52b29"
+hash = "eb6ceb143f9992cfacb0c06e0f2c300f27ae3553"
 
 [update]
 [update.modrinth]
 mod-id = "Qc3Wx1Hk"
-version = "LUCKaamP"
+version = "OP3W4ovr"

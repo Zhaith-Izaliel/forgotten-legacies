@@ -23,6 +23,7 @@
               zip
               yq
               packwiz
+              nodejs
             ];
           };
         };

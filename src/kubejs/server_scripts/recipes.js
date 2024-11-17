@@ -666,16 +666,6 @@ function registerOresCrushing(event) {
     },
   ];
 
-  event.remove({
-    input: "#c:ores_in_ground/end_stone",
-    type: "create:crushing",
-  });
-
-  event.remove({
-    input: "#c:ores_in_ground/netherrack",
-    type: "create:crushing",
-  });
-
   ores.forEach((ore) => {
     const { stone, item, resultItem, count, bonus } = ore;
     addCrushingRecipe(
@@ -901,12 +891,22 @@ function registerAdditionnalRecipes(event) {
   );
 }
 
-ServerEvents.recipes((event) => {
-  registerBetterArcheologyRecipes(event);
-  registerOresCrushing(event);
-  registerBetterendRecipes(event);
-  registerBetternetherRecipes(event);
-  registerAdditionnalRecipes(event);
-  registerFarmersDelightRecipes(event);
-  registerBarkRecipe(event);
-});
+// ServerEvents.recipes((event) => {
+// registerBetterArcheologyRecipes(event);
+// registerOresCrushing(event);
+// registerBetterendRecipes(event);
+// registerBetternetherRecipes(event);
+// registerAdditionnalRecipes(event);
+// registerFarmersDelightRecipes(event);
+// registerBarkRecipe(event);
+
+//   event.remove({
+//     input: "#c:ores_in_ground/end_stone",
+//     type: "create:crushing",
+//   });
+
+//   event.remove({
+//     input: "#c:ores_in_ground/netherrack",
+//     type: "create:crushing",
+//   });
+// });

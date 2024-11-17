@@ -1,0 +1,1 @@
+{"ingredients":[{"item":"mythicmetals:deepslate_morkite_ore"}],"results":[{"item":"mythicmetals:morkite","count":2},{"item":"mythicmetals:morkite","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:cobbled_deepslate","chance":0.125}],"processingTime":350,"type":"create:crushing"}

@@ -126,9 +126,7 @@
     ".*thallasium.*",
     ".*cincinnasite.*"
   ],
-  "ignoredRecipeTypes": [
-    "cucumber:shaped_tag"
-  ],
+  "ignoredRecipeTypes": [],
   "ignoredRecipes": [],
   "itemsHidingJeiRei": true
 }

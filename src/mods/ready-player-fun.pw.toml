@@ -1,13 +1,13 @@
 name = "Ready Player Fun"
-filename = "readyplayerfun-1.20.1-2.8.1.0-FABRIC.jar"
+filename = "readyplayerfun-1.20.1-3.0.0.0-FABRIC.jar"
 side = "server"
 
 [download]
-url = "https://cdn.modrinth.com/data/AwiAYDUq/versions/wG5g5UHp/readyplayerfun-1.20.1-2.8.1.0-FABRIC.jar"
+url = "https://cdn.modrinth.com/data/AwiAYDUq/versions/bSC2FX2e/readyplayerfun-1.20.1-3.0.0.0-FABRIC.jar"
 hash-format = "sha1"
-hash = "09516caa75bbac629cd85366848e76934f785784"
+hash = "734058038c095c527dfe049300f2dca76e3a0fb5"
 
 [update]
 [update.modrinth]
 mod-id = "AwiAYDUq"
-version = "wG5g5UHp"
+version = "bSC2FX2e"

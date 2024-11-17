@@ -1,13 +1,13 @@
 name = "Configurable"
-filename = "Configurable-2.0.3-fabric-yarn+1.20.1.jar"
+filename = "Configurable-2.2.2-fabric-yarn+1.20.1.jar"
 side = "client"
 
 [download]
-url = "https://cdn.modrinth.com/data/lGffrQ3O/versions/azti55cr/Configurable-2.0.3-fabric-yarn%2B1.20.1.jar"
+url = "https://cdn.modrinth.com/data/lGffrQ3O/versions/Bk5u5Fuf/Configurable-2.2.2-fabric-yarn%2B1.20.1.jar"
 hash-format = "sha1"
-hash = "eb56c178f31248b46cbd4eed82ca1c698b280fdc"
+hash = "7873b5b22010cbab172ca48db63523f052774c15"
 
 [update]
 [update.modrinth]
 mod-id = "lGffrQ3O"
-version = "azti55cr"
+version = "Bk5u5Fuf"
