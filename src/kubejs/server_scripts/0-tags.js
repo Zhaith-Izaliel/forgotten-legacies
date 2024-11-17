@@ -501,4 +501,5 @@ function registerImmersiveWeatheringFlammable(event) {
 
 ServerEvents.tags("item", (event) => {
   registerImmersiveWeatheringFlammable(event);
+  // event.remove("c:diamond_ores", "beo:end_gold_ore");
 });

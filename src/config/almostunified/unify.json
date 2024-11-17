@@ -1,7 +1,7 @@
 {
   "modPriorities": [
     "minecraft",
-    "kubejs",
+    "crafttweaker",
     "create",
     "mythicmetals",
     "bno",
@@ -256,8 +256,6 @@
     "c:ores_in_ground/end_stone"
   ],
   "ignoredItems": [
-    "beo:end_{material}_ore",
-    "bno:nether_{material}_ore",
     ".*thallasium.*",
     ".*cincinnasite.*"
   ],
