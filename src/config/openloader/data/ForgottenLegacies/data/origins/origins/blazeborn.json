@@ -2,7 +2,7 @@
   "loading_priority": 1,
   "powers": [
     "origins:fire_immunity",
-    "tweaked_origins:nether_spawn",
+    "forgotten_legacies:nether_spawn",
     "origins:burning_wrath",
     "origins:hotblooded",
     "origins:water_vulnerability",

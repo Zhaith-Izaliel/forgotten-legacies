@@ -2,7 +2,7 @@
   "loading_priority": 1,
   "powers": [
     "origins:phantomize",
-    "tweaked_origins:nether_spawn",
+    "forgotten_legacies:nether_spawn",
     "origins:translucent",
     "origins:phasing",
     "origins:invisibility",

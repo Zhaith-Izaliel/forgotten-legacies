@@ -2,7 +2,7 @@
   "loading_priority": 1,
   "powers": [
     "origins:shulker_inventory",
-    "tweaked_origins:end_spawn",
+    "forgotten_legacies:end_spawn",
     "origins:natural_armor",
     "origins:strong_arms",
     "origins:strong_arms_break_speed",

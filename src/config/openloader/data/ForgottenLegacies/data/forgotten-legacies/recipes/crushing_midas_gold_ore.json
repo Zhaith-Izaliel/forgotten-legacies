@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"mythicmetals:midas_gold_ore"}],"results":[{"item":"mythicmetals:raw_midas_gold","count":2},{"item":"mythicmetals:raw_midas_gold","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:netherrack","chance":0.125}],"processingTime":350,"type":"create:crushing"}

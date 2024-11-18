@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"mythicmetals:quadrillum_ore"}],"results":[{"item":"mythicmetals:raw_quadrillum","count":1},{"item":"mythicmetals:raw_quadrillum","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:cobblestone","chance":0.125}],"processingTime":350,"type":"create:crushing"}

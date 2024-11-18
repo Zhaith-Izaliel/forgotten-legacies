@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"mythicmetals:deepslate_adamantite_ore"}],"results":[{"item":"mythicmetals:raw_adamantite","count":2},{"item":"mythicmetals:raw_adamantite","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:cobbled_deepslate","chance":0.125}],"processingTime":350,"type":"create:crushing"}

@@ -5,7 +5,7 @@
         "betternether:chests/ghast_hive"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betternether/chests/ghast_hive"
+        "forgotten_legacies:betternether/chests/ghast_hive"
       ]
     },
     {
@@ -13,7 +13,7 @@
         "betternether:chests/library"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betternether/chests/library"
+        "forgotten_legacies:betternether/chests/library"
       ]
     },
     {
@@ -21,7 +21,7 @@
         "betternether:chests/wither_tower"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betternether/chests/wither_tower"
+        "forgotten_legacies:betternether/chests/wither_tower"
       ]
     },
     {
@@ -29,7 +29,7 @@
         "betternether:chests/wither_tower_bonus"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betternether/chests/wither_tower_bonus"
+        "forgotten_legacies:betternether/chests/wither_tower_bonus"
       ]
     },
     {
@@ -37,7 +37,7 @@
         "aquamirae:chests/frozen_chest"
       ],
       "extra_tables": [
-        "endrem_loot_injection:aquamirae/chests/frozen_chest"
+        "forgotten_legacies:aquamirae/chests/frozen_chest"
       ]
     },
     {
@@ -45,7 +45,7 @@
         "aquamirae:chests/maze_camp_chest"
       ],
       "extra_tables": [
-        "endrem_loot_injection:aquamirae/chests/maze_camp_chest"
+        "forgotten_legacies:aquamirae/chests/maze_camp_chest"
       ]
     },
     {
@@ -53,7 +53,7 @@
         "aquamirae:chests/maze_common_chest"
       ],
       "extra_tables": [
-        "endrem_loot_injection:aquamirae/chests/maze_common_chest"
+        "forgotten_legacies:aquamirae/chests/maze_common_chest"
       ]
     },
     {
@@ -61,7 +61,7 @@
         "aquamirae:chests/ship_1"
       ],
       "extra_tables": [
-        "endrem_loot_injection:aquamirae/chests/ship_1"
+        "forgotten_legacies:aquamirae/chests/ship_1"
       ]
     },
     {
@@ -69,7 +69,7 @@
         "aquamirae:chests/ship_2"
       ],
       "extra_tables": [
-        "endrem_loot_injection:aquamirae/chests/ship_2"
+        "forgotten_legacies:aquamirae/chests/ship_2"
       ]
     },
     {
@@ -77,7 +77,7 @@
         "betteroceanmonuments:chests/upper_side_chamber"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betteroceanmonuments/chests/upper_side_chamber"
+        "forgotten_legacies:betteroceanmonuments/chests/upper_side_chamber"
       ]
     },
     {
@@ -85,7 +85,7 @@
         "betterwitchhuts:chests/hut_0"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterwitchhut/chests/hut_0"
+        "forgotten_legacies:betterwitchhut/chests/hut_0"
       ]
     },
     {
@@ -93,7 +93,7 @@
         "betterdeserttemples:chests/lab"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdeserttemples/chests/lab"
+        "forgotten_legacies:betterdeserttemples/chests/lab"
       ]
     },
     {
@@ -101,7 +101,7 @@
         "betterdeserttemples:chests/library"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdeserttemples/chests/library"
+        "forgotten_legacies:betterdeserttemples/chests/library"
       ]
     },
     {
@@ -109,7 +109,7 @@
         "betterdeserttemples:chests/pharaoh_hidden"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdeserttemples/chests/pharaoh_hidden"
+        "forgotten_legacies:betterdeserttemples/chests/pharaoh_hidden"
       ]
     },
     {
@@ -117,7 +117,7 @@
         "betterdeserttemples:chests/statue"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdeserttemples/chests/statue"
+        "forgotten_legacies:betterdeserttemples/chests/statue"
       ]
     },
     {
@@ -125,7 +125,7 @@
         "betterdeserttemples:chests/tomb_pharaoh"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdeserttemples/chests/tomb_pharaoh"
+        "forgotten_legacies:betterdeserttemples/chests/tomb_pharaoh"
       ]
     },
     {
@@ -133,7 +133,7 @@
         "betterjungletemples:chests/treasure"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterjungletemples/chests/treasure"
+        "forgotten_legacies:betterjungletemples/chests/treasure"
       ]
     },
     {
@@ -141,7 +141,7 @@
         "betterfortresses:chests/worship"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterfortresses/chests/worship"
+        "forgotten_legacies:betterfortresses/chests/worship"
       ]
     },
     {
@@ -149,7 +149,7 @@
         "betterfortresses:chests/obsidian"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterfortresses/chests/obsidian"
+        "forgotten_legacies:betterfortresses/chests/obsidian"
       ]
     },
     {
@@ -157,7 +157,7 @@
         "betterdungeons:skeleton_dungeon/chests/common"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/skeleton_dungeon/chests/common"
+        "forgotten_legacies:betterdungeons/skeleton_dungeon/chests/common"
       ]
     },
     {
@@ -165,7 +165,7 @@
         "betterdungeons:skeleton_dungeon/chests/middle"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/skeleton_dungeon/chests/middle"
+        "forgotten_legacies:betterdungeons/skeleton_dungeon/chests/middle"
       ]
     },
     {
@@ -173,7 +173,7 @@
         "betterdungeons:zombie_dungeon/chests/common"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/common"
+        "forgotten_legacies:betterdungeons/zombie_dungeon/chests/common"
       ]
     },
     {
@@ -181,7 +181,7 @@
         "betterdungeons:zombie_dungeon/chests/special"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/special"
+        "forgotten_legacies:betterdungeons/zombie_dungeon/chests/special"
       ]
     },
     {
@@ -189,7 +189,7 @@
         "betterdungeons:zombie_dungeon/chests/tombstone"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/zombie_dungeon/chests/tombstone"
+        "forgotten_legacies:betterdungeons/zombie_dungeon/chests/tombstone"
       ]
     },
     {
@@ -197,7 +197,7 @@
         "betterdungeons:spider_dungeon/chests/egg_room"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/spider_dungeon/chests/egg_room"
+        "forgotten_legacies:betterdungeons/spider_dungeon/chests/egg_room"
       ]
     },
     {
@@ -205,7 +205,7 @@
         "betterdungeons:small_nether_dungeon/chests/common"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/small_nether_dungeon/chests/common"
+        "forgotten_legacies:betterdungeons/small_nether_dungeon/chests/common"
       ]
     },
     {
@@ -213,7 +213,7 @@
         "betterdungeons:small_dungeon/chests/loot_piles"
       ],
       "extra_tables": [
-        "endrem_loot_injection:betterdungeons/small_dungeon/chests/loot_piles"
+        "forgotten_legacies:betterdungeons/small_dungeon/chests/loot_piles"
       ]
     },
     {
@@ -221,7 +221,7 @@
         "terralith:igloo"
       ],
       "extra_tables": [
-        "endrem_loot_injection:terralith/igloo"
+        "forgotten_legacies:terralith/igloo"
       ]
     },
     {
@@ -229,7 +229,7 @@
         "terralith:mage/treasure"
       ],
       "extra_tables": [
-        "endrem_loot_injection:terralith/mage/treasure"
+        "forgotten_legacies:terralith/mage/treasure"
       ]
     },
     {
@@ -237,7 +237,7 @@
         "terralith:ruin/glacial/main_cs"
       ],
       "extra_tables": [
-        "endrem_loot_injection:terralith/ruin/glacial/main_cs"
+        "forgotten_legacies:terralith/ruin/glacial/main_cs"
       ]
     }
   ]

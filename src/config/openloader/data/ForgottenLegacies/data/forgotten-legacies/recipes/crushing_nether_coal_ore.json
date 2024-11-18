@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"bno:nether_coal_ore"}],"results":[{"item":"minecraft:coal","count":3},{"item":"minecraft:coal","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:netherrack","chance":0.125}],"processingTime":350,"type":"create:crushing"}

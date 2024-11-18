@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"mythicmetals:tin_ore"}],"results":[{"item":"create:crushed_raw_tin","count":1},{"item":"create:crushed_raw_tin","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:cobblestone","chance":0.125}],"processingTime":350,"type":"create:crushing"}

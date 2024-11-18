@@ -33,8 +33,9 @@ main() {
   fi
   pushd "$BUILD_DIR" || exit
 
-  # Fix kubejs Inconsistencies
-  rm -r "$INSTANCE/kubejs"
+  rm -r "$INSTANCE/scripts"
+  rm -r "$INSTANCE/config/openloader/data"
+  rm -r "$INSTANCE/config/openloader/resources"
 
   cp -r ./* "$INSTANCE"
   popd || exit

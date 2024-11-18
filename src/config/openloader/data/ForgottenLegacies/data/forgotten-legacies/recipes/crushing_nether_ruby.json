@@ -1,1 +1,0 @@
-{"ingredients":[{"item":"betternether:nether_ruby_ore"}],"results":[{"item":"betternether:nether_ruby","count":4},{"item":"betternether:nether_ruby","chance":0.25},{"item":"create:experience_nugget","chance":0.75},{"item":"minecraft:netherrack","chance":0.125}],"processingTime":350,"type":"create:crushing"}

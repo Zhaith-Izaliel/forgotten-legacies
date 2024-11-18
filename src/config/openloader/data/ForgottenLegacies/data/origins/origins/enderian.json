@@ -2,7 +2,7 @@
   "loading_priority": 1,
   "powers": [
     "origins:throw_ender_pearl",
-    "tweaked_origins:end_spawn",
+    "forgotten_legacies:end_spawn",
     "origins:water_vulnerability",
     "origins:pumpkin_hate",
     "origins:extra_reach",
