@@ -1,89 +1,112 @@
-// Generated
+import crafttweaker.api.item.IItemStack;
+import crafttweaker.api.ingredient.IIngredient;
+import crafttweaker.api.bracket.BracketHandlers;
 
-craftingTable.addShapeless("mossy_glowshroom_bark_from_stripped_log_to_log", <item:betterend:mossy_glowshroom_log>, [<item:betterend:mossy_glowshroom_stripped_log>, <item:immersive_weathering:betterend/mossy_glowshroom_bark>]);
-craftingTable.addShapeless("mossy_glowshroom_bark_from_stripped_wood_to_wood", <item:betterend:mossy_glowshroom_bark>, [<item:betterend:mossy_glowshroom_stripped_bark>, <item:immersive_weathering:betterend/mossy_glowshroom_bark>]);
-craftingTable.addShapeless("mossy_glowshroom_bark_from_log_to_wood", <item:betterend:mossy_glowshroom_bark>, [<item:betterend:mossy_glowshroom_log>, <item:immersive_weathering:betterend/mossy_glowshroom_bark>]);
-craftingTable.addShapeless("pythadendron_bark_from_stripped_log_to_log", <item:betterend:pythadendron_log>, [<item:betterend:pythadendron_stripped_log>, <item:immersive_weathering:betterend/pythadendron_bark>]);
-craftingTable.addShapeless("pythadendron_bark_from_stripped_wood_to_wood", <item:betterend:pythadendron_bark>, [<item:betterend:pythadendron_stripped_bark>, <item:immersive_weathering:betterend/pythadendron_bark>]);
-craftingTable.addShapeless("pythadendron_bark_from_log_to_wood", <item:betterend:pythadendron_bark>, [<item:betterend:pythadendron_log>, <item:immersive_weathering:betterend/pythadendron_bark>]);
-craftingTable.addShapeless("end_lotus_bark_from_stripped_log_to_log", <item:betterend:end_lotus_log>, [<item:betterend:end_lotus_stripped_log>, <item:immersive_weathering:betterend/end_lotus_bark>]);
-craftingTable.addShapeless("end_lotus_bark_from_stripped_wood_to_wood", <item:betterend:end_lotus_bark>, [<item:betterend:end_lotus_stripped_bark>, <item:immersive_weathering:betterend/end_lotus_bark>]);
-craftingTable.addShapeless("end_lotus_bark_from_log_to_wood", <item:betterend:end_lotus_bark>, [<item:betterend:end_lotus_log>, <item:immersive_weathering:betterend/end_lotus_bark>]);
-craftingTable.addShapeless("lacugrove_bark_from_stripped_log_to_log", <item:betterend:lacugrove_log>, [<item:betterend:lacugrove_stripped_log>, <item:immersive_weathering:betterend/lacugrove_bark>]);
-craftingTable.addShapeless("lacugrove_bark_from_stripped_wood_to_wood", <item:betterend:lacugrove_bark>, [<item:betterend:lacugrove_stripped_bark>, <item:immersive_weathering:betterend/lacugrove_bark>]);
-craftingTable.addShapeless("lacugrove_bark_from_log_to_wood", <item:betterend:lacugrove_bark>, [<item:betterend:lacugrove_log>, <item:immersive_weathering:betterend/lacugrove_bark>]);
-craftingTable.addShapeless("dragon_tree_bark_from_stripped_log_to_log", <item:betterend:dragon_tree_log>, [<item:betterend:dragon_tree_stripped_log>, <item:immersive_weathering:betterend/dragon_tree_bark>]);
-craftingTable.addShapeless("dragon_tree_bark_from_stripped_wood_to_wood", <item:betterend:dragon_tree_bark>, [<item:betterend:dragon_tree_stripped_bark>, <item:immersive_weathering:betterend/dragon_tree_bark>]);
-craftingTable.addShapeless("dragon_tree_bark_from_log_to_wood", <item:betterend:dragon_tree_bark>, [<item:betterend:dragon_tree_log>, <item:immersive_weathering:betterend/dragon_tree_bark>]);
-craftingTable.addShapeless("helix_tree_bark_from_stripped_log_to_log", <item:betterend:helix_tree_log>, [<item:betterend:helix_tree_stripped_log>, <item:immersive_weathering:betterend/helix_tree_bark>]);
-craftingTable.addShapeless("helix_tree_bark_from_stripped_wood_to_wood", <item:betterend:helix_tree_bark>, [<item:betterend:helix_tree_stripped_bark>, <item:immersive_weathering:betterend/helix_tree_bark>]);
-craftingTable.addShapeless("helix_tree_bark_from_log_to_wood", <item:betterend:helix_tree_bark>, [<item:betterend:helix_tree_log>, <item:immersive_weathering:betterend/helix_tree_bark>]);
-craftingTable.addShapeless("tenanea_bark_from_stripped_log_to_log", <item:betterend:tenanea_log>, [<item:betterend:tenanea_stripped_log>, <item:immersive_weathering:betterend/tenanea_bark>]);
-craftingTable.addShapeless("tenanea_bark_from_stripped_wood_to_wood", <item:betterend:tenanea_bark>, [<item:betterend:tenanea_stripped_bark>, <item:immersive_weathering:betterend/tenanea_bark>]);
-craftingTable.addShapeless("tenanea_bark_from_log_to_wood", <item:betterend:tenanea_bark>, [<item:betterend:tenanea_log>, <item:immersive_weathering:betterend/tenanea_bark>]);
-craftingTable.addShapeless("umbrella_tree_bark_from_stripped_log_to_log", <item:betterend:umbrella_tree_log>, [<item:betterend:umbrella_tree_stripped_log>, <item:immersive_weathering:betterend/umbrella_tree_bark>]);
-craftingTable.addShapeless("umbrella_tree_bark_from_stripped_wood_to_wood", <item:betterend:umbrella_tree_bark>, [<item:betterend:umbrella_tree_stripped_bark>, <item:immersive_weathering:betterend/umbrella_tree_bark>]);
-craftingTable.addShapeless("umbrella_tree_bark_from_log_to_wood", <item:betterend:umbrella_tree_bark>, [<item:betterend:umbrella_tree_log>, <item:immersive_weathering:betterend/umbrella_tree_bark>]);
-craftingTable.addShapeless("jellyshroom_bark_from_stripped_log_to_log", <item:betterend:jellyshroom_log>, [<item:betterend:jellyshroom_stripped_log>, <item:immersive_weathering:betterend/jellyshroom_bark>]);
-craftingTable.addShapeless("jellyshroom_bark_from_stripped_wood_to_wood", <item:betterend:jellyshroom_bark>, [<item:betterend:jellyshroom_stripped_bark>, <item:immersive_weathering:betterend/jellyshroom_bark>]);
-craftingTable.addShapeless("jellyshroom_bark_from_log_to_wood", <item:betterend:jellyshroom_bark>, [<item:betterend:jellyshroom_log>, <item:immersive_weathering:betterend/jellyshroom_bark>]);
-craftingTable.addShapeless("lucernia_bark_from_stripped_log_to_log", <item:betterend:lucernia_log>, [<item:betterend:lucernia_stripped_log>, <item:immersive_weathering:betterend/lucernia_bark>]);
-craftingTable.addShapeless("lucernia_bark_from_stripped_wood_to_wood", <item:betterend:lucernia_bark>, [<item:betterend:lucernia_stripped_bark>, <item:immersive_weathering:betterend/lucernia_bark>]);
-craftingTable.addShapeless("lucernia_bark_from_log_to_wood", <item:betterend:lucernia_bark>, [<item:betterend:lucernia_log>, <item:immersive_weathering:betterend/lucernia_bark>]);
-craftingTable.addShapeless("stalagnate_bark_from_stripped_log_to_log", <item:betternether:stalagnate_log>, [<item:betternether:stalagnate_stripped_log>, <item:immersive_weathering:betternether/stalagnate_scales>]);
-craftingTable.addShapeless("stalagnate_bark_from_stripped_wood_to_wood", <item:betternether:stalagnate_bark>, [<item:betternether:stalagnate_stripped_bark>, <item:immersive_weathering:betternether/stalagnate_scales>]);
-craftingTable.addShapeless("stalagnate_bark_from_log_to_wood", <item:betternether:stalagnate_bark>, [<item:betternether:stalagnate_log>, <item:immersive_weathering:betternether/stalagnate_scales>]);
-craftingTable.addShapeless("wart_bark_from_stripped_log_to_log", <item:betternether:wart_log>, [<item:betternether:wart_stripped_log>, <item:immersive_weathering:betternether/wart_scales>]);
-craftingTable.addShapeless("wart_bark_from_stripped_wood_to_wood", <item:betternether:wart_bark>, [<item:betternether:wart_stripped_bark>, <item:immersive_weathering:betternether/wart_scales>]);
-craftingTable.addShapeless("wart_bark_from_log_to_wood", <item:betternether:wart_bark>, [<item:betternether:wart_log>, <item:immersive_weathering:betternether/wart_scales>]);
-craftingTable.addShapeless("rubeus_bark_from_stripped_log_to_log", <item:betternether:rubeus_log>, [<item:betternether:rubeus_stripped_log>, <item:immersive_weathering:betternether/rubeus_scales>]);
-craftingTable.addShapeless("rubeus_bark_from_stripped_wood_to_wood", <item:betternether:rubeus_bark>, [<item:betternether:rubeus_stripped_bark>, <item:immersive_weathering:betternether/rubeus_scales>]);
-craftingTable.addShapeless("rubeus_bark_from_log_to_wood", <item:betternether:rubeus_bark>, [<item:betternether:rubeus_log>, <item:immersive_weathering:betternether/rubeus_scales>]);
-craftingTable.addShapeless("mushroom_fir_bark_from_stripped_log_to_log", <item:betternether:mushroom_fir_log>, [<item:betternether:mushroom_fir_stripped_log>, <item:immersive_weathering:betternether/mushroom_fir_scales>]);
-craftingTable.addShapeless("mushroom_fir_bark_from_stripped_wood_to_wood", <item:betternether:mushroom_fir_bark>, [<item:betternether:mushroom_fir_stripped_bark>, <item:immersive_weathering:betternether/mushroom_fir_scales>]);
-craftingTable.addShapeless("mushroom_fir_bark_from_log_to_wood", <item:betternether:mushroom_fir_bark>, [<item:betternether:mushroom_fir_log>, <item:immersive_weathering:betternether/mushroom_fir_scales>]);
-craftingTable.addShapeless("anchor_tree_bark_from_stripped_log_to_log", <item:betternether:anchor_tree_log>, [<item:betternether:anchor_tree_stripped_log>, <item:immersive_weathering:betternether/anchor_tree_scales>]);
-craftingTable.addShapeless("anchor_tree_bark_from_stripped_wood_to_wood", <item:betternether:anchor_tree_bark>, [<item:betternether:anchor_tree_stripped_bark>, <item:immersive_weathering:betternether/anchor_tree_scales>]);
-craftingTable.addShapeless("anchor_tree_bark_from_log_to_wood", <item:betternether:anchor_tree_bark>, [<item:betternether:anchor_tree_log>, <item:immersive_weathering:betternether/anchor_tree_scales>]);
-craftingTable.addShapeless("nether_sakura_bark_from_stripped_log_to_log", <item:betternether:nether_sakura_log>, [<item:betternether:nether_sakura_stripped_log>, <item:immersive_weathering:betternether/nether_sakura_scales>]);
-craftingTable.addShapeless("nether_sakura_bark_from_stripped_wood_to_wood", <item:betternether:nether_sakura_bark>, [<item:betternether:nether_sakura_stripped_bark>, <item:immersive_weathering:betternether/nether_sakura_scales>]);
-craftingTable.addShapeless("nether_sakura_bark_from_log_to_wood", <item:betternether:nether_sakura_bark>, [<item:betternether:nether_sakura_log>, <item:immersive_weathering:betternether/nether_sakura_scales>]);
-craftingTable.addShapeless("fir_bark_from_stripped_log_to_log", <item:biomesoplenty:fir_log>, [<item:biomesoplenty:stripped_fir_log>, <item:immersive_weathering:biomesoplenty/fir_bark>]);
-craftingTable.addShapeless("fir_bark_from_stripped_wood_to_wood", <item:biomesoplenty:fir_wood>, [<item:biomesoplenty:stripped_fir_wood>, <item:immersive_weathering:biomesoplenty/fir_bark>]);
-craftingTable.addShapeless("fir_bark_from_log_to_wood", <item:biomesoplenty:fir_wood>, [<item:biomesoplenty:fir_log>, <item:immersive_weathering:biomesoplenty/fir_bark>]);
-craftingTable.addShapeless("pine_bark_from_stripped_log_to_log", <item:biomesoplenty:pine_log>, [<item:biomesoplenty:stripped_pine_log>, <item:immersive_weathering:biomesoplenty/pine_bark>]);
-craftingTable.addShapeless("pine_bark_from_stripped_wood_to_wood", <item:biomesoplenty:pine_wood>, [<item:biomesoplenty:stripped_pine_wood>, <item:immersive_weathering:biomesoplenty/pine_bark>]);
-craftingTable.addShapeless("pine_bark_from_log_to_wood", <item:biomesoplenty:pine_wood>, [<item:biomesoplenty:pine_log>, <item:immersive_weathering:biomesoplenty/pine_bark>]);
-craftingTable.addShapeless("maple_bark_from_stripped_log_to_log", <item:biomesoplenty:maple_log>, [<item:biomesoplenty:stripped_maple_log>, <item:immersive_weathering:biomesoplenty/maple_bark>]);
-craftingTable.addShapeless("maple_bark_from_stripped_wood_to_wood", <item:biomesoplenty:maple_wood>, [<item:biomesoplenty:stripped_maple_wood>, <item:immersive_weathering:biomesoplenty/maple_bark>]);
-craftingTable.addShapeless("maple_bark_from_log_to_wood", <item:biomesoplenty:maple_wood>, [<item:biomesoplenty:maple_log>, <item:immersive_weathering:biomesoplenty/maple_bark>]);
-craftingTable.addShapeless("redwood_bark_from_stripped_log_to_log", <item:biomesoplenty:redwood_log>, [<item:biomesoplenty:stripped_redwood_log>, <item:immersive_weathering:biomesoplenty/redwood_bark>]);
-craftingTable.addShapeless("redwood_bark_from_stripped_wood_to_wood", <item:biomesoplenty:redwood_wood>, [<item:biomesoplenty:stripped_redwood_wood>, <item:immersive_weathering:biomesoplenty/redwood_bark>]);
-craftingTable.addShapeless("redwood_bark_from_log_to_wood", <item:biomesoplenty:redwood_wood>, [<item:biomesoplenty:redwood_log>, <item:immersive_weathering:biomesoplenty/redwood_bark>]);
-craftingTable.addShapeless("mahogany_bark_from_stripped_log_to_log", <item:biomesoplenty:mahogany_log>, [<item:biomesoplenty:stripped_mahogany_log>, <item:immersive_weathering:biomesoplenty/mahogany_bark>]);
-craftingTable.addShapeless("mahogany_bark_from_stripped_wood_to_wood", <item:biomesoplenty:mahogany_wood>, [<item:biomesoplenty:stripped_mahogany_wood>, <item:immersive_weathering:biomesoplenty/mahogany_bark>]);
-craftingTable.addShapeless("mahogany_bark_from_log_to_wood", <item:biomesoplenty:mahogany_wood>, [<item:biomesoplenty:mahogany_log>, <item:immersive_weathering:biomesoplenty/mahogany_bark>]);
-craftingTable.addShapeless("jacaranda_bark_from_stripped_log_to_log", <item:biomesoplenty:jacaranda_log>, [<item:biomesoplenty:stripped_jacaranda_log>, <item:immersive_weathering:biomesoplenty/jacaranda_bark>]);
-craftingTable.addShapeless("jacaranda_bark_from_stripped_wood_to_wood", <item:biomesoplenty:jacaranda_wood>, [<item:biomesoplenty:stripped_jacaranda_wood>, <item:immersive_weathering:biomesoplenty/jacaranda_bark>]);
-craftingTable.addShapeless("jacaranda_bark_from_log_to_wood", <item:biomesoplenty:jacaranda_wood>, [<item:biomesoplenty:jacaranda_log>, <item:immersive_weathering:biomesoplenty/jacaranda_bark>]);
-craftingTable.addShapeless("palm_bark_from_stripped_log_to_log", <item:biomesoplenty:palm_log>, [<item:biomesoplenty:stripped_palm_log>, <item:immersive_weathering:biomesoplenty/palm_bark>]);
-craftingTable.addShapeless("palm_bark_from_stripped_wood_to_wood", <item:biomesoplenty:palm_wood>, [<item:biomesoplenty:stripped_palm_wood>, <item:immersive_weathering:biomesoplenty/palm_bark>]);
-craftingTable.addShapeless("palm_bark_from_log_to_wood", <item:biomesoplenty:palm_wood>, [<item:biomesoplenty:palm_log>, <item:immersive_weathering:biomesoplenty/palm_bark>]);
-craftingTable.addShapeless("willow_bark_from_stripped_log_to_log", <item:biomesoplenty:willow_log>, [<item:biomesoplenty:stripped_willow_log>, <item:immersive_weathering:biomesoplenty/willow_bark>]);
-craftingTable.addShapeless("willow_bark_from_stripped_wood_to_wood", <item:biomesoplenty:willow_wood>, [<item:biomesoplenty:stripped_willow_wood>, <item:immersive_weathering:biomesoplenty/willow_bark>]);
-craftingTable.addShapeless("willow_bark_from_log_to_wood", <item:biomesoplenty:willow_wood>, [<item:biomesoplenty:willow_log>, <item:immersive_weathering:biomesoplenty/willow_bark>]);
-craftingTable.addShapeless("dead_bark_from_stripped_log_to_log", <item:biomesoplenty:dead_log>, [<item:biomesoplenty:stripped_dead_log>, <item:immersive_weathering:biomesoplenty/dead_bark>]);
-craftingTable.addShapeless("dead_bark_from_stripped_wood_to_wood", <item:biomesoplenty:dead_wood>, [<item:biomesoplenty:stripped_dead_wood>, <item:immersive_weathering:biomesoplenty/dead_bark>]);
-craftingTable.addShapeless("dead_bark_from_log_to_wood", <item:biomesoplenty:dead_wood>, [<item:biomesoplenty:dead_log>, <item:immersive_weathering:biomesoplenty/dead_bark>]);
-craftingTable.addShapeless("magic_bark_from_stripped_log_to_log", <item:biomesoplenty:magic_log>, [<item:biomesoplenty:stripped_magic_log>, <item:immersive_weathering:biomesoplenty/magic_bark>]);
-craftingTable.addShapeless("magic_bark_from_stripped_wood_to_wood", <item:biomesoplenty:magic_wood>, [<item:biomesoplenty:stripped_magic_wood>, <item:immersive_weathering:biomesoplenty/magic_bark>]);
-craftingTable.addShapeless("magic_bark_from_log_to_wood", <item:biomesoplenty:magic_wood>, [<item:biomesoplenty:magic_log>, <item:immersive_weathering:biomesoplenty/magic_bark>]);
-craftingTable.addShapeless("umbran_bark_from_stripped_log_to_log", <item:biomesoplenty:umbran_log>, [<item:biomesoplenty:stripped_umbran_log>, <item:immersive_weathering:biomesoplenty/umbran_bark>]);
-craftingTable.addShapeless("umbran_bark_from_stripped_wood_to_wood", <item:biomesoplenty:umbran_wood>, [<item:biomesoplenty:stripped_umbran_wood>, <item:immersive_weathering:biomesoplenty/umbran_bark>]);
-craftingTable.addShapeless("umbran_bark_from_log_to_wood", <item:biomesoplenty:umbran_wood>, [<item:biomesoplenty:umbran_log>, <item:immersive_weathering:biomesoplenty/umbran_bark>]);
-craftingTable.addShapeless("hellbark_bark_from_stripped_log_to_log", <item:biomesoplenty:hellbark_log>, [<item:biomesoplenty:stripped_hellbark_log>, <item:immersive_weathering:biomesoplenty/hellbark_scales>]);
-craftingTable.addShapeless("hellbark_bark_from_stripped_wood_to_wood", <item:biomesoplenty:hellbark_wood>, [<item:biomesoplenty:stripped_hellbark_wood>, <item:immersive_weathering:biomesoplenty/hellbark_scales>]);
-craftingTable.addShapeless("hellbark_bark_from_log_to_wood", <item:biomesoplenty:hellbark_wood>, [<item:biomesoplenty:hellbark_log>, <item:immersive_weathering:biomesoplenty/hellbark_scales>]);
-craftingTable.addShapeless("empyreal_bark_from_stripped_log_to_log", <item:biomesoplenty:empyreal_log>, [<item:biomesoplenty:stripped_empyreal_log>, <item:immersive_weathering:biomesoplenty/empyreal_bark>]);
-craftingTable.addShapeless("empyreal_bark_from_stripped_wood_to_wood", <item:biomesoplenty:empyreal_wood>, [<item:biomesoplenty:stripped_empyreal_wood>, <item:immersive_weathering:biomesoplenty/empyreal_bark>]);
-craftingTable.addShapeless("empyreal_bark_from_log_to_wood", <item:biomesoplenty:empyreal_wood>, [<item:biomesoplenty:empyreal_log>, <item:immersive_weathering:biomesoplenty/empyreal_bark>]);
+public class BarkRecipesRegister {
+	private var modId as string;
+	private var woodType as string;
+
+	public this(modId as string, woodType as string) {
+		this.modId = modId;
+		this.woodType = woodType;
+	}
+
+	public registerRecipes() as void {
+		var strippedLogToLogName = this.modId + "/" + this.woodType + "_bark_from_stripped_log_to_log";
+		var logToWoodName = this.modId + "/" + this.woodType + "_bark_from_log_to_wood";
+		var strippedWoodToWoodName = this.modId + "/" + this.woodType + "_bark_from_stripped_wood_to_wood";
+
+		var barkId = "immersive_weathering:" + this.modId + "/" + this.woodType + "_bark";
+		
+		var strippedLogId = this.modId + ":stripped_" + this.woodType + "_log";
+		var logId = this.modId + ":" + this.woodType + "_log";
+		var woodId = this.modId + ":" + this.woodType + "_wood";
+		var strippedWoodId = this.modId + ":stripped_" + this.woodType + "_wood";
+
+		if (woodType == "florus") {
+			logId = this.modId + ":" + this.woodType + "_stem";
+			strippedLogId = this.modId + ":stripped_" + this.woodType + "_stem";
+		}
+
+		if (modId == "betternether") || (woodType == "hellbark") {
+			barkId = "immersive_weathering:" + this.modId + "/" + this.woodType + "_scales";
+		}
+		
+		if (modId == "betterend") || (modId == "betternether") {
+			strippedLogId = this.modId + ":" + this.woodType + "_stripped_log";
+			logId = this.modId + ":" + this.woodType + "_log";
+			woodId = this.modId + ":" + this.woodType + "_bark";
+			strippedWoodId = this.modId + ":" + this.woodType + "_stripped_bark";
+		}
+
+		craftingTable.addShapeless(strippedLogToLogName, BracketHandlers.getItem(logId), [BracketHandlers.getItem(strippedLogId), BracketHandlers.getItem(barkId)]);
+
+		craftingTable.addShapeless(logToWoodName, BracketHandlers.getItem(woodId), [BracketHandlers.getItem(logId), BracketHandlers.getItem(barkId)]);
+
+		craftingTable.addShapeless(strippedWoodToWoodName, BracketHandlers.getItem(woodId), [BracketHandlers.getItem(strippedWoodId), BracketHandlers.getItem(barkId)]);
+	}
+}
+
+var items as BarkRecipesRegister[] = [
+	new BarkRecipesRegister("betterend", "end_lotus"),
+	new BarkRecipesRegister("betterend", "jellyshroom"),
+	new BarkRecipesRegister("betterend", "lucernia"),
+	new BarkRecipesRegister("betterend", "mossy_glowshroom"),
+	new BarkRecipesRegister("betterend", "pythadendron"),
+    new BarkRecipesRegister("betterend", "dragon_tree"),
+    new BarkRecipesRegister("betterend", "helix_tree"),
+    new BarkRecipesRegister("betterend", "lacugrove"),
+    new BarkRecipesRegister("betterend", "tenanea"),
+    new BarkRecipesRegister("betterend", "umbrella_tree"),
+
+	new BarkRecipesRegister("betternether", "anchor_tree"),
+	new BarkRecipesRegister("betternether", "mushroom_fir"),
+	new BarkRecipesRegister("betternether", "nether_sakura"),
+	new BarkRecipesRegister("betternether", "rubeus"),
+	new BarkRecipesRegister("betternether", "stalagnate"),
+	new BarkRecipesRegister("betternether", "wart"),
+	new BarkRecipesRegister("betternether", "willow"),
+
+	new BarkRecipesRegister("biomesoplenty", "dead"),
+	new BarkRecipesRegister("biomesoplenty", "empyreal"),
+	new BarkRecipesRegister("biomesoplenty", "fir"),
+	new BarkRecipesRegister("biomesoplenty", "hellbark"),
+	new BarkRecipesRegister("biomesoplenty", "jacaranda"),
+	new BarkRecipesRegister("biomesoplenty", "magic"),
+	new BarkRecipesRegister("biomesoplenty", "mahogany"),
+	new BarkRecipesRegister("biomesoplenty", "maple"),
+	new BarkRecipesRegister("biomesoplenty", "palm"),
+	new BarkRecipesRegister("biomesoplenty", "pine"),
+	new BarkRecipesRegister("biomesoplenty", "redwood"),
+	new BarkRecipesRegister("biomesoplenty", "umbran"),
+	new BarkRecipesRegister("biomesoplenty", "willow"),
+
+	new BarkRecipesRegister("biomeswevegone", "aspen"),
+	new BarkRecipesRegister("biomeswevegone", "baobab"),
+	new BarkRecipesRegister("biomeswevegone", "blue_enchanted"),
+	new BarkRecipesRegister("biomeswevegone", "cika"),
+	new BarkRecipesRegister("biomeswevegone", "cypress"),
+	new BarkRecipesRegister("biomeswevegone", "ebony"),
+	new BarkRecipesRegister("biomeswevegone", "fir"),
+	new BarkRecipesRegister("biomeswevegone", "florus"),
+	new BarkRecipesRegister("biomeswevegone", "green_enchanted"),
+	new BarkRecipesRegister("biomeswevegone", "holly"),
+	new BarkRecipesRegister("biomeswevegone", "ironwood"),
+	new BarkRecipesRegister("biomeswevegone", "jacaranda"),
+	new BarkRecipesRegister("biomeswevegone", "mahogany"),
+	new BarkRecipesRegister("biomeswevegone", "maple"),
+	new BarkRecipesRegister("biomeswevegone", "palm"),
+	new BarkRecipesRegister("biomeswevegone", "pine"),
+	new BarkRecipesRegister("biomeswevegone", "rainbow_eucalyptus"),
+	new BarkRecipesRegister("biomeswevegone", "redwood"),
+	new BarkRecipesRegister("biomeswevegone", "sakura"),
+	new BarkRecipesRegister("biomeswevegone", "skyris"),
+	new BarkRecipesRegister("biomeswevegone", "white_mangrove"),
+	new BarkRecipesRegister("biomeswevegone", "willow"),
+	new BarkRecipesRegister("biomeswevegone", "witch_hazel"),
+	new BarkRecipesRegister("biomeswevegone", "zelkova")
+];
+
+for item in items {
+	item.registerRecipes();
+}

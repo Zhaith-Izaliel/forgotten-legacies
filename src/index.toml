@@ -1245,7 +1245,7 @@ hash = "8e02ab7f91f416f58b49b84d3850791658dca86cd568f824414661ee55de46b4"
 
 [[files]]
 file = "scripts/recipes/immersive_weathering.zs"
-hash = "4f095f5ec070172dbb6eba1042c0cdc4ea51476c798ed6a49b9e46cc416cf41e"
+hash = "0323dccf49778e7b0ccb333998eaff38416cf146d1c291b7247f9d9120ba7823"
 
 [[files]]
 file = "scripts/recipes/origins.zs"
