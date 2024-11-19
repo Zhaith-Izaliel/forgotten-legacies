@@ -1,0 +1,13 @@
+name = "Oh The Biomes We've Gone"
+filename = "Oh-The-Biomes-Weve-Gone-Fabric-1.4.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/NTi7d3Xc/versions/Gn7o6cKo/Oh-The-Biomes-Weve-Gone-Fabric-1.4.3.jar"
+hash-format = "sha1"
+hash = "012ef0474718b10b3446c2855d3656399dc8edeb"
+
+[update]
+[update.modrinth]
+mod-id = "NTi7d3Xc"
+version = "Gn7o6cKo"

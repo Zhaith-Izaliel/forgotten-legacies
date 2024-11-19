@@ -46,7 +46,7 @@ hash = "794340a8834dbefee76ab17887388b5bf0db3af6a2f8dc2d1ea525ce10b9e4c9"
 
 [[files]]
 file = "config/loot-patcher.json"
-hash = "b272d62185c9262a9f3ba602559f1670df46cddfdc457738e952ecf30aeeb826"
+hash = "b6774f4f7d8da21b083275dd6947d2eac71b9af203cedfeeb28c9a1703988112"
 
 [[files]]
 file = "config/modpack-update-checker-info.txt"
@@ -145,688 +145,152 @@ file = "config/openloader/data/AlloyForgery-BetterX-Compat/pack.png"
 hash = "abda80d576e970dd92a6f93a59ff30e9de548b0d8cee08ce573b57c55c373a6e"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/aquamirae/chests/frozen_chest.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/frozen_chest.json"
 hash = "fcbc38b1f32c3213a4e765bc0fa8ceead456ef4db0feb29c5226f21cb89fa32b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/aquamirae/chests/maze_camp_chest.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_camp_chest.json"
 hash = "7f5e7919de90453ab49678bcf50c46bd0bd1997b675cd556e62167ee5d6abe1a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/aquamirae/chests/maze_common_chest.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_common_chest.json"
 hash = "aa7738b99654f00ee299e0686d944881cedb96aeb287edfdfa10b8cc7717347b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/aquamirae/chests/ship_1.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_1.json"
 hash = "6fa4af985626f37fa89cb8b9eb6c396cd31d06b307e9b6f6925c145bff9f7796"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/aquamirae/chests/ship_2.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_2.json"
 hash = "73552c57e7a22523012970299f4c9a7687cfa0ddd3b1343df909c79b55927a38"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdeserttemples/chests/lab.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/lab.json"
 hash = "debaf4183029676cbbbd6d1faf4f56df67f921c237f117a9a1ea7a1f451ad5d0"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdeserttemples/chests/library.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/library.json"
 hash = "4c985374e358f77a70c19a38b2577045878fc63952b094ef11c8a1fdc212958d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdeserttemples/chests/pharaoh_hidden.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/pharaoh_hidden.json"
 hash = "4436c7c5befaf869412c95bb3290662899e926681c5a986cb017bae1f4db972d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdeserttemples/chests/statue.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/statue.json"
 hash = "d1fb831e53db63a40b05b2c83613a15ab2f8d07553a77c63628356b021e3bbb2"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdeserttemples/chests/tomb_pharaoh.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/tomb_pharaoh.json"
 hash = "a2319530c05cffab679a6163da693cd388008923d7a24ce24f9494adf160c6b3"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/skeleton_dungeon/chests/common.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/common.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/skeleton_dungeon/chests/middle.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/middle.json"
 hash = "6c8a84392a29d1748dff661e27237bad75b29a680d20a0f2090c238adcc8dd6b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/small_dungeon/chests/loot_piles.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_dungeon/chests/loot_piles.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/small_nether_dungeon/chests/common.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_nether_dungeon/chests/common.json"
 hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/spider_dungeon/chests/egg_room.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/spider_dungeon/chests/egg_room.json"
 hash = "fcb48bd51f5c7518f0bf6add9df7ca752ac99dbd8798d332536c2e2c060eab69"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/zombie_dungeon/chests/common.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/common.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/zombie_dungeon/chests/special.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/special.json"
 hash = "351cb412a2f4298aa2831b4d79e9e531978c9f9292e9dddf6dba8568374776a7"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterdungeons/zombie_dungeon/chests/tombstone.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/tombstone.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterfortresses/chests/obsidian.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/obsidian.json"
 hash = "e65479f3e910d26cc0a780c53f0b90d4ae0b43b58cf27c181c1a8fa0c40820e3"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterfortresses/chests/worship.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/worship.json"
 hash = "aee15a645f5d1cd3bedfb2f66f4f8f320579b69fe1fc7a8490192c450ad9879f"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterjungletemples/chests/treasure.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterjungletemples/chests/treasure.json"
 hash = "c9e71014db18a73da4bc3a4bc67fc0e6dc41d9649398900a0fa3868c87b93f14"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betternether/chests/ghast_hive.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/ghast_hive.json"
 hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betternether/chests/library.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/library.json"
 hash = "f0671ecbce1f63ef91ccb9db9e89ccb99c7f796e396463c880606fd4d5551b1d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betternether/chests/wither_tower.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower.json"
 hash = "96d28d99f4dbbd709bc0c58570423ae4cf0cf8f0d846cfdab6a0a75b133fe27c"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betternether/chests/wither_tower_bonus.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower_bonus.json"
 hash = "fe134f8ffd095d30d2c36b47d01fcb9d329014cd625b45212868835610b3dba9"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betteroceanmonuments/chests/upper_side_chamber.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betteroceanmonuments/chests/upper_side_chamber.json"
 hash = "e6d096f00e55badf4b01a186a60fadad3a1f659b6e9c5b18b7aec4c1078f6f0b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/betterwitchhuts/chests/hut_0.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterwitchhuts/chests/hut_0.json"
 hash = "be1ff9cee1e83b65d8cd5fe637b0dc96d654c1d3f6f5f84423813d858d097bea"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/terralith/igloo.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/igloo.json"
 hash = "63c1c0df44aa27c96dff699f87dfde3da4c5fea9cb072410c281385750dcab99"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/terralith/mage/treasure.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/mage/treasure.json"
 hash = "ad1c1d1bcf3c7e7e2ce5ae8a1300759620296248dc2477f6481cc2b69efcbd7a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/endrem_loot_injection/loot_tables/terralith/ruin/glacial/main_cs.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/ruin/glacial/main_cs.json"
 hash = "fd4bea9de074be5520b5f70ccf8050b58dfc260d540db6a2600549b3da8a644a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/anchor_tree_bark_to_log.json"
-hash = "ca7bff4d146b85bbc5168aa17f9428cf7f88a44609dd25ad44ba7f7660658f24"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/anchor_tree_bark_to_wood.json"
-hash = "847005b489ddfe27ff5d700f1f06cf5e2ab81b93ac2bfad39e0b0e5838a550b5"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/campfire_fried_eggs.json"
-hash = "5ce88b6c83d9d450e83f0b338af7e611c0f92959b586b5eebb4a5cb7ecb4ed73"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_adamantite_ore.json"
-hash = "459407598e3eb1988988beaa720bc3842025ce25931e6fae0cb52675a7b5dd42"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_amber_ore.json"
-hash = "48558a2a0f4f1ad00e8340cf4760fb8b2296081de884bd1799e2a7e9c9b57f04"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_aquarium_ore.json"
-hash = "ceceb43de6cbb1122b4f12147af024843be15e987f1da1166309305b76f11f96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_banglum_ore.json"
-hash = "c131384eae0e724037782f8630de0833e76d1d895116be0114802d7c175df1af"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_blackstone_stormyx_ore.json"
-hash = "470e4385344bd08fabe892ff103940b8970d54e758ef5007ab44524536d8e17d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_calcite_kyber_ore.json"
-hash = "aa7b62a2b3814aca4f38d77be7120535afbe34e30c36c366db17b3528a4bea78"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_calcite_starrite_ore.json"
-hash = "e8e2a22eb7c2ac1fe15819f0fa5c8235537e4f5266d7935c2672c8fc263f6118"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_carmot_ore.json"
-hash = "7295eef5c633467e5a2e5fefd7019ad2c80a120a81449071826f897003ac7cb5"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_cincinnasite_ore.json"
-hash = "57c14028b6045dad250e46f1f345fa61587422bcd8622027f4598a405630a6cf"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_adamantite_ore.json"
-hash = "f48c216a6f2b20e93e1042d226574429ae60bc731ae0254ca9611f36d503c35a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_carmot_ore.json"
-hash = "f9d892e2a317e35e8a5906fda784f71bef1959368796cbbc7b34747a4feb1ce2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_morkite_ore.json"
-hash = "9813d9c79d59e34948386043b9ec8dc5d9d5d5a41cd1a51ce1376d7c4596ba6e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_mythril_ore.json"
-hash = "863c598e03e7a7c39c073037f35916eb2d64f930057fdca87a450ab583208ba3"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_orichalcum_ore.json"
-hash = "4b4719c621b8173e62afc5ffa35be2cf21a92d6a2930d75ae8ecd4e79d2c8c60"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_prometheum_ore.json"
-hash = "9e5ddda3cbac8b0b2667b1a67b7e120f064393534ec3ecdc5fae99e14387110a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_runite_ore.json"
-hash = "2836b15525c6a8e2374ba73fb2f670f59f7eeab61984965f873742b4846e78ce"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_deepslate_unobtainium_ore.json"
-hash = "36fd49b11c5a722a275e7aad856e5592d724fb5b430e69a575ace9fe905cccf2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_coal_ore.json"
-hash = "bd146eec2e05d417e216fc06f8e9cb2934ba9513a24f150473367f5e95ad1e59"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_copper_ore.json"
-hash = "ef81dbd645ad3db0c63cffa57c09046618f9c718e555c208e26f499c6762d23d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_diamond_ore.json"
-hash = "defeb1e1f5a572f6ab92382575c7f749cb3acb1cb5a03ce38ca887dc6ac11cd1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_emerald_ore.json"
-hash = "d3c580d444741e3c16a43168e97f62768fbc657110d717c7590f425b359c0a1c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_gold_ore.json"
-hash = "342f4b3e0138119384d0e6dce1874bae85bae7cdbbbaa0c5f85d45f4ae71be36"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_iron_ore.json"
-hash = "21572318767cbc4118263b60a250616ef50a035b7fb33ede4c9da718d0611b51"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_lapis_ore.json"
-hash = "e033d81990424b65585d858808898a93d7c8c05caa2bdfdcd0522817cada0114"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_osmium_ore.json"
-hash = "bc6eef200bd26fe825b0f11d4d8a02f0188ced2c7da5b0cc3c91e40f0aebae84"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_redstone_ore.json"
-hash = "1576f31dde718771b026665c55a3da2e492679e6e6b7fbe16fc0303e66032c57"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_silver_ore.json"
-hash = "bad2ede4e43ce217fae06583e731863820207bcfebf40b39684286def4aa7e9e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_stone_starrite_ore.json"
-hash = "671b088ceda4adb503f2674640f4737c88806f01afbf9cd49a5f7a4cf82f3439"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_tin_ore.json"
-hash = "4cde79dab14d4614215edd631a2524df8aebf934702adbde011c08618c55422a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_end_zinc_ore.json"
-hash = "62151d58b95afebe663fcb7eac0ff6bf80c48b6a3611a3c1e8951353ee3e3e63"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_ender_ore.json"
-hash = "ca9c54f82891648f241edaa771681103d85a25645daf3849da8c7e3d2adc1ec4"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_ender_pearl.json"
-hash = "b8f708b2c3a1aa7870a95be467e3f34c3f062469e9a51be4b1eb4b92920176ad"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_ender_shard.json"
-hash = "577afd070515917431df50b29b47b1611e86deb7de3794bee132d20782489bd0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_kyber_ore.json"
-hash = "c797e43801b62bf241c9fb7dd8950bf29be23d0e54496b5bcf2cb5275c727938"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_manganese_ore.json"
-hash = "7342231a1e87ebafbde10823b51a7b8941d07163005eb21eb2c04627d072baff"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_midas_gold_ore.json"
-hash = "dcf1aaeb08890804b38087b602f4f8233fb0337579c73cceaee30a0be46d7478"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_morkite_ore.json"
-hash = "525495dd86121e2d162942b05b43682009b781798b929beff426542d1eb69ec1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_mythril_ore.json"
-hash = "5203415924ef0c3957da5d60bceebac0bd4beddb3b79d45050f93e512f898012"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_banglum_ore.json"
-hash = "e4dc175fb0307f76c2b3e4bce0184ac35ee7b0f3249dcea5aca78f43c0af55e1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_coal_ore.json"
-hash = "7b211c76d622b8f1110f950a3372c000acd75c132f62ceec715da1b3bc8bed4d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_copper_ore.json"
-hash = "e93df90ed8cf4290899f5974c5a722c628be7b96865eb79d7f0af72d134cb3b7"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_diamond_ore.json"
-hash = "29621b6d78862b139a1a113f841694bd7e46e3e0968c4fef7b764ddfa8564326"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_emerald_ore.json"
-hash = "fe1bca5e273f4719384494de7f406c826cd4fb3fdfbd055424947aed49c7057d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_iron_ore.json"
-hash = "f641eb082ee6c976b4a704e9256f1752a1bb84f94bddd0abfe4393a72eedb919"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_lapis_ore.json"
-hash = "07db4bbb2321e34c333cf769fd5212d6eaf5f6977288c3e737bc60c6396a1f82"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_osmium_ore.json"
-hash = "662f7ecb39bb70a1ecb1bbab4ef7c4c8be3a33c838b5552334601574d7b23064"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_redstone_ore.json"
-hash = "a53b914b720189f90863010ed2e68cdafeb07781e0d8dbe6214d23aba837a25b"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_ruby.json"
-hash = "4b8af548b6948ee482d1e37f804cfa624bec36ed458f46cf7ceae871e2c040b0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_silver_ore.json"
-hash = "de64e481679bd0972a0e53e141ea6406de6e3141fa79738024dc1166b92a3557"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_tin_ore.json"
-hash = "86f6a97fc70d41b74d58712ad0d19f1b313db0d48199d046266e42eec8e4c452"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_nether_zinc_ore.json"
-hash = "8ddcbf36fda2bc5ab8eadfca775d271390d411b01f30723ff752f7fc080cb8b0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_orichalcum_ore.json"
-hash = "97ce2ee606db79cf401dfa0aa43996808f8bd9c8e019b28c19557444931f6514"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_osmium_ore.json"
-hash = "2ddf9111c76aa053b1aee339463e885345452bcc11773d0ea9edc77abea94fb9"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_palladium_ore.json"
-hash = "0c4ef72d6abc92a0c4acc075a7880f1bd77511321ea02fb001c688899d14c9f4"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_prometheum_ore.json"
-hash = "b448493ca8812ae397d87429c0aaa10c81945814d4f37914ba2faebcb21831f8"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_quadrillum_ore.json"
-hash = "1ac5287cea6668148dec5a8ab790ff3da3fef5526c8d590ed63f8a0b399849c2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_runite_ore.json"
-hash = "98f41a0ef1510584165d74b51d48d4363b1a723cedece0e6e0767cce4a0595c1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_silver_ore.json"
-hash = "65b5bea5e4b4f739ede9866695d6e49c589dde21d29216e1e56b8bdfce6620f3"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_smooth_basalt_orichalcum_ore.json"
-hash = "c8d8837acf9bb1023234762bb09f3fcc7323e9e2aaa59474dfbd74b5bc4dd884"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_starrite_ore.json"
-hash = "3e48fba8a2559459cfe4a3ef9ca5608c0b1e94b6dbde13d832ce3f5be8d87242"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_stormyx_ore.json"
-hash = "123205e4251abe154f368ee0a984de63b7a9a5c690c33e56fa951bd4e9457e98"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_thallasium_ore.json"
-hash = "2265d65686477b77fcca3f82d1dc4872d84ecceef20cc039165cd52ee40ff3a1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_tin_ore.json"
-hash = "49e2f88a31ccc6e53534627260b77d7679a865dff2747deb2be44cc97a6584ae"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_tuff_orichalcum_ore.json"
-hash = "5acdc6f07694e51952e8e5a5ac0860d81512250af71f45441b083cf6d891caa8"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/crushing_unobtainium_ore.json"
-hash = "10add27fbb041499b7d8718030be572a56366a1555dd1de52e638163d7c267c3"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/dead_bark_to_log.json"
-hash = "791959f725738460983f905b43665ea495702b851ad5f27b02f9b1a6ebd1f186"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/dead_bark_to_wood.json"
-hash = "bc53b2573a32ec63ca5789b5193c76e192c22947e9426ef98b6856e7144736e2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/dragon_tree_bark_to_log.json"
-hash = "7884c80a80a1d325e9be46a6c97f10a80fd39b14e59bb244832bb89fbaaedd41"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/dragon_tree_bark_to_wood.json"
-hash = "15e7a474ad3cf805158bc6f52a73e890e6c6352d8262dfa5c177240fdfa8d492"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/empyreal_bark_to_log.json"
-hash = "dc3047f5afe5b796c2ce9baecffdec0ebd8858def83b8368cad4cf7b7162624d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/empyreal_bark_to_wood.json"
-hash = "edd3c53928626b996d3733162e3c5ba3669ca663fd0c9bb94b36badb468c5f96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/end_lotus_bark_to_log.json"
-hash = "c838222cd702a9350a614d8238f56a5cf4b1a5767eb3002bf7efd7a6a155a5f4"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/end_lotus_bark_to_wood.json"
-hash = "b33f891b3fad6f65c1217c950da98c7c11c282228510a141763e967a40c0d2c1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/fir_bark_to_log.json"
-hash = "5fcf4fb692d0d5164da15f8d2ae28d890938a5f87819a8ff2ff6afee2eb06d41"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/fir_bark_to_wood.json"
-hash = "cf74364cf946086b5d69ad38a15ed937c876295e7802d0d2cca1acdb1fbb2842"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/helix_tree_bark_to_log.json"
-hash = "f910f4c35f6c0e39845d35f346916876093e8e1b753ccdff2aee4a7665ddf9e1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/helix_tree_bark_to_wood.json"
-hash = "76237be610bb8d7a424d3191dcd38d6f1c4a7e059982ffedd0f4e8631ecb0f4f"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/hellbark_bark_to_log.json"
-hash = "18b356b1e5fa399cf90126d4a20a2a4516f18223b531a0235544f6086bfd83d5"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/hellbark_bark_to_wood.json"
-hash = "378bcc13cd7513893ff7e4c9396128921b41e823c57f3a355babd269181e8f06"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/jacaranda_bark_to_log.json"
-hash = "b2996a5f4d5c368e51619047ef64e35b7c774dfc5610633191182ed5bd364152"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/jacaranda_bark_to_wood.json"
-hash = "40fd8b9087d43344b20c943726915f2feb6c47cc9c5030a9b03fcde6a566992d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/jellyshroom_bark_to_log.json"
-hash = "8b9ab6c069ec72dc65d46c54b7030dbdbed7a1e25440710828d23c39547bfff2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/jellyshroom_bark_to_wood.json"
-hash = "3ed5d55c353ad7be3adc48cd18c9ada949a49c6b538040d522bd640d771e8e4f"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/lacugrove_bark_to_log.json"
-hash = "b83c59a2d4787bb173b7e28bb01f1a0e89ffb9b4c5e667b93f4d5ead12a4fd8c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/lacugrove_bark_to_wood.json"
-hash = "8fbab332e6bf9f0d78b2b41b7b190f06dbd8e05b169b537e661b32556428f96f"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/lucernia_bark_to_log.json"
-hash = "44328a5da16c75de3209f339bac67ed10723d936513760804823912e4bff16ef"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/lucernia_bark_to_wood.json"
-hash = "fd5b9f4bf29efe92671ea2b0f190759d9874a71b95834e2a355a3b5cd10f2a39"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/magic_bark_to_log.json"
-hash = "d7c82295959622f4911b83cb4d21ab7db71778dd84a1f8e926f0099cf10485cd"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/magic_bark_to_wood.json"
-hash = "31d65c4ded12c2bd181e2d19f6070bf18f731b6e8d1d9377906d030ad55f6128"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mahogany_bark_to_log.json"
-hash = "c394f8f51218389bfbe8f7d12e0b4d4eaa7cee0230d2c4113c64cfd041e53e9e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mahogany_bark_to_wood.json"
-hash = "45d35c8fb9a27bc75c47c061a36a19a046714a04c4e117e3157ab120e7c6fa2e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/maple_bark_to_log.json"
-hash = "9dd6138a1e4b1254432a14edccdd8b624fc6f80fa1b81acf0504ac42748b820c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/maple_bark_to_wood.json"
-hash = "84aafb13a8accf72503666665dcc2dd7289ba452759bfe3e6100cd58a712098c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mixing_aeternium.json"
-hash = "17c6601bb91e7ecff9d4b78da0eafc5b6a439ed75f28f7eba3bd81fe453d56c0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mixing_terminite.json"
-hash = "d47a1619af9d689295a7cd2dae39b81c6401cb3866f6eccf431dd2f63a6a3a91"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mossy_glowshroom_bark_to_log.json"
-hash = "a3a612b98b2e71e1b46516b13f9b67b965d762e0c30f010a16b77e278a9a7212"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mossy_glowshroom_bark_to_wood.json"
-hash = "977acc1068794c0811db044ab21f1455f9d6cf1a0876a4322c69ddc87b734b18"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mushroom_fir_bark_to_log.json"
-hash = "90fcd321711d9440ee4620a63dcda079dc38ba04ae1e35f1abaf7e16faf3d25d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/mushroom_fir_bark_to_wood.json"
-hash = "f8db5b2531f397beb57e92caa0c5cf14e60994d9248c26174ee21b0714bc1e04"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/nether_sakura_bark_to_log.json"
-hash = "a0b497ea2d33f898af65e95bf4bdcfbe9b11b6b0a770dd6f1f6535e58337648a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/nether_sakura_bark_to_wood.json"
-hash = "c5c8039ce3ccee96bc1d6554a9b16983121c26ea6c950e6623ec4b7be3c5b236"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/orb_of_origins.json"
-hash = "2aba19f084e817c5582d99264d5e07a39ffe97d70f4c820177fb993b3edaa734"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/palm_bark_to_log.json"
-hash = "763fea89cff4c7f9ea6e7eea178ef039654b2f01979b6a51ab2afe21fe0564a1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/palm_bark_to_wood.json"
-hash = "ea215db6a4aaf757c302e79d34f912b94ade6701ad253e9880227b34f482cbd5"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pine_bark_to_log.json"
-hash = "cb07cabb9ed1b722f3b001f2a8c03795e102c4196ad32a0d01f347a38c4da64e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pine_bark_to_wood.json"
-hash = "9aa7f20915052783fda66854c860ca43d70aeb6b286b18b4afa65b94f9ce0c92"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pressing_aeternium.json"
-hash = "12d630c5e92b7d3b50c9c557e1d5436258acccbac237d78fa4c9609d98e2607c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pressing_terminite.json"
-hash = "b36c4f876530ae31fecab7699829a7b0aa9067d28407667df3295c96542ca308"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pressing_thallasium.json"
-hash = "49c6347a140076244bf844df036c0d6cac09f578760622cf99a86b43fde1c7d0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pythadendron_bark_to_log.json"
-hash = "dfd6940612ab55a405cdcab6ec24ff1d229ee9ed7a33ec40b7574f613d492d3e"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/pythadendron_bark_to_wood.json"
-hash = "f75afebe5f2b777fef0f5d6b614d4490aa15a5fb8b2d84c46d0884863fe6c62c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/redwood_bark_to_log.json"
-hash = "b090c026956dc558e383144163f062b8c2f9019e88d0c26ccb7207f6fad857a2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/redwood_bark_to_wood.json"
-hash = "f17b984b16dedad4b778a962a65dfea1f3993bd2fa47b92b68b3ed0ded7c0c35"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/rubeus_bark_to_log.json"
-hash = "f5978d8ddc30125eb01c8fee5535d3468862ba388d4cebdb1beb23c1c2bcf754"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/rubeus_bark_to_wood.json"
-hash = "d72ae591bcc60f22c64c8856d7e7532c8ff7e920ff80c039611a76f1ca469474"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/smelting_fried_eggs.json"
-hash = "2b04b3ba9918ff91c34bb258ea2d3ca4cdff0ef69613d5cf220e62b051211ca1"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/smoking_fried_eggs.json"
-hash = "5a41ffb8c4203e663ab1f2f2a6cf82eda4b71efccce8122e265081748037a869"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/stalagnate_bark_to_log.json"
-hash = "2243b9f1c14b96309f8a2a411ab18ebf0af3e60825a96bef37479fe910180b3d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/stalagnate_bark_to_wood.json"
-hash = "501fedfa9e500547dadf43f129fad47c80ecabd1f1765b31a9740afa475ee208"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/tenanea_bark_to_log.json"
-hash = "ad5f7c14857610028e161949d6539311b60e42da61b200191827850565c656f5"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/tenanea_bark_to_wood.json"
-hash = "4527bf345cff506e1d608930795c87e7f2d103ce8b69486c823de78516498569"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/umbran_bark_to_log.json"
-hash = "659c7383032d530e87eea5dee5045dab622c8a93a43a3c843d4a3c9003909e93"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/umbran_bark_to_wood.json"
-hash = "8bd281f9f996934df163932b10dc340225f48474d6ebc5165d87c64015136242"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/umbrella_tree_bark_to_log.json"
-hash = "cef7503956fccd92d3c30798836a5a9aa4ef59a18b7f8af4d09d0c2473d29be0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/umbrella_tree_bark_to_wood.json"
-hash = "87dac113156c3d477750c0a98f7136879cde59dfae3d419f05bd22a7e2c2b38b"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/wart_bark_to_log.json"
-hash = "01770ce12c342755be4961c39886ddfcb9cebdc7e76268f0f9874322453e9984"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/wart_bark_to_wood.json"
-hash = "c0a6af3ab68008ea8c722abc4d578030bff65706a5d2332020a2191a4a43054b"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/washing_rotten_log.json"
-hash = "c618c54ea26bd24d22e013fc3e4f8ba17f8f9728dd1124226303c5cf6239c1f6"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/willow_bark_to_log.json"
-hash = "f2b4acb413c349638a9392eb27c983eb3c1a5103a0d963df986880a7f00a8fc0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten-legacies/recipes/willow_bark_to_wood.json"
-hash = "342982ee2e17bd35d26d3c4045a117e691857c46baf6ee5a571866936948859c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/blazeborn.json"
-hash = "9266ac4d3f46eaf056c52f8d43c129e526a8aea17927b7cf60e51f2536ab8efc"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.json"
-hash = "e6b492bbae8c1f2caec8ad367030b180bf1d6b3b3749c3583afee752b645171a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/phantom.json"
-hash = "4ab7dc7dd7f2df6454f852a5aecceb8346d459355ce68eb393715376264d454f"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/shulk.json"
-hash = "a2075dd13a071d05aef5e340b8fe4a82c902a7913fd00bcd5670a544993043cb"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/tweaked_origins/powers/end_spawn.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/end_spawn.json"
 hash = "fa5b6a165f3bfd90c5f865f4f2855a403252b1e3af0aaf4d33d8d6ca72d4fa92"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/tweaked_origins/powers/nether_spawn.json"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/nether_spawn.json"
 hash = "e106a74632a8adb1ff7e2ba1f2bd3603629b2e02fa49138b080e20bf3e646bd2"
+
+[[files]]
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/blazeborn.json"
+hash = "993c1df02ba787e77f1923c73953797d207e88d300d3389457771deae450414a"
+
+[[files]]
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.json"
+hash = "ffac598a9311230dff0401f10f0e7335bdf89af1a4469d286b3b5118394c819a"
+
+[[files]]
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/phantom.json"
+hash = "bb6caff1f35dc33a461ebea7ae333c863e8df98ad11f44c6e41953cac6dfbd4f"
+
+[[files]]
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/shulk.json"
+hash = "6197efa42a2327c3e99aa27a8b109a27345b4b68ad2ae94234ffbdd81a5426b7"
 
 [[files]]
 file = "config/openloader/data/ForgottenLegacies/pack.mcmeta"
 hash = "6c5402276a788c34b10480e2292b4945ed6ecbd6ff8a2e72cd4277cf26dfe12c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/recipes.js"
-hash = "befd4c3a3f5fd5f97b3404d61cf1df9981343d19a5fdc98b5c69b581d5a55ec7"
 
 [[files]]
 file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/advancements/root.json"
@@ -1084,6 +548,11 @@ metafile = true
 [[files]]
 file = "mods/controlling.pw.toml"
 hash = "0360f47c1afd7385518db9df5d809344e1bcdc163e940a8744ee61b6d745b6ce"
+metafile = true
+
+[[files]]
+file = "mods/corgilib.pw.toml"
+hash = "9f20c9a6430a13fedca4c4a0a6d39891c27683dd9746bdc91465852d10d9fc42"
 metafile = true
 
 [[files]]
@@ -1502,6 +971,16 @@ hash = "5b96aa24048b1cea2e05b91954a25579f41c83c7008afd5c48426b579664288a"
 metafile = true
 
 [[files]]
+file = "mods/oh-the-biomes-weve-gone.pw.toml"
+hash = "adb2e09b02a8ab284e66117aa853614b72304941be72f8b30660612260a4bc5e"
+metafile = true
+
+[[files]]
+file = "mods/oh-the-trees-youll-grow.pw.toml"
+hash = "0a8ec51bd99b9a569074eacd89cadf444630fceb1e6f64ffe9440069afdc1755"
+metafile = true
+
+[[files]]
 file = "mods/open-loader.pw.toml"
 hash = "ec277331d582b3e88b3f6bed3a77f4f526689680507d718f76a1d0fd03ffcf54"
 metafile = true
@@ -1702,11 +1181,6 @@ hash = "1e587287bf4e47ef56eb87a1f3159b65b137e20e147d231a79a2874fade1f07f"
 metafile = true
 
 [[files]]
-file = "mods/wwoo.pw.toml"
-hash = "28df223dfb6b7f35f71487224bbb630fe6db6f03a3a357bf2f15a3fafb98dd63"
-metafile = true
-
-[[files]]
 file = "mods/yacl.pw.toml"
 hash = "026f2d94c128b6829e0016f7b2a645c8db61af867e7cbc8c5ec1051b0d548b9e"
 metafile = true
@@ -1762,7 +1236,19 @@ hash = "2a90807ed3a4933463a8fe3590b04a0be73419faa29cd156528a53ab0407282d"
 metafile = true
 
 [[files]]
-file = "scripts/recipes/origin-related.zs"
+file = "scripts/recipes/create.zs"
+hash = "c84f943d03a9d6d33a8fad915e8be781093ca4125b026c7d31f9e527cd50b2b8"
+
+[[files]]
+file = "scripts/recipes/farmersdelight.zs"
+hash = "8e02ab7f91f416f58b49b84d3850791658dca86cd568f824414661ee55de46b4"
+
+[[files]]
+file = "scripts/recipes/immersive_weathering.zs"
+hash = "4f095f5ec070172dbb6eba1042c0cdc4ea51476c798ed6a49b9e46cc416cf41e"
+
+[[files]]
+file = "scripts/recipes/origins.zs"
 hash = "854c594b6bc557d1477863bc1bbd7569f22f5dc1099bb859f736479f616c2b0b"
 
 [[files]]
