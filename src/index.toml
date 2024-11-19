@@ -14,7 +14,7 @@ hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "79ebde524e8e4ccb0fc85808dc5cce9d5cd542b734774060f2ff66ba07af9bb3"
+hash = "7ef745200ea165bac5719c83b5cbbed3adee072e02bd26355e635c95569be707"
 
 [[files]]
 file = "config/beansbackpacks-client.json5"
