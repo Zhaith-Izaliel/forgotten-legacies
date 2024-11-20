@@ -1,6 +1,6 @@
 {
-  "power.forgotten_legacies.end_spawn.name": "End Born",
-  "power.forgotten_legacies.end_spawn.description": "Your journey begins in the End Islands.",
-  "power.forgotten_legacies.nether_spawn.name": "Nether Born",
-  "power.forgotten_legacies.nether_spawn.description": "Your journey begins in the Nether."
+  "power.forgotten_legacies.end_spawn.name": "End Inhabitant",
+  "power.forgotten_legacies.end_spawn.description": "Your natural spawn will be in the End Islands.",
+  "power.forgotten_legacies.paradise_lost_spawn.name": "Heaven Inhabitant",
+  "power.forgotten_legacies.paradise_lost_spawn.description": "Your natural spawn will be in the Lost Paradise. You can access the Overworld by jumping down."
 }
