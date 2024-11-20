@@ -1,13 +1,13 @@
 name = "Toni's Immersive Lanterns"
-filename = "immersivelanterns-fabric-1.0.4-1.20.1.jar"
+filename = "immersivelanterns-fabric-1.0.5-1.20.1.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/vskzdsyT/versions/weKrXMj9/immersivelanterns-fabric-1.0.4-1.20.1.jar"
+url = "https://cdn.modrinth.com/data/vskzdsyT/versions/wZkZbrWq/immersivelanterns-fabric-1.0.5-1.20.1.jar"
 hash-format = "sha1"
-hash = "6f35363b4a76e88682bf222d0327e86dc5157521"
+hash = "fbae10923c4c4af806c8bc51d1ab80376aeb6d7a"
 
 [update]
 [update.modrinth]
 mod-id = "vskzdsyT"
-version = "weKrXMj9"
+version = "wZkZbrWq"
