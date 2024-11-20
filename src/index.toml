@@ -14,7 +14,7 @@ hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
 file = "config/almostunified/unify.json"
-hash = "7ef745200ea165bac5719c83b5cbbed3adee072e02bd26355e635c95569be707"
+hash = "9e4b77e7cacd3aba2b0985ca60bc5c7ff367a87f113b14214af46dbce52b9943"
 
 [[files]]
 file = "config/beansbackpacks-client.json5"
@@ -37,8 +37,24 @@ file = "config/bno-common.json5"
 hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
+file = "config/frostiful.json"
+hash = "63e3434a649381763ff66dcc0b5306ec251453f6f2d960dc27c650fcfcee2c72"
+
+[[files]]
 file = "config/fwaystones/config.json5"
 hash = "a4a11213e3b9c92623aba4047e5994c9b1a9b473bbeda6f4c2d277772649a01d"
+
+[[files]]
+file = "config/immediatelyfast.json"
+hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+
+[[files]]
+file = "config/immersive_weathering-client.json"
+hash = "bde2f311650b6f84b5524a5f74515bc4d431c6f388534f890a0b4df2c5daa4de"
+
+[[files]]
+file = "config/immersive_weathering-common.json"
+hash = "7547ee1e00527d3087d8065f797d6193739b009096d141c6cae4f285a7ea04a4"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -333,20 +349,172 @@ file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/pack.mcmeta"
 hash = "a615a7f32fdbece636c6fdd2504aaf79c7143712fa15f38930657b31e4b655ae"
 
 [[files]]
-file = "config/openloader/resources/forgotten-legacies/assets/effects/lang/en_us.json"
+file = "config/openloader/resources/forgotten_legacies/assets/effects/lang/en_us.json"
 hash = "60d23eb437b9167e43ca9f2ead4af2b0869d7670874f02bc66dff08208b9da89"
 
 [[files]]
-file = "config/openloader/resources/forgotten-legacies/assets/tweaked_origins/lang/en_us.json"
-hash = "aba3d3f3ba26e1eb6298d9bf0987a93cdfd1fefe271ed4401f00264e74d0ba69"
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis.json"
+hash = "254ac6678d8a8c175de03cff79fe2177907901265ba6d0185f07fbdde5e698ba"
 
 [[files]]
-file = "config/openloader/resources/forgotten-legacies/pack.mcmeta"
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_lichen.json"
+hash = "e7221ea54b5356db69b56ba31c8b7c9a985b6c38cb117985eb6a5aa2bdc26f5d"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_lilac.json"
+hash = "9cbbf53b46f104e0785a2e68b74b8e21a978721572a88134ed59416f6629c547"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_peony.json"
+hash = "66b480acba571dad4cfb3d18fcfb9430462550f717a9269cc5b2e95a64c5af6b"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_rose.json"
+hash = "976f9149104c63c1ada61fa96c93e221e37b9e4f6c11a71285ac1ed0c6c92b1b"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_sunflower.json"
+hash = "56655eae27afe0dc776e4bde0104ed08e810919a241f937025408d0ace0c7db9"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_twisting_vines.json"
+hash = "51706b53ce491483449595ab9b2003bde01b04bb9a8fde124d7b8ea831ce49ad"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_vine.json"
+hash = "fea22e93ebe8379d387dc9490d41e347c21b11c46d12b570b48a07dcadec20cb"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/closed_trellis_weeping_vines.json"
+hash = "fd87c6ecc6d77e0666f13fcfefa6b864f33c7e3c4abc21951eda53aa17ae8c1c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis.json"
+hash = "8292de2e1076b4e82cba1387730d3107d69728e1da2da59c21b5ecac9f2441b8"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_lichen.json"
+hash = "8c0bc18b9c6836e8898867c12edfbc804c14a74973987e7be2291ba60c5488ee"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_lilac.json"
+hash = "ee83201c67f977950811cc3a69db253860fa15765c22e21cc462cde2bde7e8a8"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_peony.json"
+hash = "cbd1385aaa90146d2e9144fb55dad3b61cb1c023f5b5b068d84114d6dab5a3b8"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_rose.json"
+hash = "f215f2e8c34f3d5860b7589af569dc897a453de4bbe5439a7415418b5c7edfb0"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_sunflower.json"
+hash = "11f192948d1385c969013beb11745a2060c78196084dbe7b8ba5db9ac4c55abe"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_twisting_vines.json"
+hash = "238ff2c7c23ebe3c54775255b3e18ed88e374e93acf40eb91fcd097e83d75ce7"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_vine.json"
+hash = "8948c9b4d5caaec13019ece33f413b4b7a4f47598a10a971e651472aa68e1b90"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_mushroom/open_trellis_weeping_vines.json"
+hash = "13b6764d9ad4cfb03b51381cfce4fbafc89d9e0a7c415f6500cb655a4de4e2f6"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis.json"
+hash = "7621b5ff866a24ae66061b85ea67375097fb82419466a5ed684cdc25175b97ee"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_lichen.json"
+hash = "6f2ce9eca6323349e701570026168a7722c43034c95f8f04b6d523580a258912"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_lilac.json"
+hash = "ed25918e0568512469721c2327607a317bba38ebb54ef826362b30ba5eec8d0f"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_peony.json"
+hash = "13580f9f9b1357231b149fb9d255151ded38fdb9757bf89ff91bd464de81411c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_rose.json"
+hash = "c9bd960685b1c217ace0d99ade1cd8e294920b87fef8762c1e55e327f41df452"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_sunflower.json"
+hash = "11dd618636d09ed36f349043f12e70be85fd937b9b7c244db0bf9fc437daa19b"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_twisting_vines.json"
+hash = "9fa4ce4153cb0c1eff20248c1c3a7fc63ac3f7beaa07052a69f5422c1cd44085"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_vine.json"
+hash = "0574eaabc1ede351fb0cf711d5fa3b7d8e3fd9781e42ba2ca02c5ae0a5ffc6b2"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/closed_trellis_weeping_vines.json"
+hash = "e45d24a3d2ed2e4477abeed247c250a0566bf57857d1289c0f38b983a9e68d1b"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis.json"
+hash = "a8644d64e67ad95179c36e3b749eead13b43989d8dcaa6e9f61e0774180b8cc6"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_lichen.json"
+hash = "0cb5985c970e0fecccc457d2db770df91b5b5b0b38b6860902d61ab73123296c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_lilac.json"
+hash = "e0e463222d092ef5e2f2109f5ff216560252010b248c0b5e8c236743e2ed4ed2"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_peony.json"
+hash = "cb7872a2231c7680ecabe67b167b45f66f3a5049fac0722883fc41e1db8457d8"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_rose.json"
+hash = "d14761bab5f67ab69071267395437977bc81ab3ee72f1781b214dccd0568a89b"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_sunflower.json"
+hash = "6d3cc6077f01e601f4fbe13cdd55dd3aa478208b597ecb64655570b9a3966a61"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_twisting_vines.json"
+hash = "d63b75f2acbd6199df21f5263342d4ea5c1a6825b9a57c9f35b923ad26e2b433"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_vine.json"
+hash = "84bf4fba26cde83b03395fe02873bcc6dc94267b41c36d03ab362f45fe0d5d03"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/everycomp/models/block/bd/betternether/trellis/nether_reed/open_trellis_weeping_vines.json"
+hash = "244c1ac4bad4c45bac778747d0e782193873de3d9c76a85909aa90ca411c3fdc"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/forgotten_legacies/lang/en_us.json"
+hash = "249aaf75177b7a235b79cd0badb84c32df0a1dbaeb6a68791162f5181893427a"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/pack.mcmeta"
 hash = "679c5f4c41f2d159ca5d018ccdc671ca83bcc96b48caeb4b086b6c32225ce504"
 
 [[files]]
 file = "config/potionblender/potion_blender_config.json"
 hash = "3a0614b920a9cc0cad99ff7e040ad1307ffa478bcf88f16a8169629a8cb3ae57"
+
+[[files]]
+file = "config/roguelike-dungeons.json"
+hash = "ccb0bfbdfc7d7d9efd118dbf0897a93e3f7edac8dbf7ef3f5306bb0809623e93"
+
+[[files]]
+file = "config/scorchful.json"
+hash = "6ba4d3d5f6d5c8aff36084c71ba88c3f54cab4b1861eb419ac35fdbe4a45d41f"
 
 [[files]]
 file = "config/seasons.json"
@@ -609,6 +777,11 @@ metafile = true
 [[files]]
 file = "mods/ct-overhaul-village.pw.toml"
 hash = "605042cdbc5f3cc98a1df5c44a30f37306a8f14414d3e0341f9ed0829bad0782"
+metafile = true
+
+[[files]]
+file = "mods/ctov-beautify-compat.pw.toml"
+hash = "a1c94db18b2c206b3573e5614109ce23409ce2e667d6671dcaf82bef54124eed"
 metafile = true
 
 [[files]]
@@ -1311,7 +1484,7 @@ hash = "8e02ab7f91f416f58b49b84d3850791658dca86cd568f824414661ee55de46b4"
 
 [[files]]
 file = "scripts/recipes/immersive_weathering.zs"
-hash = "0323dccf49778e7b0ccb333998eaff38416cf146d1c291b7247f9d9120ba7823"
+hash = "0122a3aa62cbb30f77357e741d7638690f89733b1c62fd7f465b0e8448208b43"
 
 [[files]]
 file = "scripts/recipes/origins.zs"
