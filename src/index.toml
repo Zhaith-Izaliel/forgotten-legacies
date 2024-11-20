@@ -38,7 +38,7 @@ hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
 file = "config/fwaystones/config.json5"
-hash = "77be435618bc03aafb0c5dd1894741842d88be3f34317f5cfa21b794002b64b0"
+hash = "a4a11213e3b9c92623aba4047e5994c9b1a9b473bbeda6f4c2d277772649a01d"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -281,10 +281,6 @@ file = "config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.j
 hash = "ffac598a9311230dff0401f10f0e7335bdf89af1a4469d286b3b5118394c819a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/phantom.json"
-hash = "bb6caff1f35dc33a461ebea7ae333c863e8df98ad11f44c6e41953cac6dfbd4f"
-
-[[files]]
 file = "config/openloader/data/ForgottenLegacies/data/origins/origins/shulk.json"
 hash = "6197efa42a2327c3e99aa27a8b109a27345b4b68ad2ae94234ffbdd81a5426b7"
 
@@ -496,6 +492,11 @@ hash = "390b782b339f2b7c64bf20f7f272e44cbf8e5adcde7c30d49c51db0a458176a0"
 metafile = true
 
 [[files]]
+file = "mods/bewitchment.pw.toml"
+hash = "e918eb82a8b5fde9bf05f4341f89db225fa74df21a21fc1bac407ab0a8c56346"
+metafile = true
+
+[[files]]
 file = "mods/biomes-o-plenty.pw.toml"
 hash = "8f6ea9b059d4b86f78c6b9f70068ee4cdc41cc54959dfb070af9271c34116a24"
 metafile = true
@@ -561,6 +562,11 @@ hash = "390bfff188701b2133dccdbe4f88a842e70349c01b7d852229e7ef972eac515e"
 metafile = true
 
 [[files]]
+file = "mods/create-clockwork.pw.toml"
+hash = "e083e8da620315b21fb76fef352eb887aa849d8c8be2ac268251b0b386eb95ba"
+metafile = true
+
+[[files]]
 file = "mods/create-fabric.pw.toml"
 hash = "26394151533372bce2229f31c8df7f65e2deb751cc823f317cd30682381acc8f"
 metafile = true
@@ -598,6 +604,11 @@ metafile = true
 [[files]]
 file = "mods/cristel-lib.pw.toml"
 hash = "4548d136288d54fe93c2b688e7d45b108e49767b864d6fca29fafc62bde09078"
+metafile = true
+
+[[files]]
+file = "mods/ct-overhaul-village.pw.toml"
+hash = "605042cdbc5f3cc98a1df5c44a30f37306a8f14414d3e0341f9ed0829bad0782"
 metafile = true
 
 [[files]]
@@ -696,6 +707,11 @@ hash = "4f24557ea2bff0c6eb83d97b0a743908e10746398a38e4eaf68cd5b85cc4bae8"
 metafile = true
 
 [[files]]
+file = "mods/endrem.pw.toml"
+hash = "2dfcb2cfbd297d87bc7d11617712c903a49c225278b7cc2e024f112f33412a61"
+metafile = true
+
+[[files]]
 file = "mods/ends-delight.pw.toml"
 hash = "1c804c3116518048f19f2d4ab99790a9ec977a6fdcf046dac0bf0aff4381463f"
 metafile = true
@@ -703,11 +719,6 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "ca512e9453708c8b4e145e9a24d7b74603ea7d4737f03028c7f1b9f4cdb0bc2d"
-metafile = true
-
-[[files]]
-file = "mods/epic-dungeons-a-roguelike-minecraft.pw.toml"
-hash = "45467355025ccd29ab01ed502e05c4fcff08da826a046826e1b80863487c18cf"
 metafile = true
 
 [[files]]
@@ -728,6 +739,11 @@ metafile = true
 [[files]]
 file = "mods/extra-mod-integrations.pw.toml"
 hash = "3ae3bffdac2e274dd7ba6feaf76f89572dbf97c025cfa8c798978c089e309620"
+metafile = true
+
+[[files]]
+file = "mods/extra-origins.pw.toml"
+hash = "8c7ce4d65712393c9cb64ad3130aaea3cde54e3d9a6e0ed3b340e38d8078174e"
 metafile = true
 
 [[files]]
@@ -791,6 +807,11 @@ hash = "e79b13c3d298b373d8eff70c99f855b8ec3e72476ff7012fbfb4fddd11aa252b"
 metafile = true
 
 [[files]]
+file = "mods/frostiful.pw.toml"
+hash = "31debdc5b3f34599e7641d421a253d92f5966d20956a3b4f741824f810c39a8f"
+metafile = true
+
+[[files]]
 file = "mods/fwaystones.pw.toml"
 hash = "a0fd071193ac4bfe985100641f46dcdbf328952336b16e6abfc732971cd69af6"
 metafile = true
@@ -846,6 +867,11 @@ hash = "31278d67704a56eb32d93c240e4bfd9822e1ab6047ee14d752953dd0c24dca95"
 metafile = true
 
 [[files]]
+file = "mods/interactive.pw.toml"
+hash = "b094e34df4e623024f47c4ed8ca41684f736c2e2c6d4f9504fa2660254e51d66"
+metafile = true
+
+[[files]]
 file = "mods/inventory-essentials.pw.toml"
 hash = "60e825eef31ca96c3e59e2ee54d826a8af729886c1f6ff455fc2a2a325e50cc5"
 metafile = true
@@ -888,6 +914,11 @@ metafile = true
 [[files]]
 file = "mods/lithium.pw.toml"
 hash = "c239c951796882b9c93e649a0dba4f2d95804441faaed707b686381b7a5c67da"
+metafile = true
+
+[[files]]
+file = "mods/lithostitched.pw.toml"
+hash = "f88e2bceddd54889d4bba1d3def3908017ee7c15880000cdd415a99dca0717e5"
 metafile = true
 
 [[files]]
@@ -1001,8 +1032,18 @@ hash = "28b3e0806647eb166e942cf6552993bb6d666949c53f0d51927bdfb063cb6cc4"
 metafile = true
 
 [[files]]
+file = "mods/paradise-lost.pw.toml"
+hash = "e5e84f76bb00dd05300a50fea4d538ce322c2117402d6f96e39dcda8582e9d6f"
+metafile = true
+
+[[files]]
 file = "mods/patchouli.pw.toml"
 hash = "89e5cab6f92dbcfd6c2c058fc9381869fde193a431c284dbb828833e881cd344"
+metafile = true
+
+[[files]]
+file = "mods/pehkui.pw.toml"
+hash = "db2ef0d18557d56570c504142912af0d519814bf047165aa04bf24bddf026fdc"
 metafile = true
 
 [[files]]
@@ -1046,6 +1087,16 @@ hash = "04309568425eb622ffab10178d2fae3543788be54aa427ab640aea0c0dd5a4b9"
 metafile = true
 
 [[files]]
+file = "mods/roguelikedungeons.pw.toml"
+hash = "a7caaf5203b0c94349df4f71e284a8630034c13c761b14869cb7023a18e6be4d"
+metafile = true
+
+[[files]]
+file = "mods/scorchful.pw.toml"
+hash = "1007af29c019b01418ebfbe360b6ecfb34a441dca50b5fde9b2a8141653a7889"
+metafile = true
+
+[[files]]
 file = "mods/searchables.pw.toml"
 hash = "5d694c42e5e6759807f1f5756de3dd24f098517143b8d8aac5721b7d5cf502b1"
 metafile = true
@@ -1068,11 +1119,6 @@ metafile = true
 [[files]]
 file = "mods/sodium.pw.toml"
 hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
-metafile = true
-
-[[files]]
-file = "mods/spellbound.pw.toml"
-hash = "de45861b21d3c3cd12e538bc05a0b21fc6f2a1299ab35b7514a69e6bd9819574"
 metafile = true
 
 [[files]]
@@ -1131,6 +1177,16 @@ hash = "580b8db01c91a48bef9404bc4e21637f113fd7a706b88ff31be1d0eb7e1d97fa"
 metafile = true
 
 [[files]]
+file = "mods/thermoo-patches.pw.toml"
+hash = "cd2ca4a9543b22e0296780f95459ad4ff4b54d7589fd90825c4356345300596b"
+metafile = true
+
+[[files]]
+file = "mods/thermoo.pw.toml"
+hash = "55d283a0f893de8e1bb0b1efa77b43fd74472477ec523730e546878d1985c66e"
+metafile = true
+
+[[files]]
 file = "mods/totw-modded.pw.toml"
 hash = "d9cb22297a6a0c136d018781d9eabc772045c90e3718803cddb7922e344fd4d6"
 metafile = true
@@ -1143,6 +1199,11 @@ metafile = true
 [[files]]
 file = "mods/txnilib.pw.toml"
 hash = "64e415d5f3c71d778fcb08fafeb2d444a95114dcfa74f40b1282601f5892cc6d"
+metafile = true
+
+[[files]]
+file = "mods/valkyrien-skies.pw.toml"
+hash = "acc29f4d30641c8138744b8c15cad479e17c601567de64b19ddb82aff37b3ad1"
 metafile = true
 
 [[files]]
@@ -1178,6 +1239,11 @@ metafile = true
 [[files]]
 file = "mods/wildlife-fabric.pw.toml"
 hash = "1e587287bf4e47ef56eb87a1f3159b65b137e20e147d231a79a2874fade1f07f"
+metafile = true
+
+[[files]]
+file = "mods/wwoo.pw.toml"
+hash = "28df223dfb6b7f35f71487224bbb630fe6db6f03a3a357bf2f15a3fafb98dd63"
 metafile = true
 
 [[files]]
