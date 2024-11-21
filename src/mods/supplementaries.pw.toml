@@ -1,13 +1,13 @@
 name = "Supplementaries"
-filename = "supplementaries-1.20-3.1.7-fabric.jar"
+filename = "supplementaries-1.20-3.1.8-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/i8TOAv16/supplementaries-1.20-3.1.7-fabric.jar"
+url = "https://cdn.modrinth.com/data/fFEIiSDQ/versions/2Yy0uPXA/supplementaries-1.20-3.1.8-fabric.jar"
 hash-format = "sha1"
-hash = "375eb0da929e9017bebe1b198497d66bc2072dfc"
+hash = "b159acc2090ad50bfa68d3bc80669c68a70d6a8a"
 
 [update]
 [update.modrinth]
 mod-id = "fFEIiSDQ"
-version = "i8TOAv16"
+version = "2Yy0uPXA"

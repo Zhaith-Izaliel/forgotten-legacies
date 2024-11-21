@@ -1,13 +1,13 @@
 name = "Moonlight Lib"
-filename = "moonlight-1.20-2.13.27-fabric.jar"
+filename = "moonlight-1.20-2.13.28-fabric.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/twkfQtEc/versions/giUFnfY0/moonlight-1.20-2.13.27-fabric.jar"
+url = "https://cdn.modrinth.com/data/twkfQtEc/versions/ZPuswAPp/moonlight-1.20-2.13.28-fabric.jar"
 hash-format = "sha1"
-hash = "56b009d06c6de3e8cf979fb07c140f1bf15f11c0"
+hash = "fdfdda68f10d53134ee680f347b5133f5a079cbf"
 
 [update]
 [update.modrinth]
 mod-id = "twkfQtEc"
-version = "giUFnfY0"
+version = "ZPuswAPp"
