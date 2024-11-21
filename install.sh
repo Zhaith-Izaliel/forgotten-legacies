@@ -34,8 +34,8 @@ main() {
   pushd "$BUILD_DIR" || exit
 
   rm -r "$INSTANCE/scripts"
-  rm -r "$INSTANCE/config/openloader/data"
-  rm -r "$INSTANCE/config/openloader/resources"
+  rm -r "$INSTANCE/config/"
+  mkdir -p "$INSTANCE/config"
 
   cp -r ./* "$INSTANCE"
   popd || exit

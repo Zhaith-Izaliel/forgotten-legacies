@@ -1,732 +1,876 @@
 hash-format = "sha256"
 
 [[files]]
-file = "config/almostunified/debug.json"
+file = "config/yosbr/config/NoChatReports/NCR-Client.json"
+hash = "e1ef79c2827deb3971b388c2bd63c183ac03ac327c91a4e28b7af96c69c472db"
+
+[[files]]
+file = "config/yosbr/config/NoChatReports/NCR-Common.json"
+hash = "77777d6d4901caa3b49847bde37722ee3cf81d745cfc2e8ffdd2aca6211418e8"
+
+[[files]]
+file = "config/yosbr/config/NoChatReports/NCR-Encryption.json"
+hash = "ad41c18d8223070fe2a7566dd6d9baad76edc4424c8f6ee3c9e0c596eb7d5a3f"
+
+[[files]]
+file = "config/yosbr/config/NoChatReports/NCR-ServerPreferences.json"
+hash = "df32843b853e0a493ef3a9b1e39276818294353fbb0d833f7f61e77da0f5bca1"
+
+[[files]]
+file = "config/yosbr/config/NoChatReports/README.md"
+hash = "c52b76ccad2bd1063a22c7f6bb9e7c5db6b00fb53a6fd605585972ee0e5fc01f"
+
+[[files]]
+file = "config/yosbr/config/almostunified/debug.json"
 hash = "3e03a291b5310a6b94a45aff63e4731baa643701c42a968ed716483ccd1d5a37"
 
 [[files]]
-file = "config/almostunified/duplicates.json"
+file = "config/yosbr/config/almostunified/duplicates.json"
 hash = "fe03cb28977f4ee8ea2090027d309e89b81c1a0f4cd82a4f6f4f7063474c1351"
 
 [[files]]
-file = "config/almostunified/startup.json"
+file = "config/yosbr/config/almostunified/startup.json"
 hash = "ad711622f9b8c5cc8115f52396f5d82587b809fb20cbf9d94c7744aeebcaf4d5"
 
 [[files]]
-file = "config/almostunified/unify.json"
+file = "config/yosbr/config/almostunified/unify.json"
 hash = "9e4b77e7cacd3aba2b0985ca60bc5c7ff367a87f113b14214af46dbce52b9943"
 
 [[files]]
-file = "config/beansbackpacks-client.json5"
+file = "config/yosbr/config/animatica.properties"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/yosbr/config/beansbackpacks-client.json5"
 hash = "fd9c6e1ea0de05c223016c8885ddd84370c325328387f560154b8860db174b2d"
 
 [[files]]
-file = "config/beansbackpacks-common.json5"
+file = "config/yosbr/config/beansbackpacks-common.json5"
 hash = "12993131f9b708753088523c1e08fe80da1c57ea288980632540c7243d9f23ed"
 
 [[files]]
-file = "config/beo-common.json5"
+file = "config/yosbr/config/beo-common.json5"
 hash = "3a44de823ce2f09bfab23f97acda3e74a2a36881d1169ad6bd7d9cb9c231e015"
 
 [[files]]
-file = "config/bewitchment.json"
+file = "config/yosbr/config/bewitchment.json"
 hash = "79878560ca322f2c7006fdd8df933384fb851a5d337e3dd3f614a6f1af24ec84"
 
 [[files]]
-file = "config/bno-common.json5"
+file = "config/yosbr/config/bno-common.json5"
 hash = "65f5eb6ebca808f33833b023d308c6d3f8b2e4d107620d627d3c9dfbd1821735"
 
 [[files]]
-file = "config/frostiful.json"
+file = "config/yosbr/config/borderlessmining.json"
+hash = "1dfdc3360afe91b5804eef79f8b868f874e3dfc0c975495f8994f378ffe37a8f"
+
+[[files]]
+file = "config/yosbr/config/capes.json5"
+hash = "c88ac7aec7bc08f867f8a9f6c7bf9396871d03d12b0f4d7100e8ef1fddfac68e"
+
+[[files]]
+file = "config/yosbr/config/cem.conf"
+hash = "51519ddcc6823cbe1f22b8977fe103eb8c01b1872899634ddc06814f3ef2da9b"
+
+[[files]]
+file = "config/yosbr/config/citresewn.json"
+hash = "dcb9f9dd8184ba8ee7c81e785f677434c7cda2acb925fd3d542e2a361ee78e32"
+
+[[files]]
+file = "config/yosbr/config/debugify-descriptions.json"
+hash = "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a"
+
+[[files]]
+file = "config/yosbr/config/debugify.json"
+hash = "d047d7c6024ce3c82f299ab5f391ad0e3fa89c33bd3e3c2489dcd8d3d39ac159"
+
+[[files]]
+file = "config/yosbr/config/dynamic_fps.json"
+hash = "04ac1678c14fee5714d9eeefa773f2a37bff5bfb792a9542c95d964841d76fdf"
+
+[[files]]
+file = "config/yosbr/config/enhanced_bes.properties"
+hash = "37d63abd2129a3dad54b73f73a3a5555e4d8c013c32f2436f484e045fafbd392"
+
+[[files]]
+file = "config/yosbr/config/entity_model_features.json"
+hash = "8fe0137e922c3ecc35dbaf3291b6ad6f2659dc9ba050e789854b90e462674323"
+
+[[files]]
+file = "config/yosbr/config/entity_texture_features.json"
+hash = "f5659e1b67e78247b87400fe22c3fe9093f4d4a85e92431196cdaa81a3d65def"
+
+[[files]]
+file = "config/yosbr/config/entityculling.json"
+hash = "b8a87894038f8e3fed39687928119da41553ec72fafd3c6b98e39efb62ac6e7d"
+
+[[files]]
+file = "config/yosbr/config/fabric/indigo-renderer.properties"
+hash = "a8ca1a1a92303f28dab38652740b06826d49b037007e68820657674888fb42ad"
+
+[[files]]
+file = "config/yosbr/config/fastquit.toml"
+hash = "5326cda972e0c3a84b628b2604596a123cd09bd153776d0ce36f3fb3ea2088e8"
+
+[[files]]
+file = "config/yosbr/config/ferritecore.mixin.properties"
+hash = "3cc3011619f098fda6ad213a7c4d1468802ff827591a5917c2b7bf3150bfb2ea"
+
+[[files]]
+file = "config/yosbr/config/frostiful.json"
 hash = "63e3434a649381763ff66dcc0b5306ec251453f6f2d960dc27c650fcfcee2c72"
 
 [[files]]
-file = "config/fwaystones/config.json5"
+file = "config/yosbr/config/fwaystones/config.json5"
 hash = "a4a11213e3b9c92623aba4047e5994c9b1a9b473bbeda6f4c2d277772649a01d"
 
 [[files]]
-file = "config/immediatelyfast.json"
-hash = "f2b7f219198f0a911d04b09f545f2c1256e8d114951443924878dc10963e16aa"
+file = "config/yosbr/config/immediatelyfast.json"
+hash = "b19dee2c49662c61a7899ee5f545fb788015c3c00c8e7ec3401c77efcb6a9008"
 
 [[files]]
-file = "config/immersive_weathering-client.json"
+file = "config/yosbr/config/immersive_weathering-client.json"
 hash = "bde2f311650b6f84b5524a5f74515bc4d431c6f388534f890a0b4df2c5daa4de"
 
 [[files]]
-file = "config/immersive_weathering-common.json"
+file = "config/yosbr/config/immersive_weathering-common.json"
 hash = "057390659c88f2ee619526dc688d0af39c2c4c3aed5df2b2a32e33b7d9e40e8e"
 
 [[files]]
-file = "config/item_obliterator.json5"
+file = "config/yosbr/config/indium-renderer.properties"
+hash = "51e986dc70a3969223465b563d3c4890487d65739e951fc5ad54313c5da7a0fd"
+
+[[files]]
+file = "config/yosbr/config/iris.properties"
+hash = "1cdfe77532d529aee6bff474832a0cfb0a845e013a1445cdff319759e694ce94"
+
+[[files]]
+file = "config/yosbr/config/isxander-main-menu-credits.json"
+hash = "e17f3d5cd782ba5c76d2a5d809b52fc73b39f948d8002e246b36d28b9fe4ff75"
+
+[[files]]
+file = "config/yosbr/config/item_obliterator.json5"
 hash = "794340a8834dbefee76ab17887388b5bf0db3af6a2f8dc2d1ea525ce10b9e4c9"
 
 [[files]]
-file = "config/loot-patcher.json"
+file = "config/yosbr/config/languagereload.json"
+hash = "bee05c21d9f168d042c14507805f30214577f4e41e43155af606d58031ad8837"
+
+[[files]]
+file = "config/yosbr/config/loot-patcher.json"
 hash = "b6774f4f7d8da21b083275dd6947d2eac71b9af203cedfeeb28c9a1703988112"
 
 [[files]]
-file = "config/modpack-update-checker-info.txt"
+file = "config/yosbr/config/modelfix-client.json"
+hash = "d7435276b71f9ed4a49da3c06ec54004ba8b1ed46f3c32ea3a000737507d3e7b"
+
+[[files]]
+file = "config/yosbr/config/modernfix-mixins.properties"
+hash = "0e36a4d77c01100772e66d5f7a0a5c7074e044fd8705745e06ef89cd95520127"
+
+[[files]]
+file = "config/yosbr/config/modpack-update-checker-info.txt"
 hash = "9c8e32f8a9db652822db7b6ebe9ac833813600ec60a09c122aa413397068f0f0"
 
 [[files]]
-file = "config/modpack-update-checker/config.json"
+file = "config/yosbr/config/modpack-update-checker/config.json"
 hash = "bda73a45ab585d3e60f271a440dc57ba0823ab6a994628b6bb21e4aea7a24ecf"
 
 [[files]]
-file = "config/openloader/advanced_options.json"
+file = "config/yosbr/config/moreculling.toml"
+hash = "b2ff60a305956fb2a381c6c61d960d2b220d83d9c7737e2ac4ab34a1f604af56"
+
+[[files]]
+file = "config/yosbr/config/openloader/advanced_options.json"
 hash = "2ee7700b88371d21265000c50ef149c42863fd22e0ecbb5dc6af78fd7493fee8"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/alloy_forge_fuels/default_fuels.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/alloy_forge_fuels/default_fuels.json"
 hash = "4ce52628c69d56edc6e4af52a3d8ebf43ed14055dfef4fc70a6225220a52086c"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/aeternium_ingot.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/aeternium_ingot.json"
 hash = "db577ce33011264d7c01c063c3d5f03f527c15055a72b17f3254681d268db639"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_block.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_block.json"
 hash = "f9f07ba30433a3d6f4ad539fcc74b3f5fd8ebb8709e0e292a890a5af4c5baf5e"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_from_ores.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_from_ores.json"
 hash = "b8316af984f63aad323ae39de06974aec065e985c0d459841a748b74cfc2a6ed"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_from_raw_ores.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/cincinnasite_from_raw_ores.json"
 hash = "41616c245fde4b2554fa038e187056eee66e880e7af54644239717d188d92ef7"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/gold_from_ores.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/gold_from_ores.json"
 hash = "35df1aadc2a6fd8429640c1d1e3c0e16bb7115da47d8d077ad6bbd4d2427e98a"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/netherite_scraps.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/netherite_scraps.json"
 hash = "c2b4293994c57a85767c9942b40a5286e3ffe8488b99e62899b3475b8336fbc0"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/terminite_from_iron_ingots.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/terminite_from_iron_ingots.json"
 hash = "c82eadebb1a9409a7326431a2fbebbe3874647426a6a32d25ce8b1793af53416"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/thallasium_from_ores.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/thallasium_from_ores.json"
 hash = "b646701339de3f30e74679c260a32e3c5768580d8820a753d5dbc90141da8c3c"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/thallasium_from_raw_ores.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/bc_alloy_forgery/recipes/thallasium_from_raw_ores.json"
 hash = "c3b0915bb014e9ea357342a6867cc91bfbd43b18ae2542527db9026b08f965e6"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_bronze.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_bronze.json"
 hash = "44ca1b6f9bca61424d43b831904f449a28ba93f64ab17d131ad0f192b5cc8733"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_bronze_raw.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_bronze_raw.json"
 hash = "491ece310a7a6aa38e2eac851d2c07a6edc758756e4169dcc25011ddf95ce3b8"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_durasteel.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_durasteel.json"
 hash = "90846981ac669695358532ed7cb1f7a13b22ccf8402cbf924c769937e56718d4"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_durasteel_raw.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_durasteel_raw.json"
 hash = "a5bdb76b8a75800d6175824e0fb5072360201d291d17f1785d6a8e77dcf602dc"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_gold.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_gold.json"
 hash = "4d17ae023448727976bcf05f4b6def3a96a2184651a201a3e84b16943e58079f"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_starplatinum.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_starplatinum.json"
 hash = "55cc7183ef56f0995848e4d0b2fe0914524b1dbbd0651276a6115f1af5510d53"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_starplatinum_raw.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_starplatinum_raw.json"
 hash = "2c47636a7d95956b6224070df78384bfc2656335c42820be8febdc4f6dc65ea4"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_steel.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_steel.json"
 hash = "c1b46efe4e25ea639da3e9373034f0cc996d0068dc7977086f365202944a6492"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_steel_raw.json"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/data/mythic_end_smelter/recipes/alloying_steel_raw.json"
 hash = "717fb8a0ec450d5a16bd7f44c8612ef41a202a6b24a1ba0cad05aa3bb1d24135"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/pack.mcmeta"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/pack.mcmeta"
 hash = "b6c2553672026479ec2b5b9d54a16e89b241868caeb24d8f89baefb86448af6c"
 
 [[files]]
-file = "config/openloader/data/AlloyForgery-BetterX-Compat/pack.png"
+file = "config/yosbr/config/openloader/data/AlloyForgery-BetterX-Compat/pack.png"
 hash = "abda80d576e970dd92a6f93a59ff30e9de548b0d8cee08ce573b57c55c373a6e"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/frozen_chest.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/frozen_chest.json"
 hash = "fcbc38b1f32c3213a4e765bc0fa8ceead456ef4db0feb29c5226f21cb89fa32b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_camp_chest.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_camp_chest.json"
 hash = "7f5e7919de90453ab49678bcf50c46bd0bd1997b675cd556e62167ee5d6abe1a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_common_chest.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/maze_common_chest.json"
 hash = "aa7738b99654f00ee299e0686d944881cedb96aeb287edfdfa10b8cc7717347b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_1.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_1.json"
 hash = "6fa4af985626f37fa89cb8b9eb6c396cd31d06b307e9b6f6925c145bff9f7796"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_2.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/aquamirae/chests/ship_2.json"
 hash = "73552c57e7a22523012970299f4c9a7687cfa0ddd3b1343df909c79b55927a38"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/lab.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/lab.json"
 hash = "debaf4183029676cbbbd6d1faf4f56df67f921c237f117a9a1ea7a1f451ad5d0"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/library.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/library.json"
 hash = "4c985374e358f77a70c19a38b2577045878fc63952b094ef11c8a1fdc212958d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/pharaoh_hidden.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/pharaoh_hidden.json"
 hash = "4436c7c5befaf869412c95bb3290662899e926681c5a986cb017bae1f4db972d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/statue.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/statue.json"
 hash = "d1fb831e53db63a40b05b2c83613a15ab2f8d07553a77c63628356b021e3bbb2"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/tomb_pharaoh.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/tomb_pharaoh.json"
 hash = "a2319530c05cffab679a6163da693cd388008923d7a24ce24f9494adf160c6b3"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/common.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/common.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/middle.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/middle.json"
 hash = "6c8a84392a29d1748dff661e27237bad75b29a680d20a0f2090c238adcc8dd6b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_dungeon/chests/loot_piles.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_dungeon/chests/loot_piles.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_nether_dungeon/chests/common.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_nether_dungeon/chests/common.json"
 hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/spider_dungeon/chests/egg_room.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/spider_dungeon/chests/egg_room.json"
 hash = "fcb48bd51f5c7518f0bf6add9df7ca752ac99dbd8798d332536c2e2c060eab69"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/common.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/common.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/special.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/special.json"
 hash = "351cb412a2f4298aa2831b4d79e9e531978c9f9292e9dddf6dba8568374776a7"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/tombstone.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/tombstone.json"
 hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/obsidian.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/obsidian.json"
 hash = "e65479f3e910d26cc0a780c53f0b90d4ae0b43b58cf27c181c1a8fa0c40820e3"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/worship.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/worship.json"
 hash = "aee15a645f5d1cd3bedfb2f66f4f8f320579b69fe1fc7a8490192c450ad9879f"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterjungletemples/chests/treasure.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterjungletemples/chests/treasure.json"
 hash = "c9e71014db18a73da4bc3a4bc67fc0e6dc41d9649398900a0fa3868c87b93f14"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/ghast_hive.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/ghast_hive.json"
 hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/library.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/library.json"
 hash = "f0671ecbce1f63ef91ccb9db9e89ccb99c7f796e396463c880606fd4d5551b1d"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower.json"
 hash = "96d28d99f4dbbd709bc0c58570423ae4cf0cf8f0d846cfdab6a0a75b133fe27c"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower_bonus.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower_bonus.json"
 hash = "fe134f8ffd095d30d2c36b47d01fcb9d329014cd625b45212868835610b3dba9"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betteroceanmonuments/chests/upper_side_chamber.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betteroceanmonuments/chests/upper_side_chamber.json"
 hash = "e6d096f00e55badf4b01a186a60fadad3a1f659b6e9c5b18b7aec4c1078f6f0b"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterwitchhuts/chests/hut_0.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterwitchhuts/chests/hut_0.json"
 hash = "be1ff9cee1e83b65d8cd5fe637b0dc96d654c1d3f6f5f84423813d858d097bea"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/igloo.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/igloo.json"
 hash = "63c1c0df44aa27c96dff699f87dfde3da4c5fea9cb072410c281385750dcab99"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/mage/treasure.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/mage/treasure.json"
 hash = "ad1c1d1bcf3c7e7e2ce5ae8a1300759620296248dc2477f6481cc2b69efcbd7a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/ruin/glacial/main_cs.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/ruin/glacial/main_cs.json"
 hash = "fd4bea9de074be5520b5f70ccf8050b58dfc260d540db6a2600549b3da8a644a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/end_spawn.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/end_spawn.json"
 hash = "fa5b6a165f3bfd90c5f865f4f2855a403252b1e3af0aaf4d33d8d6ca72d4fa92"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/paradise_lost_spawn.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/paradise_lost_spawn.json"
 hash = "d73e2e881f44b9bc3a699b2ae70c0de3fef5252aad581eeee76d0c06c8d26afa"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/avian.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/origins/origins/avian.json"
 hash = "f6e1dd2311f8f831974a8a5f3835358865b2089e4cc90091eebdce2fa092169e"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/elytrian.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/origins/origins/elytrian.json"
 hash = "094ee14279678a94fa9390fa8ac00610ecafcc873231ea1ca407eefa6ec568f0"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.json"
 hash = "ffac598a9311230dff0401f10f0e7335bdf89af1a4469d286b3b5118394c819a"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/shulk.json"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/data/origins/origins/shulk.json"
 hash = "6197efa42a2327c3e99aa27a8b109a27345b4b68ad2ae94234ffbdd81a5426b7"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/pack.mcmeta"
+file = "config/yosbr/config/openloader/data/ForgottenLegacies/pack.mcmeta"
 hash = "6c5402276a788c34b10480e2292b4945ed6ecbd6ff8a2e72cd4277cf26dfe12c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/LICENSE"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/LICENSE"
 hash = "50b6ba4f704c19d51361a187b2eae5aaf299beddfa0ea8149b057684c1718290"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/README.md"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/README.md"
 hash = "b6a40f298582a5d15f53af0b9750f12c08f46317fcd9fd5d0b8312fdb1a90271"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_grass_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_grass_tower.json"
 hash = "dd15226672ed6ae0898446806ddbef3a8cd75146479555af53507bd4c712ff1c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_tower.json"
 hash = "de95f9850df2f69476e05fc64bc824ad12697542f2fcb2faef99cdbd4a832c64"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ice_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ice_tower.json"
 hash = "ec10315dfface72b119ba3ee0e3e52d90d3794146d84146083537e9716432f81"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/jungle_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/jungle_tower.json"
 hash = "c28da10d4ecebee2845448d7a66d247afc70d5a7dd882ef59131b580e066af43"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_tower.json"
 hash = "9b0e73f9c2dc9c23ac5787b3d215bb849292409c252c67d103366b3dcaba0b72"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_warm_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_warm_tower.json"
 hash = "3d534898d0cfd26348b5a61b1c60ab73f1cfd6bb8f6b1b9695442a73fbb42dff"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/regular_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/regular_tower.json"
 hash = "2deba4c575ec9360b1e436bb995c8284c0dbdab0f83ea4ef27b5b152f495a0eb"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/root.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/root.json"
 hash = "8673610bc47bf35c35cbc045f0a6c221762214bb69ea1ef4f699438685ba1318"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/ocean_tower_chest.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/ocean_tower_chest.json"
 hash = "9367c9f5bdaae084465c7d41cf9ece00944619b49cbb8d7addd9772ed0a2fe07"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/tower_chest.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/tower_chest.json"
 hash = "306e0402370c075c90813d0c1ed5e1dade4e18260a75e6df2568e3b3ac2e9b01"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_bottom.nbt"
 hash = "5e6b1d3f56358d709f217c02544022042a04cb550ceb4c4b63d3d3b095c048fb"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_top.nbt"
 hash = "850a38bdbb501c8ea54775d98b28b381b41cb3cbf7c3dcd93dd96b47da1b9d1f"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/fwaystones_derelict_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/fwaystones_derelict_tower_top.nbt"
 hash = "a6d58f4c37b6b396823b93d73d0e18134cd8366005ac7fe35e80a64f483f055b"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/waystone_derelict_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/waystone_derelict_tower_top.nbt"
 hash = "ddce3b96ace04148c418b390346adf0604e78e8844b1929a1a3a0f2a0b4830c8"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_bottom.nbt"
 hash = "9d8e8ac0a25f776fd45230f39e33c74db3267c16a79ab571d3b9b7d035ccae7a"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_top.nbt"
 hash = "3976a71440f6f1b1f5fdb7a85c35fc4d31c563de3dbb5510cc758b90b4402d60"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/fwaystones_derelict_grass_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/fwaystones_derelict_grass_tower_top.nbt"
 hash = "bf34574074f89234091487d142b7e50c469aea5aabec152375b28b16a5ba7a01"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/waystone_derelict_grass_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/waystone_derelict_grass_tower_top.nbt"
 hash = "c4033fed6746938f26ac41f92dab461d3b3a2d603ce1cdfcc8657cfc9937c4a6"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/fwaystones_ice_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/fwaystones_ice_tower_top.nbt"
 hash = "e09669653b559111646d1deab686823b1bda4c45ea66115bcbe21e4e95014f8c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_bottom.nbt"
 hash = "969dc3ab5a65d83642b02224274fad2b6f72baed2183c7b9b1d4f416e7a3f4d8"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_top.nbt"
 hash = "1879dc58521394ac24f860a2bcba5c137c2643b07832b82dc16e19ab54c73974"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/waystone_ice_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/waystone_ice_tower_top.nbt"
 hash = "9260d786fb26ef8cd5d57932acede1af24761f87d73b9458b235978554c1ee15"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/fwaystones_jungle_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/fwaystones_jungle_tower_top.nbt"
 hash = "3645df89ffed5bbc87d7e46541beae91b2b301548aad145af8e5ae02950e93a9"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_bottom.nbt"
 hash = "2a6008e00a788d053d6cf2654801c6486cebdffcd616f10096bf94e041639bc5"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_top.nbt"
 hash = "59cff930681c551e3b1e8dd48f28de6c0323186832461991b1f13629c3179034"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/waystone_jungle_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/waystone_jungle_tower_top.nbt"
 hash = "09ebd1f613cf40b484bc0283a62d852397de0acb5562c18764d384acaae38146"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/fwaystones_ocean_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/fwaystones_ocean_tower_top.nbt"
 hash = "02ea42791a6e620c9b576aa4ec6d47203f40f5ddb5cab9b8159bc93d0671b42e"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_bottom.nbt"
 hash = "c619103d0dbaa736b4882b3fe17a1e6494ac993d83946e592e5052f6f6ff7b85"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_top.nbt"
 hash = "af73aee116b301f631bc8e833bbd6c604fffd209c2934c0bae567d615829996e"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/waystone_ocean_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/waystone_ocean_tower_top.nbt"
 hash = "1dd9dfc5e377a97689e564e1c581eb178a9542699fc6126f9c51590fee32b7a3"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/fwaystones_ocean_warm_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/fwaystones_ocean_warm_tower_top.nbt"
 hash = "9c4ff4a678e14a6c7c4b42f3adc1d8c4a29a88f2dd48baff5aff4a9935ff04cd"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_bottom.nbt"
 hash = "378cbc27fffedd8050bf99136dbbe4c3772e4556e60fd7905e966cab530b14bd"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_top.nbt"
 hash = "6a3bd6a1a535372fae1a3cd02b3629e86509ae6ef6bbb8b54d19d45ba2709d2c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/waystone_ocean_warm_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/waystone_ocean_warm_tower_top.nbt"
 hash = "0cf9e59648415b38da0c5de6e42007f42ca154066cc0b7a5479f1266fc3b7eda"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/fwaystones_regular_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/fwaystones_regular_tower_top.nbt"
 hash = "8a6b520d87c31cbb7e1537cd4415e7ffe3ecf5b6b67a9434a1678f94ae3e68ae"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_bottom.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_bottom.nbt"
 hash = "0884fe18d24c04c993ba9854be01f273f600ffcaee1a1c442c0cdce6ba02a073"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_top.nbt"
 hash = "a7a0f3c40661cb24cf3b113594a2f774ccd05f292562422c949c1e268bb2fc69"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/waystone_regular_tower_top.nbt"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/waystone_regular_tower_top.nbt"
 hash = "c610713a664b0055b97e943f6a4912d737650c81139e94cd0ae3435b816a9296"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_grass_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_grass_tower.json"
 hash = "76d1c238c70dde9530be7133fdcfd72ae46e0cf358b39d93aa708f473dd290eb"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_tower.json"
 hash = "5f511593c4db905acd3a3073457cbadde53e68700eef4f673c846eee3aff2b56"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ice_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ice_tower.json"
 hash = "93d968c38a0a0372f8ba8cbac381bf628f071aaefbc7029e77626a7fad00ad13"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/jungle_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/jungle_tower.json"
 hash = "f3c62337a4d5659718d003a403a2d2b72b0bafa0f2d4a93c2685a9163d9b5379"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_tower.json"
 hash = "34431c82962b1ce86de1090974d4eb4d3ca5d1b7eae73a7aa237460d98282efd"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_warm_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_warm_tower.json"
 hash = "8b54b5b0344e6af4e5cbbabe9f369f4a34c6376d34fe85a6abed4df751cf198b"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/regular_tower.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/regular_tower.json"
 hash = "1e845b3f647c9fd28498b62a0339bf8cd6d74525520f06907203c354cbd0c4f8"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict.json"
 hash = "8fd4cff036adfec35ebd13e2951e916f3e40b66584dcdc3930767fbecc95bacb"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict_grass.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict_grass.json"
 hash = "3595c541c6249b56ecdf31c0961040f281c2ffc59d504737e5aba6f1a5e97d7b"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ice.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ice.json"
 hash = "56568ff3048bc12714f5d7e4062787c6df8cfdd5f83cb14df17ce136cbcf36ea"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/jungle.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/jungle.json"
 hash = "39fad2732599183905f5420a0b31dd025ddd752b2cd472b2cc1ae4c7b7d27921"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean.json"
 hash = "f5d802b94e4d7c4ed3636c98a2802f52fba49e0518450afeb6fcefc8d7758938"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean_warm.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean_warm.json"
 hash = "4a86bc4750020a232bbb71bfe94a462382e497b487f532f4faf08d8a1c4e8057"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/regular.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/regular.json"
 hash = "030fa9765113dc8fe5aa095e75f98d35d6721059d2bd72dde349af9b52801ecc"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict.json"
 hash = "a7ce2046f6e1b819f68a56d68c544dee73826f20fe378765761e54fe4effd86d"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict_grass.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict_grass.json"
 hash = "949807ede361cfe4b3bc2a399ce8ee931fb089d56d34a646df6a3b8431742223"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ice.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ice.json"
 hash = "79a94d6c33267c2015a49735d1ae95febe4c8f6457d62308492320a657068aa5"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/jungle.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/jungle.json"
 hash = "8e22dc0f92895928818408cb57d02de35c06719f5b9378efb3f77119c9acac07"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean.json"
 hash = "17b32021d43cf7b197dab290b8ffc3159a33e14ec260fa8ad8d540252df199d4"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean_warm.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean_warm.json"
 hash = "33de016c9cef9d8ec0cde7a8a97306fe6063e486762573b74abfaecd4d6b7d5c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/regular.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/regular.json"
 hash = "6fb0b36f0dbd56d5d738e7eea4bd159ccc27aaae952c4575dcaf253454035c2d"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/bottom.json"
 hash = "2ccb03e6a8aed3e8a525fdc2ba4e039f05faa318a56b0b359099084cec2fdbc9"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/top.json"
 hash = "134c65b521b77051d8887121871e4ad69f44f651a3713f73a06c459ae481830a"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/bottom.json"
 hash = "0657af4f16a17a236f0b6d64231bd7af03ddbb7d8f89eda282ed9d86e5d59cf4"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/top.json"
 hash = "e8c19500de41a8f26b91900397a0279ccc97820b9f53197f8da197980b7dff32"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/bottom.json"
 hash = "03d6e440d6bb62ef132eb814aeef2008199d97eb15f96f9224ae322b9a842baf"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/top.json"
 hash = "78e186592e8d17d51a969750f56d0086d3c933244a77f586a8f526f6ef0a952d"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/bottom.json"
 hash = "ad2f97fb5ae81484870a80f79dbe9e855b84aceee2038057913a96511b9383c5"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/top.json"
 hash = "5d3d82cc11ae6b65ddd23a77c6ab29bb711d193fd8fc58d24ff1c068fa8fca67"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/bottom.json"
 hash = "e73fe8e1908eff079a56195b13a73f7e08b39593b736b79289f988c5436bc8d0"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/top.json"
 hash = "055d081cd7f40220986e5aa9bb39e2dbb64b5ac8caaabd31a4aabc8af99a141d"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/bottom.json"
 hash = "75832a05e6462f6f4759b2625a8319dfc3a2cd06914ef64e6237187fbfb9fc67"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/top.json"
 hash = "b35ec0ba62e3b9440e453563db8171f44af1268d0a3bf35fd4ea480207992c60"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/bottom.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/bottom.json"
 hash = "3bb77bd3aa94b4aa8836a6566ba8458b09b0b161f7edbc374ef646560b222fd2"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/top.json"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/top.json"
 hash = "e8e2fe64cd615fa9622bd3a08c89c1f5bc09d94160c8598638a020f5e808863c"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/pack.mcmeta"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/pack.mcmeta"
 hash = "27916b368c5b286971f88d1dfc927800136ce96b97dacf4318d82326576273c8"
 
 [[files]]
-file = "config/openloader/data/Towers_Of_The_Wild_Reworked/pack.png"
+file = "config/yosbr/config/openloader/data/Towers_Of_The_Wild_Reworked/pack.png"
 hash = "1b876da1bb567d6855a2fc522fbed04eb2c5999034bf835778044410e2a28cae"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/effects/lang/en_us.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/effects/lang/en_us.json"
 hash = "60d23eb437b9167e43ca9f2ead4af2b0869d7670874f02bc66dff08208b9da89"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/forgotten_legacies/lang/en_us.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/forgotten_legacies/lang/en_us.json"
 hash = "41ba5f114dfac4f57b2447c12fa7467d72ee657ac43a83cfc0e3480707903ff5"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/autumnal_tundra.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/autumnal_tundra.json"
 hash = "808cf640b0e892f2f555189ac2c97f2018d3df8bd8f59ba2ec3e5a9234ae35f3"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/continental_plateau.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/continental_plateau.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_forest.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_forest.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_grand_glade.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_grand_glade.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_shield.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_shield.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_thicket.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_thicket.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/tradewinds.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/tradewinds.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/wisteria_woods.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/wisteria_woods.json"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict.json"
 hash = "0a0b59413d95f0f39014c0b722a2294ebbd9d62a415166722bc85feda9ce1f67"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict_grass.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict_grass.json"
 hash = "0a0b59413d95f0f39014c0b722a2294ebbd9d62a415166722bc85feda9ce1f67"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ice.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ice.json"
 hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/jungle.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/jungle.json"
 hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean.json"
 hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean_warm.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean_warm.json"
 hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/regular.json"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/regular.json"
 hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png"
 hash = "4b9de07399dec9f9b0830aadd099d8f5e04edaa348e8ae7aec5c77eff7a6284f"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png.mcmeta"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png.mcmeta"
 hash = "91e91a3095a0431aeab618de5e8183c2df9bc552a0f1e7d65f0183faf500e360"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png"
 hash = "64d83e1f0f61aefdc65872e1f3d6553c3e70589aff9040801ff9a1791420e6c7"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png.mcmeta"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png.mcmeta"
 hash = "53ec85677b25d7f3a971c5a16b6d49647a270d735ca196e81d6ad4696095e3b6"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/pack.mcmeta"
+file = "config/yosbr/config/openloader/resources/forgotten_legacies/pack.mcmeta"
 hash = "679c5f4c41f2d159ca5d018ccdc671ca83bcc96b48caeb4b086b6c32225ce504"
 
 [[files]]
-file = "config/potionblender/potion_blender_config.json"
+file = "config/yosbr/config/potionblender/potion_blender_config.json"
 hash = "3a0614b920a9cc0cad99ff7e040ad1307ffa478bcf88f16a8169629a8cb3ae57"
 
 [[files]]
-file = "config/roguelike-dungeons.json"
+file = "config/yosbr/config/puzzle.json"
+hash = "592da77b12a161665aff9e497b797f0d3abc9469b904b7d26ac336f9b5ec081c"
+
+[[files]]
+file = "config/yosbr/config/roguelike-dungeons.json"
 hash = "ccb0bfbdfc7d7d9efd118dbf0897a93e3f7edac8dbf7ef3f5306bb0809623e93"
 
 [[files]]
-file = "config/scorchful.json"
+file = "config/yosbr/config/rrls.toml"
+hash = "cdb8f05b7d1f27000afc234dbf868b163ee97707d6daa2d61353111bb864aec7"
+
+[[files]]
+file = "config/yosbr/config/rrp.properties"
+hash = "b45093156efa7a5a5ecf4fcd7ed64532cd68fac6f7a397346afb4bdd41175de8"
+
+[[files]]
+file = "config/yosbr/config/scorchful.json"
 hash = "6ba4d3d5f6d5c8aff36084c71ba88c3f54cab4b1861eb419ac35fdbe4a45d41f"
 
 [[files]]
-file = "config/seasons.json"
+file = "config/yosbr/config/seasons.json"
 hash = "3d831a2240f176a3eeef2b240d9126e855dabd682285a34dadbc68a52433d935"
 
 [[files]]
-file = "config/spiceoffabric.hjson"
+file = "config/yosbr/config/sodium-extra-options.json"
+hash = "e5cdda2889f152d6cc74df3e2b2014d54300e0f59a69dc7436c8a01147fa6ffb"
+
+[[files]]
+file = "config/yosbr/config/sodium-extra.properties"
+hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
+
+[[files]]
+file = "config/yosbr/config/sodium-mixins.properties"
+hash = "051558518a6f3350fadb1546346d937e7f78f69834a075bf91b59921f151cc26"
+
+[[files]]
+file = "config/yosbr/config/sodium-options.json"
+hash = "c82487042bfc98eb474bd3c9569a72bb0fed4517d7879948cf3c3df77079eb03"
+
+[[files]]
+file = "config/yosbr/config/spiceoffabric.hjson"
 hash = "a33996f4b4695c8b3b1acc1d82ff1515efec8bd4200047f36c4548efda721461"
+
+[[files]]
+file = "config/yosbr/config/zoomify.json"
+hash = "8d61a625f65493f3e4f40f5e49cd0d5405b6e105b2d9c005950f78dbfb2095fa"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "a4e21bdb6c14b12cd603354e683a00e261161a62ee20a3c5dd03b2be841a7754"
 
 [[files]]
 file = "mods/accessories-tc-layer.pw.toml"
@@ -771,6 +915,11 @@ metafile = true
 [[files]]
 file = "mods/amendments.pw.toml"
 hash = "d2ff820d3f64aa84579d914f4241fe13d60de8be0ee9ffa6f58179eae41e2984"
+metafile = true
+
+[[files]]
+file = "mods/animatica.pw.toml"
+hash = "c0fb764563c122328f9ba69e7d27c2b3b2e21fc607782affd6710b943f03fe75"
 metafile = true
 
 [[files]]
@@ -849,6 +998,11 @@ hash = "edcc8507a791e646f981aca81d4d95713743308cca0602258b09389c236cf71b"
 metafile = true
 
 [[files]]
+file = "mods/better-mount-hud.pw.toml"
+hash = "961a423cc427d4c785354239e8e7b251b5575756b1cf85dd1bc85011b47f0fbf"
+metafile = true
+
+[[files]]
 file = "mods/betterend.pw.toml"
 hash = "bd5f853537d50e0b156f5a5cb4ca557771aa0828ccf46b22b31a3aa549d615ed"
 metafile = true
@@ -879,6 +1033,11 @@ hash = "9a9190378ed3f2dcedb262fe971cfb4f1ee2f404f6c68d35970d29d413ed7645"
 metafile = true
 
 [[files]]
+file = "mods/borderless-mining.pw.toml"
+hash = "c49d42cddfb05cf5e4882d5753bd98a525c9a994fda5f49651003e8266b7aa9d"
+metafile = true
+
+[[files]]
 file = "mods/botany-pots.pw.toml"
 hash = "6af7bae5d1f69780156ef96358df2194b68cda58ca65a486bd738a127bb2bd5f"
 metafile = true
@@ -894,6 +1053,11 @@ hash = "45cacebf98b1720caa2f2ea9c7072398b43bb042f91bb8ae10fbe03f4af2fb19"
 metafile = true
 
 [[files]]
+file = "mods/capes.pw.toml"
+hash = "4c712d7ad6d2ddb130b845c3b2c660be7cb7795db21be00b130443730719305e"
+metafile = true
+
+[[files]]
 file = "mods/chalk-colorful-addon.pw.toml"
 hash = "96ddaae016a3fa6eecb88d9e8ad6f0e15dbd856bae9f8380a091b2316b7a9f6b"
 metafile = true
@@ -901,6 +1065,11 @@ metafile = true
 [[files]]
 file = "mods/chalk.pw.toml"
 hash = "6813cfc18a8812f00b3f6a7c5d01a02828b109d8c394f2c1b01bd5960c241120"
+metafile = true
+
+[[files]]
+file = "mods/cit-resewn.pw.toml"
+hash = "6e0f65ee18b813423cc838f9fde4114d0b26b624232990c228372fb06e9e9b40"
 metafile = true
 
 [[files]]
@@ -1009,6 +1178,11 @@ hash = "3cc8bb12a790f3654eb00a0dd984c1b7a4132229fc02ce948d277ca26e083879"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "9a19ad339f15917996d1651abb17370316bbbcdd220b33ab76ce360579ccbe81"
+metafile = true
+
+[[files]]
 file = "mods/dynamicsurroundingsfabric.pw.toml"
 hash = "fe2c08e00f407db274ced454f7eadcbcb0f04f094ac5d8543aafa050184f85b2"
 metafile = true
@@ -1021,6 +1195,11 @@ metafile = true
 [[files]]
 file = "mods/easy-magic.pw.toml"
 hash = "66bfaf23e46a6862f29ad0a95d09ccee0039bfc1f3d5d227956225cdddc0085c"
+metafile = true
+
+[[files]]
+file = "mods/ebe.pw.toml"
+hash = "b8270928d44781b9e59982d376bb3cc0d24089ceebef3c79d3e1e881ba7ece60"
 metafile = true
 
 [[files]]
@@ -1099,8 +1278,18 @@ hash = "1c804c3116518048f19f2d4ab99790a9ec977a6fdcf046dac0bf0aff4381463f"
 metafile = true
 
 [[files]]
+file = "mods/entity-model-features.pw.toml"
+hash = "2beb95d8ff5770b423a562d408305b92c20b873a1d3b56f059d2837ea61fbbe4"
+metafile = true
+
+[[files]]
 file = "mods/entityculling.pw.toml"
 hash = "ca512e9453708c8b4e145e9a24d7b74603ea7d4737f03028c7f1b9f4cdb0bc2d"
+metafile = true
+
+[[files]]
+file = "mods/entitytexturefeatures.pw.toml"
+hash = "1d322f0b3b66bf76ffe5fcee2a60c173f3dfd1a6e0a23d06b6fdb6d5fb290b76"
 metafile = true
 
 [[files]]
@@ -1149,6 +1338,11 @@ hash = "d3806be21cac350030f45d22598308029b3e132702ab8ca403e384db101c33e1"
 metafile = true
 
 [[files]]
+file = "mods/fadeless.pw.toml"
+hash = "bd5311680997fada18e6492a91770fdc0762c718b3109820d67c1b019c2f1bf8"
+metafile = true
+
+[[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
 hash = "5ba12edefb40b883be91fbdedac3e8a25229868d3c7b1a6566700eb4aa814209"
 metafile = true
@@ -1159,13 +1353,13 @@ hash = "4e186b045f50afe1e19198bbd79b6e32219312a7565fd48f077d3c08ffe20996"
 metafile = true
 
 [[files]]
-file = "mods/faux-custom-entity-data.pw.toml"
-hash = "a4da8bc46ad51d30597bd2235add659f0ee49123a7140487de7d127659a87e4b"
+file = "mods/fastquit.pw.toml"
+hash = "26b473edf76a38c7f6f883381b6a42a33eea992501f26c46bae8b6149c86e234"
 metafile = true
 
 [[files]]
-file = "mods/ferrite-core.pw.toml"
-hash = "39a6a39433b1b104bfafafcd60a8171f866daa2ebefffd64df822d0e69288e3a"
+file = "mods/faux-custom-entity-data.pw.toml"
+hash = "a4da8bc46ad51d30597bd2235add659f0ee49123a7140487de7d127659a87e4b"
 metafile = true
 
 [[files]]
@@ -1294,6 +1488,11 @@ hash = "38f42760ce39a313356a3da028525b714bfd996adfae54beb56da090a519e3ac"
 metafile = true
 
 [[files]]
+file = "mods/language-reload.pw.toml"
+hash = "d9c6ff8c1a43172fd52a2b6a6be3f03bb8b739e950b45a39b27043d544b9dd16"
+metafile = true
+
+[[files]]
 file = "mods/lithium.pw.toml"
 hash = "c239c951796882b9c93e649a0dba4f2d95804441faaed707b686381b7a5c67da"
 metafile = true
@@ -1309,6 +1508,11 @@ hash = "57349948012b5568e7eabef3bc3211dd0184d45d36e8e4a8f6624a4edd50cd49"
 metafile = true
 
 [[files]]
+file = "mods/main-menu-credits.pw.toml"
+hash = "2a79f7fb98b7073c926c6f87a93473f5714cf82a2ace7f344e4e2de4a33e0233"
+metafile = true
+
+[[files]]
 file = "mods/majrusz-library.pw.toml"
 hash = "c2e2f7409348534023bdbe5a0ebb8644832a9d24ef728a44ad2ed143df5ce581"
 metafile = true
@@ -1321,6 +1525,16 @@ metafile = true
 [[files]]
 file = "mods/memoryleakfix.pw.toml"
 hash = "3c0945a312aca06a2185b00cb03ae482949b008d72614497148aa2df301af019"
+metafile = true
+
+[[files]]
+file = "mods/mixintrace.pw.toml"
+hash = "b89656eaf7e4404d8d2c5b1e1155aae85a839939f83cab6d1b5e791412ad5f86"
+metafile = true
+
+[[files]]
+file = "mods/modelfix.pw.toml"
+hash = "e78faacb02c5ad86a31ff1178d48c5b231433bb1128584c987ef60224057fb75"
 metafile = true
 
 [[files]]
@@ -1341,6 +1555,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "aee46486a93447554ac74801f21d0e4497605820d2621047c361bfd29eab74ba"
+metafile = true
+
+[[files]]
+file = "mods/morechathistory.pw.toml"
+hash = "1447b2cbf7c1d96fd410f85fdd029c1de4a4f8709d09146e602b6054065e49c0"
 metafile = true
 
 [[files]]
@@ -1391,6 +1610,11 @@ metafile = true
 [[files]]
 file = "mods/nethers-delight-refabricated.pw.toml"
 hash = "daca71df0455767c7b6400c99f76c983b6a55bf50163e954519ce2355b42af35"
+metafile = true
+
+[[files]]
+file = "mods/no-chat-reports.pw.toml"
+hash = "7ca62a9da5c2ec9f0a8bed5394021c959e90077db16b313be44f4c8736f7fbf5"
 metafile = true
 
 [[files]]
@@ -1464,6 +1688,11 @@ hash = "4407cfe2230b77e9c014117744b6389178c3e33dd70cac59f93acee19d05e325"
 metafile = true
 
 [[files]]
+file = "mods/puzzle.pw.toml"
+hash = "a6e087aa1beacb72cbfd77e442c78329b8a3c8af71cd3833078ff4cc7186d64f"
+metafile = true
+
+[[files]]
 file = "mods/puzzles-lib.pw.toml"
 hash = "e67b646a37b34c077b5a99001d22b8eee964320a79c8bb7a83dc25ce851f8457"
 metafile = true
@@ -1471,6 +1700,11 @@ metafile = true
 [[files]]
 file = "mods/ready-player-fun.pw.toml"
 hash = "e9186796df9873ab40648b53fcf78d594338111cb616cede2bde35a81f3755bd"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "0f9916dcded3aac68d56113e9617bbe3db5ec9036bd9bba784bc40a961b0c9f0"
 metafile = true
 
 [[files]]
@@ -1491,6 +1725,11 @@ metafile = true
 [[files]]
 file = "mods/roguelikedungeons.pw.toml"
 hash = "a7caaf5203b0c94349df4f71e284a8630034c13c761b14869cb7023a18e6be4d"
+metafile = true
+
+[[files]]
+file = "mods/rrls.pw.toml"
+hash = "062e145a4c182959dc44f1fe531514191692ed6088ee5b307143a81ec39d9c70"
 metafile = true
 
 [[files]]
@@ -1654,6 +1893,11 @@ hash = "026f2d94c128b6829e0016f7b2a645c8db61af867e7cbc8c5ec1051b0d548b9e"
 metafile = true
 
 [[files]]
+file = "mods/yosbr.pw.toml"
+hash = "6f6334f336a876088431df70e2bba6ac52ca2ddeb73a4880ce88d6954b09af00"
+metafile = true
+
+[[files]]
 file = "mods/yungs-api.pw.toml"
 hash = "034caf58b16e185d8b240dccf5f8e015e47ac3bc35ecace36622e69b6d04e5c1"
 metafile = true
@@ -1704,6 +1948,11 @@ hash = "2a90807ed3a4933463a8fe3590b04a0be73419faa29cd156528a53ab0407282d"
 metafile = true
 
 [[files]]
+file = "mods/zoomify.pw.toml"
+hash = "e74c7b29a9776fa6d00a39ee71e18445c9b273570351a4b891a35b277feaca30"
+metafile = true
+
+[[files]]
 file = "scripts/recipes/create.zs"
 hash = "c84f943d03a9d6d33a8fad915e8be781093ca4125b026c7d31f9e527cd50b2b8"
 
@@ -1713,7 +1962,7 @@ hash = "8e02ab7f91f416f58b49b84d3850791658dca86cd568f824414661ee55de46b4"
 
 [[files]]
 file = "scripts/recipes/immersive_weathering.zs"
-hash = "1c034e8c952329cda2d14ca7186710973a81442332bb213ad53e715d25c37f47"
+hash = "0122a3aa62cbb30f77357e741d7638690f89733b1c62fd7f465b0e8448208b43"
 
 [[files]]
 file = "scripts/recipes/origins.zs"
