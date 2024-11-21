@@ -6,8 +6,11 @@ pack-format = "packwiz:1.1.0"
 [index]
 file = "src/index.toml"
 hash-format = "sha256"
-hash = "82577132a452d4651cbda18c67cd20e34eee4b1c4ac151721a69d8458f7adbca"
+hash = "c3a47cf21c699771aed9efccd030674bf5fbf336ca8fdb85e5538bd0465923df"
 
 [versions]
 fabric = "0.16.5"
 minecraft = "1.20.1"
+
+[options]
+datapack-folder = "src/config/openloader/data"

@@ -54,7 +54,7 @@ hash = "bde2f311650b6f84b5524a5f74515bc4d431c6f388534f890a0b4df2c5daa4de"
 
 [[files]]
 file = "config/immersive_weathering-common.json"
-hash = "7547ee1e00527d3087d8065f797d6193739b009096d141c6cae4f285a7ea04a4"
+hash = "057390659c88f2ee619526dc688d0af39c2c4c3aed5df2b2a32e33b7d9e40e8e"
 
 [[files]]
 file = "config/item_obliterator.json5"
@@ -285,12 +285,16 @@ file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/
 hash = "fa5b6a165f3bfd90c5f865f4f2855a403252b1e3af0aaf4d33d8d6ca72d4fa92"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/nether_spawn.json"
-hash = "e106a74632a8adb1ff7e2ba1f2bd3603629b2e02fa49138b080e20bf3e646bd2"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/powers/paradise_lost_spawn.json"
+hash = "d73e2e881f44b9bc3a699b2ae70c0de3fef5252aad581eeee76d0c06c8d26afa"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/origins/origins/blazeborn.json"
-hash = "993c1df02ba787e77f1923c73953797d207e88d300d3389457771deae450414a"
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/avian.json"
+hash = "f6e1dd2311f8f831974a8a5f3835358865b2089e4cc90091eebdce2fa092169e"
+
+[[files]]
+file = "config/openloader/data/ForgottenLegacies/data/origins/origins/elytrian.json"
+hash = "094ee14279678a94fa9390fa8ac00610ecafcc873231ea1ca407eefa6ec568f0"
 
 [[files]]
 file = "config/openloader/data/ForgottenLegacies/data/origins/origins/enderian.json"
@@ -305,48 +309,312 @@ file = "config/openloader/data/ForgottenLegacies/pack.mcmeta"
 hash = "6c5402276a788c34b10480e2292b4945ed6ecbd6ff8a2e72cd4277cf26dfe12c"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/advancements/root.json"
-hash = "92d94723287b9d12987d8734b779db1608130535de7166d6b4233a1244a3cbfd"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/LICENSE"
+hash = "50b6ba4f704c19d51361a187b2eae5aaf299beddfa0ea8149b057684c1718290"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/badlands/waystone_badlands_tower_top.nbt"
-hash = "4c53f69ea5b201949d359e8c5eaa0e600a9f978cf44235858b32079b4ef4abb5"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/README.md"
+hash = "b6a40f298582a5d15f53af0b9750f12c08f46317fcd9fd5d0b8312fdb1a90271"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/derelict/waystone_derelict_tower_top.nbt"
-hash = "82509578f977ed2294af0c012643a10745f6f6870a435a2372c50e946ff1eee5"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_grass_tower.json"
+hash = "dd15226672ed6ae0898446806ddbef3a8cd75146479555af53507bd4c712ff1c"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/derelict_grass/waystone_derelict_grass_tower_top.nbt"
-hash = "9c8a6d1401a12082d2ca4566dbb71fa27d990d8bc477dd744acaa29f1a1d41ab"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/derelict_tower.json"
+hash = "de95f9850df2f69476e05fc64bc824ad12697542f2fcb2faef99cdbd4a832c64"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/desert/waystone_desert_tower_top.nbt"
-hash = "b738d3c0a83ca85599d32e305d3e8788452b0d95e11ca5152d9c35b94aa2d686"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ice_tower.json"
+hash = "ec10315dfface72b119ba3ee0e3e52d90d3794146d84146083537e9716432f81"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/end/waystone_end_tower_top.nbt"
-hash = "8a4f16afffe3179bf8aea55dec26d8a7b37c9b2b1d800365956ecb73f7292216"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/jungle_tower.json"
+hash = "c28da10d4ecebee2845448d7a66d247afc70d5a7dd882ef59131b580e066af43"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/ice/waystone_ice_tower_top.nbt"
-hash = "54dfa5fe06ec397ebb7addc880e124a111fa03d30778dd9f9687920409493db8"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_tower.json"
+hash = "9b0e73f9c2dc9c23ac5787b3d215bb849292409c252c67d103366b3dcaba0b72"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/jungle/waystone_jungle_tower_top.nbt"
-hash = "e3c23ce8b9b60472e07517dde63a603909874333aef868b7fdb745dda4fd795f"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/ocean_warm_tower.json"
+hash = "3d534898d0cfd26348b5a61b1c60ab73f1cfd6bb8f6b1b9695442a73fbb42dff"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/nether/nether_tower.nbt"
-hash = "f530ea0910e0afa4ce74ccd01e40b2c6ad441608e1d8dda30f392ee125052180"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/regular_tower.json"
+hash = "2deba4c575ec9360b1e436bb995c8284c0dbdab0f83ea4ef27b5b152f495a0eb"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/data/totw_modded/structures/regular/waystone_tower_top.nbt"
-hash = "36d5f251cdd08d4952cd29fda6f7b296cd7f5b429268be1e673f40e2035e0299"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/advancements/root.json"
+hash = "8673610bc47bf35c35cbc045f0a6c221762214bb69ea1ef4f699438685ba1318"
 
 [[files]]
-file = "config/openloader/data/TOTW-Modded-FWaystones-Compat-1.0.1/pack.mcmeta"
-hash = "a615a7f32fdbece636c6fdd2504aaf79c7143712fa15f38930657b31e4b655ae"
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/ocean_tower_chest.json"
+hash = "9367c9f5bdaae084465c7d41cf9ece00944619b49cbb8d7addd9772ed0a2fe07"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/loot_tables/tower_chest.json"
+hash = "306e0402370c075c90813d0c1ed5e1dade4e18260a75e6df2568e3b3ac2e9b01"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_bottom.nbt"
+hash = "5e6b1d3f56358d709f217c02544022042a04cb550ceb4c4b63d3d3b095c048fb"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/derelict_tower_top.nbt"
+hash = "850a38bdbb501c8ea54775d98b28b381b41cb3cbf7c3dcd93dd96b47da1b9d1f"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/fwaystones_derelict_tower_top.nbt"
+hash = "a6d58f4c37b6b396823b93d73d0e18134cd8366005ac7fe35e80a64f483f055b"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict/waystone_derelict_tower_top.nbt"
+hash = "ddce3b96ace04148c418b390346adf0604e78e8844b1929a1a3a0f2a0b4830c8"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_bottom.nbt"
+hash = "9d8e8ac0a25f776fd45230f39e33c74db3267c16a79ab571d3b9b7d035ccae7a"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/derelict_grass_tower_top.nbt"
+hash = "3976a71440f6f1b1f5fdb7a85c35fc4d31c563de3dbb5510cc758b90b4402d60"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/fwaystones_derelict_grass_tower_top.nbt"
+hash = "bf34574074f89234091487d142b7e50c469aea5aabec152375b28b16a5ba7a01"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/derelict_grass/waystone_derelict_grass_tower_top.nbt"
+hash = "c4033fed6746938f26ac41f92dab461d3b3a2d603ce1cdfcc8657cfc9937c4a6"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/fwaystones_ice_tower_top.nbt"
+hash = "e09669653b559111646d1deab686823b1bda4c45ea66115bcbe21e4e95014f8c"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_bottom.nbt"
+hash = "969dc3ab5a65d83642b02224274fad2b6f72baed2183c7b9b1d4f416e7a3f4d8"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/ice_tower_top.nbt"
+hash = "1879dc58521394ac24f860a2bcba5c137c2643b07832b82dc16e19ab54c73974"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ice/waystone_ice_tower_top.nbt"
+hash = "9260d786fb26ef8cd5d57932acede1af24761f87d73b9458b235978554c1ee15"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/fwaystones_jungle_tower_top.nbt"
+hash = "3645df89ffed5bbc87d7e46541beae91b2b301548aad145af8e5ae02950e93a9"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_bottom.nbt"
+hash = "2a6008e00a788d053d6cf2654801c6486cebdffcd616f10096bf94e041639bc5"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/jungle_tower_top.nbt"
+hash = "59cff930681c551e3b1e8dd48f28de6c0323186832461991b1f13629c3179034"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/jungle/waystone_jungle_tower_top.nbt"
+hash = "09ebd1f613cf40b484bc0283a62d852397de0acb5562c18764d384acaae38146"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/fwaystones_ocean_tower_top.nbt"
+hash = "02ea42791a6e620c9b576aa4ec6d47203f40f5ddb5cab9b8159bc93d0671b42e"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_bottom.nbt"
+hash = "c619103d0dbaa736b4882b3fe17a1e6494ac993d83946e592e5052f6f6ff7b85"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/ocean_tower_top.nbt"
+hash = "af73aee116b301f631bc8e833bbd6c604fffd209c2934c0bae567d615829996e"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean/waystone_ocean_tower_top.nbt"
+hash = "1dd9dfc5e377a97689e564e1c581eb178a9542699fc6126f9c51590fee32b7a3"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/fwaystones_ocean_warm_tower_top.nbt"
+hash = "9c4ff4a678e14a6c7c4b42f3adc1d8c4a29a88f2dd48baff5aff4a9935ff04cd"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_bottom.nbt"
+hash = "378cbc27fffedd8050bf99136dbbe4c3772e4556e60fd7905e966cab530b14bd"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/ocean_warm_tower_top.nbt"
+hash = "6a3bd6a1a535372fae1a3cd02b3629e86509ae6ef6bbb8b54d19d45ba2709d2c"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/ocean_warm/waystone_ocean_warm_tower_top.nbt"
+hash = "0cf9e59648415b38da0c5de6e42007f42ca154066cc0b7a5479f1266fc3b7eda"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/fwaystones_regular_tower_top.nbt"
+hash = "8a6b520d87c31cbb7e1537cd4415e7ffe3ecf5b6b67a9434a1678f94ae3e68ae"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_bottom.nbt"
+hash = "0884fe18d24c04c993ba9854be01f273f600ffcaee1a1c442c0cdce6ba02a073"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/regular_tower_top.nbt"
+hash = "a7a0f3c40661cb24cf3b113594a2f774ccd05f292562422c949c1e268bb2fc69"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/structures/regular/waystone_regular_tower_top.nbt"
+hash = "c610713a664b0055b97e943f6a4912d737650c81139e94cd0ae3435b816a9296"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_grass_tower.json"
+hash = "76d1c238c70dde9530be7133fdcfd72ae46e0cf358b39d93aa708f473dd290eb"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/derelict_tower.json"
+hash = "5f511593c4db905acd3a3073457cbadde53e68700eef4f673c846eee3aff2b56"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ice_tower.json"
+hash = "93d968c38a0a0372f8ba8cbac381bf628f071aaefbc7029e77626a7fad00ad13"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/jungle_tower.json"
+hash = "f3c62337a4d5659718d003a403a2d2b72b0bafa0f2d4a93c2685a9163d9b5379"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_tower.json"
+hash = "34431c82962b1ce86de1090974d4eb4d3ca5d1b7eae73a7aa237460d98282efd"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/ocean_warm_tower.json"
+hash = "8b54b5b0344e6af4e5cbbabe9f369f4a34c6376d34fe85a6abed4df751cf198b"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/tags/worldgen/biome/has_structure/regular_tower.json"
+hash = "1e845b3f647c9fd28498b62a0339bf8cd6d74525520f06907203c354cbd0c4f8"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict.json"
+hash = "8fd4cff036adfec35ebd13e2951e916f3e40b66584dcdc3930767fbecc95bacb"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/derelict_grass.json"
+hash = "3595c541c6249b56ecdf31c0961040f281c2ffc59d504737e5aba6f1a5e97d7b"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ice.json"
+hash = "56568ff3048bc12714f5d7e4062787c6df8cfdd5f83cb14df17ce136cbcf36ea"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/jungle.json"
+hash = "39fad2732599183905f5420a0b31dd025ddd752b2cd472b2cc1ae4c7b7d27921"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean.json"
+hash = "f5d802b94e4d7c4ed3636c98a2802f52fba49e0518450afeb6fcefc8d7758938"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/ocean_warm.json"
+hash = "4a86bc4750020a232bbb71bfe94a462382e497b487f532f4faf08d8a1c4e8057"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure/regular.json"
+hash = "030fa9765113dc8fe5aa095e75f98d35d6721059d2bd72dde349af9b52801ecc"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict.json"
+hash = "a7ce2046f6e1b819f68a56d68c544dee73826f20fe378765761e54fe4effd86d"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/derelict_grass.json"
+hash = "949807ede361cfe4b3bc2a399ce8ee931fb089d56d34a646df6a3b8431742223"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ice.json"
+hash = "79a94d6c33267c2015a49735d1ae95febe4c8f6457d62308492320a657068aa5"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/jungle.json"
+hash = "8e22dc0f92895928818408cb57d02de35c06719f5b9378efb3f77119c9acac07"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean.json"
+hash = "17b32021d43cf7b197dab290b8ffc3159a33e14ec260fa8ad8d540252df199d4"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/ocean_warm.json"
+hash = "33de016c9cef9d8ec0cde7a8a97306fe6063e486762573b74abfaecd4d6b7d5c"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/structure_set/regular.json"
+hash = "6fb0b36f0dbd56d5d738e7eea4bd159ccc27aaae952c4575dcaf253454035c2d"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/bottom.json"
+hash = "2ccb03e6a8aed3e8a525fdc2ba4e039f05faa318a56b0b359099084cec2fdbc9"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict/top.json"
+hash = "134c65b521b77051d8887121871e4ad69f44f651a3713f73a06c459ae481830a"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/bottom.json"
+hash = "0657af4f16a17a236f0b6d64231bd7af03ddbb7d8f89eda282ed9d86e5d59cf4"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/derelict_grass/top.json"
+hash = "e8c19500de41a8f26b91900397a0279ccc97820b9f53197f8da197980b7dff32"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/bottom.json"
+hash = "03d6e440d6bb62ef132eb814aeef2008199d97eb15f96f9224ae322b9a842baf"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ice/top.json"
+hash = "78e186592e8d17d51a969750f56d0086d3c933244a77f586a8f526f6ef0a952d"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/bottom.json"
+hash = "ad2f97fb5ae81484870a80f79dbe9e855b84aceee2038057913a96511b9383c5"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/jungle/top.json"
+hash = "5d3d82cc11ae6b65ddd23a77c6ab29bb711d193fd8fc58d24ff1c068fa8fca67"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/bottom.json"
+hash = "e73fe8e1908eff079a56195b13a73f7e08b39593b736b79289f988c5436bc8d0"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean/top.json"
+hash = "055d081cd7f40220986e5aa9bb39e2dbb64b5ac8caaabd31a4aabc8af99a141d"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/bottom.json"
+hash = "75832a05e6462f6f4759b2625a8319dfc3a2cd06914ef64e6237187fbfb9fc67"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/ocean_warm/top.json"
+hash = "b35ec0ba62e3b9440e453563db8171f44af1268d0a3bf35fd4ea480207992c60"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/bottom.json"
+hash = "3bb77bd3aa94b4aa8836a6566ba8458b09b0b161f7edbc374ef646560b222fd2"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/data/totw_reworked/worldgen/template_pool/regular/top.json"
+hash = "e8e2fe64cd615fa9622bd3a08c89c1f5bc09d94160c8598638a020f5e808863c"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/pack.mcmeta"
+hash = "27916b368c5b286971f88d1dfc927800136ce96b97dacf4318d82326576273c8"
+
+[[files]]
+file = "config/openloader/data/Towers_Of_The_Wild_Reworked/pack.png"
+hash = "1b876da1bb567d6855a2fc522fbed04eb2c5999034bf835778044410e2a28cae"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/effects/lang/en_us.json"
@@ -354,7 +622,87 @@ hash = "60d23eb437b9167e43ca9f2ead4af2b0869d7670874f02bc66dff08208b9da89"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/forgotten_legacies/lang/en_us.json"
-hash = "249aaf75177b7a235b79cd0badb84c32df0a1dbaeb6a68791162f5181893427a"
+hash = "41ba5f114dfac4f57b2447c12fa7467d72ee657ac43a83cfc0e3480707903ff5"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/autumnal_tundra.json"
+hash = "808cf640b0e892f2f555189ac2c97f2018d3df8bd8f59ba2ec3e5a9234ae35f3"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/continental_plateau.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_forest.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_grand_glade.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_shield.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_thicket.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/tradewinds.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/wisteria_woods.json"
+hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict.json"
+hash = "0a0b59413d95f0f39014c0b722a2294ebbd9d62a415166722bc85feda9ce1f67"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict_grass.json"
+hash = "0a0b59413d95f0f39014c0b722a2294ebbd9d62a415166722bc85feda9ce1f67"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ice.json"
+hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/jungle.json"
+hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean.json"
+hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/ocean_warm.json"
+hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/regular.json"
+hash = "a9bc08db51c1636a912e1b18c10851ec4e137ba0465f039a9a30d371adba0a6c"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png"
+hash = "4b9de07399dec9f9b0830aadd099d8f5e04edaa348e8ae7aec5c77eff7a6284f"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower.png.mcmeta"
+hash = "91e91a3095a0431aeab618de5e8183c2df9bc552a0f1e7d65f0183faf500e360"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png"
+hash = "64d83e1f0f61aefdc65872e1f3d6553c3e70589aff9040801ff9a1791420e6c7"
+
+[[files]]
+file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/textures/atlas/marker/structure/tower_derelict.png.mcmeta"
+hash = "53ec85677b25d7f3a971c5a16b6d49647a270d735ca196e81d6ad4696095e3b6"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/pack.mcmeta"
@@ -651,6 +999,11 @@ hash = "4ba45966a267b774f5d83442c3c43d740f55e11a910e117e50c046b4f77b5c66"
 metafile = true
 
 [[files]]
+file = "mods/desolation.pw.toml"
+hash = "780a2b327c7816bac3acea551c67585b889ae612e495f94d72afecce07bdbfce"
+metafile = true
+
+[[files]]
 file = "mods/difficulty.pw.toml"
 hash = "3cc8bb12a790f3654eb00a0dd984c1b7a4132229fc02ce948d277ca26e083879"
 metafile = true
@@ -811,6 +1164,11 @@ hash = "a4da8bc46ad51d30597bd2235add659f0ee49123a7140487de7d127659a87e4b"
 metafile = true
 
 [[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "39a6a39433b1b104bfafafcd60a8171f866daa2ebefffd64df822d0e69288e3a"
+metafile = true
+
+[[files]]
 file = "mods/forge-config-api-port.pw.toml"
 hash = "f1dadbb98e8accd56b315598b519c187f5013911369eec3ef8785dccd418166a"
 metafile = true
@@ -961,6 +1319,16 @@ hash = "c46ff8da3736b1de792bce46442d44d3e07cc88a5dc9986964eee579048883cf"
 metafile = true
 
 [[files]]
+file = "mods/memoryleakfix.pw.toml"
+hash = "3c0945a312aca06a2185b00cb03ae482949b008d72614497148aa2df301af019"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "4200aa5f5da6e8eee3eaf057da296b9d72a53b8b0fce66a19cb368d243bfde5d"
+metafile = true
+
+[[files]]
 file = "mods/modmenu.pw.toml"
 hash = "4cd171d3f5f3e1d2948cb1b0062e742a5e85110c9e9a668f9aed5b0cebcb9c97"
 metafile = true
@@ -973,6 +1341,11 @@ metafile = true
 [[files]]
 file = "mods/moonlight.pw.toml"
 hash = "aee46486a93447554ac74801f21d0e4497605820d2621047c361bfd29eab74ba"
+metafile = true
+
+[[files]]
+file = "mods/moreculling.pw.toml"
+hash = "979e6d73369f2e45666e49c387f7f4f9b266df1085d4a7a949039aac461b3c13"
 metafile = true
 
 [[files]]
@@ -1058,6 +1431,11 @@ metafile = true
 [[files]]
 file = "mods/paradise-lost.pw.toml"
 hash = "e5e84f76bb00dd05300a50fea4d538ce322c2117402d6f96e39dcda8582e9d6f"
+metafile = true
+
+[[files]]
+file = "mods/passable-foliage.pw.toml"
+hash = "62fa4c8a51b0ad5af4b5064b1dad5c02269534278a1a23eae241be1fe632e3b1"
 metafile = true
 
 [[files]]
@@ -1183,11 +1561,6 @@ metafile = true
 [[files]]
 file = "mods/surveystones.pw.toml"
 hash = "71231674397cc6e977caef10afa9fdd39be3b09cc0121c5168ffa8c48e65c3b6"
-metafile = true
-
-[[files]]
-file = "mods/tectonic.pw.toml"
-hash = "526b9f0b2d1128862a05ff3ffc5e039a006571e716daff753821e0f5c768a0c2"
 metafile = true
 
 [[files]]
@@ -1340,7 +1713,7 @@ hash = "8e02ab7f91f416f58b49b84d3850791658dca86cd568f824414661ee55de46b4"
 
 [[files]]
 file = "scripts/recipes/immersive_weathering.zs"
-hash = "0122a3aa62cbb30f77357e741d7638690f89733b1c62fd7f465b0e8448208b43"
+hash = "1c034e8c952329cda2d14ca7186710973a81442332bb213ad53e715d25c37f47"
 
 [[files]]
 file = "scripts/recipes/origins.zs"
@@ -1349,3 +1722,8 @@ hash = "854c594b6bc557d1477863bc1bbd7569f22f5dc1099bb859f736479f616c2b0b"
 [[files]]
 file = "scripts/tags.zs"
 hash = "3d7d784f069588ac160cd63ecbbb07f56f51fd7983feb2d9bd45a0f0227f6ab2"
+
+[[files]]
+file = "src/config/openloader/data/towers-of-the-wild-reworked.pw.toml"
+hash = "917bf3631b19beda09206198dece45456b69fcbef06a0d57dc311885acbab00a"
+metafile = true
