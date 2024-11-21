@@ -41,6 +41,30 @@ file = "config/yosbr/config/animatica.properties"
 hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
 
 [[files]]
+file = "config/yosbr/config/bclib/biomes.json"
+hash = "e31ef59faee81b0cff9506c0b4137f6473f68ca469d2319203bc3ca50eed6d13"
+
+[[files]]
+file = "config/yosbr/config/bclib/cache.json"
+hash = "66a151dbf2123ba09e0ec7c3aade37066dc98c153b692b20df7844c5a44c60b3"
+
+[[files]]
+file = "config/yosbr/config/bclib/client.json"
+hash = "ac12976e3e553da18c3ead6ad833f1215fcf90f0647653b66128ea25f92af598"
+
+[[files]]
+file = "config/yosbr/config/bclib/generator.json"
+hash = "218542dbc05094a216da6161849a631c4fd770cf5364395d521e15e00240e0bf"
+
+[[files]]
+file = "config/yosbr/config/bclib/main.json"
+hash = "6c374c2361f59dbbace6322200613773ec01d5fb6e8fb70ac5d89463e3631f05"
+
+[[files]]
+file = "config/yosbr/config/bclib/server.json"
+hash = "a747a0bb0548ef3b677671e5e60ac931bb2a45c212bfdb9a8b180cddb068ee87"
+
+[[files]]
 file = "config/yosbr/config/beansbackpacks-client.json5"
 hash = "fd9c6e1ea0de05c223016c8885ddd84370c325328387f560154b8860db174b2d"
 
@@ -151,6 +175,10 @@ hash = "e17f3d5cd782ba5c76d2a5d809b52fc73b39f948d8002e246b36d28b9fe4ff75"
 [[files]]
 file = "config/yosbr/config/item_obliterator.json5"
 hash = "794340a8834dbefee76ab17887388b5bf0db3af6a2f8dc2d1ea525ce10b9e4c9"
+
+[[files]]
+file = "config/yosbr/config/lambdynlights.toml"
+hash = "326ec0c840e65aedf5c6048ea6016d551be38cf23f692949e105a4a388ad8be7"
 
 [[files]]
 file = "config/yosbr/config/languagereload.json"
@@ -1048,6 +1076,11 @@ hash = "b20210f17bc213817187edf8d1d6adfaa52e4d13ef9bf74339ae202264cc8150"
 metafile = true
 
 [[files]]
+file = "mods/c2me-fabric.pw.toml"
+hash = "7bdc3d711b404db28144992cba4c9da51f0fc1bff483e9ef7ba9a28e256677fa"
+metafile = true
+
+[[files]]
 file = "mods/cadmus.pw.toml"
 hash = "45cacebf98b1720caa2f2ea9c7072398b43bb042f91bb8ae10fbe03f4af2fb19"
 metafile = true
@@ -1488,6 +1521,11 @@ hash = "38f42760ce39a313356a3da028525b714bfd996adfae54beb56da090a519e3ac"
 metafile = true
 
 [[files]]
+file = "mods/lambdynamiclights.pw.toml"
+hash = "a626674fc1092afe5ccc6cbf4856c09119e42395494f1c3862eed2ab17da0221"
+metafile = true
+
+[[files]]
 file = "mods/language-reload.pw.toml"
 hash = "d9c6ff8c1a43172fd52a2b6a6be3f03bb8b739e950b45a39b27043d544b9dd16"
 metafile = true
@@ -1753,11 +1791,6 @@ hash = "874f5768abbe3f25079f6579a8d067f1efc1b94956fbea19810636426c7b5095"
 metafile = true
 
 [[files]]
-file = "mods/sodium-dynamic-lights.pw.toml"
-hash = "a5b3156251b4b05f72628b844e084fcf59060b4f4bcd56bc8a8534133009b1ec"
-metafile = true
-
-[[files]]
 file = "mods/sodium.pw.toml"
 hash = "245530bdbb5c4127a1286f3722778d71e478194a8dcee89388c8fd247b4a57da"
 metafile = true
@@ -1860,11 +1893,6 @@ metafile = true
 [[files]]
 file = "mods/visual-workbench.pw.toml"
 hash = "a7f4c9db27e6d88dff443299ba7b04418f17a60316678b14719c767194b43ff3"
-metafile = true
-
-[[files]]
-file = "mods/wakes.pw.toml"
-hash = "2c27fa315f6a06c0c56b12151417d5b3c2f6f1a551b881ffa3a54f010c63956c"
 metafile = true
 
 [[files]]
