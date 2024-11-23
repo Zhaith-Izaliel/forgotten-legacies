@@ -97,6 +97,14 @@ file = "config/item_obliterator.json5"
 hash = "794340a8834dbefee76ab17887388b5bf0db3af6a2f8dc2d1ea525ce10b9e4c9"
 
 [[files]]
+file = "config/kiwi-client.yaml"
+hash = "e0a767a9b1075355577677e925441ffcb01dac90af0672d801d252a5987b1230"
+
+[[files]]
+file = "config/kiwi-common.yaml"
+hash = "1488107dd37c8f05131e65c5ad9adda7b674b08a8c0d639752d53b7926db2282"
+
+[[files]]
 file = "config/languagereload.json"
 hash = "bee05c21d9f168d042c14507805f30214577f4e41e43155af606d58031ad8837"
 
@@ -110,7 +118,7 @@ hash = "d7435276b71f9ed4a49da3c06ec54004ba8b1ed46f3c32ea3a000737507d3e7b"
 
 [[files]]
 file = "config/modernfix-mixins.properties"
-hash = "0dbcb21702a88175e55db600a452ec85e7652f5851c6c3faec7194c0804f4446"
+hash = "8cd4365bc331b1ba45691ec7e4a72b3439517efde91d6df239a03871ceeb546b"
 
 [[files]]
 file = "config/modpack-update-checker-info.txt"
@@ -1063,11 +1071,6 @@ hash = "a1c94db18b2c206b3573e5614109ce23409ce2e667d6671dcaf82bef54124eed"
 metafile = true
 
 [[files]]
-file = "mods/custom-default-world-preset.pw.toml"
-hash = "52e72cf93d46f5067ec17827617029d52f13afe9b4b1de3871f74b3f70358cc1"
-metafile = true
-
-[[files]]
 file = "mods/desolation.pw.toml"
 hash = "780a2b327c7816bac3acea551c67585b889ae612e495f94d72afecce07bdbfce"
 metafile = true
@@ -1190,6 +1193,11 @@ metafile = true
 [[files]]
 file = "mods/expanded-storage.pw.toml"
 hash = "34cae8159356aa6257340c0cfa0e4f13df5ed1d9f58eb50e68062a5a4e39de88"
+metafile = true
+
+[[files]]
+file = "mods/extended-drawers.pw.toml"
+hash = "06859e85abd86899e44b38c090d53f5804550aca2a23924fbb6bb1867d0b859a"
 metafile = true
 
 [[files]]
@@ -1660,11 +1668,6 @@ metafile = true
 [[files]]
 file = "mods/stitched-leather.pw.toml"
 hash = "71cc40b2c2cf30f2ca2b23a6c89da2d32fc7f542b52994790c6a57e284aaf964"
-metafile = true
-
-[[files]]
-file = "mods/storagedrawers.pw.toml"
-hash = "b1311bbbd37e76e14bc0df887e05927fc9e8ec35cdd426ce1d4ba545aa7caac9"
 metafile = true
 
 [[files]]

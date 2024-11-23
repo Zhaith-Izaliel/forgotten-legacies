@@ -1,14 +1,7 @@
 {
   "textures": {
-    "peak": {
-      "antique_atlas:biome/highland/slopes/snowy/snow_cliffs": 4,
-      "antique_atlas:biome/highland/peaks/stony/smooth_mountains": 2
-    },
-    "high": [
-      "antique_atlas:biome/highland/peaks/stony/smooth_mountains"
-    ],
-    "mid": [
-      "antique_atlas:biome/highland/peaks/stony/smooth_mountains"
-    ]
+    "antique_atlas:biome/flatland/plains/snowy/snow_3": 3,
+    "antique_atlas:biome/flatland/plains/snowy/snow_2": 4,
+    "antique_atlas:biome/flatland/plains/snowy/snow_pine_sparse_1": 1
   }
 }
