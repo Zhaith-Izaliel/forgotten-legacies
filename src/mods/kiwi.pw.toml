@@ -1,13 +1,13 @@
 name = "Kiwi 🥝"
-filename = "Kiwi-1.20.1-Fabric-11.8.26.jar"
+filename = "Kiwi-1.20.1-Fabric-11.8.27.jar"
 side = "both"
 
 [download]
-url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/lhlLIEoV/Kiwi-1.20.1-Fabric-11.8.26.jar"
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/e0ANOFVW/Kiwi-1.20.1-Fabric-11.8.27.jar"
 hash-format = "sha1"
-hash = "ac74b152870b4eda766355b0fdacaad027c122da"
+hash = "3903f1ddb23c1c8fee6826bdab38d2328c840b64"
 
 [update]
 [update.modrinth]
 mod-id = "ufdDoWPd"
-version = "lhlLIEoV"
+version = "e0ANOFVW"
