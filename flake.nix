@@ -2,7 +2,7 @@
   description = "Flake for developping in Enigmatic Legacy.";
 
   inputs = {
-    nixpkgs.url = "github:nixos/nixpkgs?ref=nixos-unstable";
+    nixpkgs.url = "github:nixos/nixpkgs/nixos-24.11";
   };
 
   outputs = inputs @ {flake-parts, ...}:

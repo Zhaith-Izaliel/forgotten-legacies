@@ -686,39 +686,39 @@ hash = "41ba5f114dfac4f57b2447c12fa7467d72ee657ac43a83cfc0e3480707903ff5"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/autumnal_tundra.json"
-hash = "808cf640b0e892f2f555189ac2c97f2018d3df8bd8f59ba2ec3e5a9234ae35f3"
+hash = "2fc6169c0a9cf7f899baa5fb9b843b90789888adbdcacd4a43fe6c6c7f4549ee"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/continental_plateau.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "5ad683cc88357b240fd02d39c885750ae7382eaa3cc5447485b789228ce91b38"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "3b2a54eab29d129a31f68c7d4d464f9b8a808dcbb60e7d1d5f0591e1869d288f"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_forest.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "7bdd91872defd77dd8c6184eec7dffcf36f26b2a550d096ae0613ec4f0aa5e6e"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_grand_glade.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "cfe248fe7a33cb6ffb7e81f3b6a0d0ce245a2c1a6ec3d7b2cc7844c74e367a58"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_shield.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "bd1c7b9c5eeaa74a5d738a25c24ad14a5d4e2a13df9797da033deaf7b1d28bc3"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/highlands_thicket.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "2f306035a295cb08aba20e1d85b011a0604da42ec012ed4595a1b4367ee0b652"
 
 [[files]]
-file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/tradewinds.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/tradewinds.json.bak"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/paradise_lost/atlas/biome/wisteria_woods.json"
-hash = "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+hash = "05b56ba562fdbbd2797d6f689fd50620224f597a39ff211db4402786ae964dcb"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/totw_reworked/atlas/structure/start/derelict.json"
@@ -948,11 +948,6 @@ metafile = true
 [[files]]
 file = "mods/bookshelf-lib.pw.toml"
 hash = "9a9190378ed3f2dcedb262fe971cfb4f1ee2f404f6c68d35970d29d413ed7645"
-metafile = true
-
-[[files]]
-file = "mods/borderless-mining.pw.toml"
-hash = "c49d42cddfb05cf5e4882d5753bd98a525c9a994fda5f49651003e8266b7aa9d"
 metafile = true
 
 [[files]]
