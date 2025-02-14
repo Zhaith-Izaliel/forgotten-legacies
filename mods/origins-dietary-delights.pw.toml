@@ -1,0 +1,13 @@
+name = "Overgrown's Origins: Dietary Delights"
+filename = "origins-dietary-delights-1.9.2.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/BVkoXkly/versions/x7xgHrFI/origins-dietary-delights-1.9.2.jar"
+hash-format = "sha1"
+hash = "461e6a40d4e8baaff417ba5cbf4f5165a4652ad8"
+
+[update]
+[update.modrinth]
+mod-id = "BVkoXkly"
+version = "x7xgHrFI"

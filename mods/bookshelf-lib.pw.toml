@@ -1,0 +1,13 @@
+name = "Bookshelf"
+filename = "bookshelf-fabric-1.21.1-21.1.48.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/uy4Cnpcm/versions/82mLegPK/bookshelf-fabric-1.21.1-21.1.48.jar"
+hash-format = "sha1"
+hash = "d4a7ddd32e66b6fc9d3c41d66bfca36aee040038"
+
+[update]
+[update.modrinth]
+mod-id = "uy4Cnpcm"
+version = "82mLegPK"

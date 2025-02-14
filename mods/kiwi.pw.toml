@@ -1,0 +1,13 @@
+name = "Kiwi 🥝"
+filename = "Kiwi-1.21-Fabric-15.1.4.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/ufdDoWPd/versions/LzP2xOQB/Kiwi-1.21-Fabric-15.1.4.jar"
+hash-format = "sha1"
+hash = "13de663e0756567e1cd40c515653b99a62e14398"
+
+[update]
+[update.modrinth]
+mod-id = "ufdDoWPd"
+version = "LzP2xOQB"

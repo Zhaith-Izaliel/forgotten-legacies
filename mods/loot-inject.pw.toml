@@ -1,0 +1,13 @@
+name = "Loot Inject"
+filename = "LootInject-1.3.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/h95BQaog/versions/6Msg2SsT/LootInject-1.3.jar"
+hash-format = "sha1"
+hash = "1ddb45dc1ee55a8e3a4b2b0b5087531138f21d2d"
+
+[update]
+[update.modrinth]
+mod-id = "h95BQaog"
+version = "6Msg2SsT"

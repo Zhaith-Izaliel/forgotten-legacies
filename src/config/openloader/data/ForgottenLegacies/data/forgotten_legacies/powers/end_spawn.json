@@ -1,6 +1,0 @@
-{
-  "type": "origins:modify_player_spawn",
-  "dimension": "minecraft:the_end",
-  "structure": "betterend:eternal_portal",
-  "spawn_strategy": "center"
-}

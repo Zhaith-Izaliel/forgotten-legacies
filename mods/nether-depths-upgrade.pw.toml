@@ -1,0 +1,13 @@
+name = "Nether Depths Upgrade"
+filename = "netherdepthsupgrade-fabric-3.1.8-1.21.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/vI1QKJro/versions/Ms80KqaO/netherdepthsupgrade-fabric-3.1.8-1.21.jar"
+hash-format = "sha1"
+hash = "9d6b6442cc7ad2a14a35f605c981b1061a9e9761"
+
+[update]
+[update.modrinth]
+mod-id = "vI1QKJro"
+version = "Ms80KqaO"

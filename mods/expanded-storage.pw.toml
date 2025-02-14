@@ -1,0 +1,13 @@
+name = "Expanded Storage"
+filename = "expandedstorage-fabric-1.21.1-14.2.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/jCCPlP3c/versions/fWVccU2S/expandedstorage-fabric-1.21.1-14.2.0.jar"
+hash-format = "sha1"
+hash = "4142256b00e93bb12d84227ed28266f02178c1b8"
+
+[update]
+[update.modrinth]
+mod-id = "jCCPlP3c"
+version = "fWVccU2S"

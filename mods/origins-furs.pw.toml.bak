@@ -1,0 +1,13 @@
+name = "Origin Furs"
+filename = "originfur-1.0.11-maybeworks.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/T0alwZVT/versions/L6lVd5H8/originfur-1.0.11-maybeworks.jar"
+hash-format = "sha1"
+hash = "5b5de31793f72ab5c7ce39a70a5a4cac09ff1d63"
+
+[update]
+[update.modrinth]
+mod-id = "T0alwZVT"
+version = "L6lVd5H8"

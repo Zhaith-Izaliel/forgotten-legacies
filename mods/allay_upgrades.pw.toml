@@ -1,0 +1,13 @@
+name = "Allay Upgrades"
+filename = "allay_upgrades-2.3.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/I4llzeMO/versions/kpBYB0Xo/allay_upgrades-2.3.jar"
+hash-format = "sha1"
+hash = "2a2b844270740a74974a2f42ebf76a40c190cf5d"
+
+[update]
+[update.modrinth]
+mod-id = "I4llzeMO"
+version = "kpBYB0Xo"

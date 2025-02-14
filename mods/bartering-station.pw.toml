@@ -1,0 +1,13 @@
+name = "Bartering Station"
+filename = "BarteringStation-v21.1.0-1.21.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/EOig9U0j/versions/pxuwney2/BarteringStation-v21.1.0-1.21.1-Fabric.jar"
+hash-format = "sha1"
+hash = "ace9d5f1d5ed4565be5e12a889e39c9ba0646d2a"
+
+[update]
+[update.modrinth]
+mod-id = "EOig9U0j"
+version = "pxuwney2"

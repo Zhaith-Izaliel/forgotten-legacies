@@ -1,0 +1,4 @@
+.direnv
+flake.nix
+flake.lock
+.envrc
