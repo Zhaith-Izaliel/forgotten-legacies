@@ -1,17 +1,7 @@
 {
   "_comment": "Additional effect descriptions",
-  "effect.minecraft.levitation.desc": "Slowly lifts up you.",
-  "effect.minecraft.wither.desc": "Decays health over time.",
-  "effect.minecraft.resistance.desc": "Reduces damage taken.",
-  "effect.minecraft.glowing.desc": "Show the affected entity through walls.",
-  "effect.minecraft.absorption.desc": "Increases max health.",
-  "effect.minecraft.nausea.desc": "Distorts the view.",
-  "effect.minecraft.hunger.desc": "Drains food.",
-  "effect.minecraft.saturation.desc": "Adds food saturation.",
-  "effect.minecraft.dolphins_grace.desc": "Increases swim speed.",
-  "effect.minecraft.darkness.desc": "Reduces the view distance, engulffing it in darkness.",
-  "effect.betterend.end_veil.desc": "Allows to look Endermen in the eyes.",
   "effect.hwr.water_resistance.desc": "Gives immunity to water based damages.",
+  "effect.netherdepthsupgrade.lava_vision": "Allows to see further under lava.",
   "effect.farmersdelight.comfort.desc": "Maintains natural regeneration even if you're too hungry to do so.",
-  "effect.farmersdelight.nourishment.desc": "Prevents losing hunger or saturation.",
+  "effect.farmersdelight.nourishment.desc": "Prevents losing hunger or saturation."
 }

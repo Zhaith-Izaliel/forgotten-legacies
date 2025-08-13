@@ -1,0 +1,13 @@
+name = "Mob Armor Trims"
+filename = "mob_armor_trims-2.4.4+1.21-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/hHVaPgFK/versions/11UjIZvm/mob_armor_trims-2.4.4%2B1.21-fabric.jar"
+hash-format = "sha1"
+hash = "c7e20958face1b3c2fc06685418ee7d9fbfbb857"
+
+[update]
+[update.modrinth]
+mod-id = "hHVaPgFK"
+version = "11UjIZvm"

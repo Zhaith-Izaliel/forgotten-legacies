@@ -1,0 +1,13 @@
+name = "Distracting Trims"
+filename = "distractingtrims-fabric-1.21.1-21.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/xQU6E1ee/versions/Ec8SZtTM/distractingtrims-fabric-1.21.1-21.1.1.jar"
+hash-format = "sha1"
+hash = "9389606dbf8ddbfb51db8d406eb78e4538c6655f"
+
+[update]
+[update.modrinth]
+mod-id = "xQU6E1ee"
+version = "Ec8SZtTM"

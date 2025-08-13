@@ -1,0 +1,13 @@
+name = "Better End Cities Vanilla"
+filename = "betterendcities-vanilla-1.21.1.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/FEChYs43/versions/mRLcEU5B/betterendcities-vanilla-1.21.1.jar"
+hash-format = "sha1"
+hash = "ad699dcf28b9ccbf8be0723ac1c9df1f09826db6"
+
+[update]
+[update.modrinth]
+mod-id = "FEChYs43"
+version = "mRLcEU5B"

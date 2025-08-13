@@ -1,0 +1,13 @@
+name = "Quicker Copper"
+filename = "quicker_copper-v1.1.0+mc1.21.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/RJt9fuP7/versions/NI7ggXuS/quicker_copper-v1.1.0%2Bmc1.21.jar"
+hash-format = "sha1"
+hash = "bb5217f911a35d83fc7fbe67cf35750065b7fe83"
+
+[update]
+[update.modrinth]
+mod-id = "RJt9fuP7"
+version = "NI7ggXuS"

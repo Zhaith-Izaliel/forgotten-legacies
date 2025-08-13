@@ -1,0 +1,13 @@
+name = "Upgraded Mobs"
+filename = "upgraded-mobs-1.4.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/iaFWBDP2/versions/pIl7Bbfy/upgraded-mobs-1.4.0.jar"
+hash-format = "sha1"
+hash = "ca2ce85d549ef4ea0cd4bbc2ce596e81c23ca17e"
+
+[update]
+[update.modrinth]
+mod-id = "iaFWBDP2"
+version = "pIl7Bbfy"

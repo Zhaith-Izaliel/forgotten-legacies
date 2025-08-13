@@ -1,0 +1,13 @@
+name = "Nether Weather"
+filename = "netherweather-1.1.1.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/XrxtjryC/versions/dKdh61TL/netherweather-1.1.1.jar"
+hash-format = "sha1"
+hash = "8f6411d547bfccf220027f78387c4ec42c6ca186"
+
+[update]
+[update.modrinth]
+mod-id = "XrxtjryC"
+version = "dKdh61TL"

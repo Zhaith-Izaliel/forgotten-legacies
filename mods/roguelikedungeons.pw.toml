@@ -1,0 +1,13 @@
+name = "Roguelike Dungeons"
+filename = "RoguelikeDungeons-2.0.8-1.21-fabric.jar"
+side = "server"
+
+[download]
+url = "https://cdn.modrinth.com/data/MFpvbNGE/versions/v0qI49QE/RoguelikeDungeons-2.0.8-1.21-fabric.jar"
+hash-format = "sha1"
+hash = "4fce5177db333b4ae7bb72967af263c89fa56cb5"
+
+[update]
+[update.modrinth]
+mod-id = "MFpvbNGE"
+version = "v0qI49QE"

@@ -65,10 +65,6 @@ file = "config/languagereload.json"
 hash = "bee05c21d9f168d042c14507805f30214577f4e41e43155af606d58031ad8837"
 
 [[files]]
-file = "config/loot-patcher.json"
-hash = "510e3197065189b5c5bd7257022a358d2c2a2c0edffa1b8d16d4c84f968b4840"
-
-[[files]]
 file = "config/modelfix-client.json"
 hash = "d7435276b71f9ed4a49da3c06ec54004ba8b1ed46f3c32ea3a000737507d3e7b"
 
@@ -85,112 +81,21 @@ file = "config/openloader/advanced_options.json"
 hash = "2ee7700b88371d21265000c50ef149c42863fd22e0ecbb5dc6af78fd7493fee8"
 
 [[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/lab.json"
-hash = "debaf4183029676cbbbd6d1faf4f56df67f921c237f117a9a1ea7a1f451ad5d0"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/library.json"
-hash = "4c985374e358f77a70c19a38b2577045878fc63952b094ef11c8a1fdc212958d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/pharaoh_hidden.json"
-hash = "4436c7c5befaf869412c95bb3290662899e926681c5a986cb017bae1f4db972d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/statue.json"
-hash = "d1fb831e53db63a40b05b2c83613a15ab2f8d07553a77c63628356b021e3bbb2"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdeserttemples/chests/tomb_pharaoh.json"
-hash = "a2319530c05cffab679a6163da693cd388008923d7a24ce24f9494adf160c6b3"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/common.json"
-hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/skeleton_dungeon/chests/middle.json"
-hash = "6c8a84392a29d1748dff661e27237bad75b29a680d20a0f2090c238adcc8dd6b"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_dungeon/chests/loot_piles.json"
-hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/small_nether_dungeon/chests/common.json"
-hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/spider_dungeon/chests/egg_room.json"
-hash = "fcb48bd51f5c7518f0bf6add9df7ca752ac99dbd8798d332536c2e2c060eab69"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/common.json"
-hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/special.json"
-hash = "351cb412a2f4298aa2831b4d79e9e531978c9f9292e9dddf6dba8568374776a7"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterdungeons/zombie_dungeon/chests/tombstone.json"
-hash = "4a0985ce7808017dc9a3fbf8ba2600c69290b48e5b872045e1f1b3aa499ffb96"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/obsidian.json"
-hash = "e65479f3e910d26cc0a780c53f0b90d4ae0b43b58cf27c181c1a8fa0c40820e3"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterfortresses/chests/worship.json"
-hash = "aee15a645f5d1cd3bedfb2f66f4f8f320579b69fe1fc7a8490192c450ad9879f"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterjungletemples/chests/treasure.json"
-hash = "c9e71014db18a73da4bc3a4bc67fc0e6dc41d9649398900a0fa3868c87b93f14"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/ghast_hive.json"
-hash = "7f384839bb0af4becc5f1a83e004e75b1f39a356d2db88720e7ea6f9615325ab"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/library.json"
-hash = "f0671ecbce1f63ef91ccb9db9e89ccb99c7f796e396463c880606fd4d5551b1d"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower.json"
-hash = "96d28d99f4dbbd709bc0c58570423ae4cf0cf8f0d846cfdab6a0a75b133fe27c"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betternether/chests/wither_tower_bonus.json"
-hash = "fe134f8ffd095d30d2c36b47d01fcb9d329014cd625b45212868835610b3dba9"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betteroceanmonuments/chests/upper_side_chamber.json"
-hash = "e6d096f00e55badf4b01a186a60fadad3a1f659b6e9c5b18b7aec4c1078f6f0b"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/betterwitchhuts/chests/hut_0.json"
-hash = "be1ff9cee1e83b65d8cd5fe637b0dc96d654c1d3f6f5f84423813d858d097bea"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/igloo.json"
-hash = "63c1c0df44aa27c96dff699f87dfde3da4c5fea9cb072410c281385750dcab99"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/mage/treasure.json"
-hash = "ad1c1d1bcf3c7e7e2ce5ae8a1300759620296248dc2477f6481cc2b69efcbd7a"
-
-[[files]]
-file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/loot_tables/terralith/ruin/glacial/main_cs.json"
-hash = "fd4bea9de074be5520b5f70ccf8050b58dfc260d540db6a2600549b3da8a644a"
+file = "config/openloader/data/ForgottenLegacies/data/forgotten_legacies/recipe/orb_of_origins.json"
+hash = "1b5a9baaf31679825a74645c271918fd92face9a5f810c6649d7f8922db9e146"
 
 [[files]]
 file = "config/openloader/data/ForgottenLegacies/pack.mcmeta"
-hash = "6c5402276a788c34b10480e2292b4945ed6ecbd6ff8a2e72cd4277cf26dfe12c"
+hash = "369299e2ed761327d52a5238336d56def7e5750d4ebaf8ddc2f2d8597cb66857"
+
+[[files]]
+file = "config/openloader/data/stellarity-x-nullscape.pw.toml"
+hash = "ce17e6651637b08218e2ae112aa020a0a7463adc995a2477ef44f458caac58ff"
+metafile = true
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/assets/effects/lang/en_us.json"
-hash = "a7a5cd5840514205fe9f033e05cc50f228cd9314a84bab8e9778a996ccf14e45"
+hash = "ee96d68e66fc763862ca4492a61e32930179a554292eec20da157d13ef962f15"
 
 [[files]]
 file = "config/openloader/resources/forgotten_legacies/pack.mcmeta"
@@ -244,7 +149,7 @@ metafile = true
 
 [[files]]
 file = "mods/balm.pw.toml"
-hash = "2555c1b447cfe16fc84ef7903861f0bafeefacfc98f1f242807a20bfbcd86ffe"
+hash = "a676ddeb2121287ef26280602759d7a3c294cdf5222b4b84ead2552bc849d545"
 metafile = true
 
 [[files]]
@@ -253,33 +158,13 @@ hash = "accf77139b35f55ed2334661bba9e864390a7e0e552bb6db35cb24dcccae603d"
 metafile = true
 
 [[files]]
-file = "mods/bclib.pw.toml"
-hash = "04658b2af1dcf1669a6b73522dbf2076078a6bbb0f84c379d74051b7a4ebc79b"
-metafile = true
-
-[[files]]
 file = "mods/beautify-refabricated.pw.toml"
 hash = "cb66bc22bd01274e05c601d022ab843302e92d15b615a03468055bfc47e7395f"
 metafile = true
 
 [[files]]
-file = "mods/better-archeology.pw.toml"
-hash = "3109362c20b8ba58f41ef63e7a3b1a1b8318698e3f0cc5f7f7236414eb0a1eec"
-metafile = true
-
-[[files]]
-file = "mods/betterend.pw.toml"
-hash = "bd3718cc882f4cff9723fcb35e29da709990ca8c95263ff4a25b0c6647c73cc2"
-metafile = true
-
-[[files]]
-file = "mods/betternether.pw.toml"
-hash = "c0a884ef09f92652009524ea530eb8583cb02f3ce2eeaa3dcafee04bffdcdf58"
-metafile = true
-
-[[files]]
-file = "mods/biomes-o-plenty.pw.toml"
-hash = "20cbf302c5b2adaa649bad8240d0b595fbb524cf7aed3a1c7cad4f746755e00e"
+file = "mods/better-end-cities-base.pw.toml"
+hash = "724f15a6ee6537231e19914699ce24021dcfcafb95f0e18b2cc359d5b73a9c9a"
 metafile = true
 
 [[files]]
@@ -298,6 +183,11 @@ hash = "3e56f78cdc51b7389fd165b15cfa7bf786a4dbeb320075451465bd4807a7256f"
 metafile = true
 
 [[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "3b4182d5fd25e524f21b8d3197267adb5237599ac15daed23411e17b6e27073c"
+metafile = true
+
+[[files]]
 file = "mods/chalk-colorful-addon.pw.toml"
 hash = "96ddaae016a3fa6eecb88d9e8ad6f0e15dbd856bae9f8380a091b2316b7a9f6b"
 metafile = true
@@ -305,6 +195,11 @@ metafile = true
 [[files]]
 file = "mods/chalk.pw.toml"
 hash = "bbe5d6df64b955d640649457ee434637b2050c7bf969ef3e7ec252679691a7eb"
+metafile = true
+
+[[files]]
+file = "mods/chickensshed.pw.toml"
+hash = "159d79a41fcf92cb77a6efbf0520e28f7f95b914d770eced2b9476904225776e"
 metafile = true
 
 [[files]]
@@ -343,8 +238,8 @@ hash = "d1986e571ac5d65f6ded9e4ddf5bf0037f50ab250be509db1f9ba713a2a6ed68"
 metafile = true
 
 [[files]]
-file = "mods/cristel-lib.pw.toml"
-hash = "f318c9fe77057e9bfce4871a297a973d1b5d5ec493f311e7cb7937937ad0c95f"
+file = "mods/distracting-trims.pw.toml"
+hash = "47443ac11c6d167af8b95afb47e91203c351803505233565928955f8e1028818"
 metafile = true
 
 [[files]]
@@ -398,21 +293,6 @@ hash = "a3b665ea456c15a385a77709c4a94011fb0edcd444f97060d14ce8d72debf547"
 metafile = true
 
 [[files]]
-file = "mods/end-respawn-anchor.pw.toml"
-hash = "51d4dc39112492a3f2492293401e725d5413b08f02062350d4d0664f3ac7f2fd"
-metafile = true
-
-[[files]]
-file = "mods/endrem.pw.toml"
-hash = "50fa668eec0cb0be90d796715ae9ba136bf331b8fbd3302956a06d970a581698"
-metafile = true
-
-[[files]]
-file = "mods/ends-delight.pw.toml"
-hash = "14a9e1a5641232d5a9c4a1bb8a6e65b9c03f4b20bfe936383d0b9aa45bad53e1"
-metafile = true
-
-[[files]]
 file = "mods/enhanced-allays-creepermeyt.pw.toml"
 hash = "9f47ba2a13914514f0bb7e6d4ce8b22abf2bab8210fad3f59c240855237cdd41"
 metafile = true
@@ -420,11 +300,6 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "85582a4b019912c5f590f4f51adede57d5a12e83dd5eb07e4d5a93d9b24cf821"
-metafile = true
-
-[[files]]
-file = "mods/every-compat.pw.toml"
-hash = "841a99259b02f73b60c1fc0001c17f3e7a0064b4a9e7712e4b6f6c30047b3b7b"
 metafile = true
 
 [[files]]
@@ -453,6 +328,11 @@ hash = "6b14f368ddb6825f3eac3802755f34394faa14928cc006294b0d4dc4683fac20"
 metafile = true
 
 [[files]]
+file = "mods/fabric-seasons-terralith-compat.pw.toml"
+hash = "7c8572547d6e71b653018c3350daec54010442cba9f9517a4252bf3b8d3ecd3d"
+metafile = true
+
+[[files]]
 file = "mods/fabric-seasons.pw.toml"
 hash = "7922d24ccb10655ecc8c8d732bca15f0dec682b5c3d567db3f69f1404b85fbf5"
 metafile = true
@@ -464,7 +344,7 @@ metafile = true
 
 [[files]]
 file = "mods/farmers-delight-refabricated.pw.toml"
-hash = "5abc8217cff7d5a8e33c2be8932f005b98c98f182e0941eedf1225eeeb3cd2cc"
+hash = "3a848afc39d7578cbc8d225df2c7c061c3c3ac205be9711035c8565f71d9ce58"
 metafile = true
 
 [[files]]
@@ -498,6 +378,11 @@ hash = "122cc89dfa876b679eee39e9744e6aefa1a743519a2ce459dde5030ffd93ac10"
 metafile = true
 
 [[files]]
+file = "mods/frozenlib.pw.toml"
+hash = "a73893063f4bf6c541c06a84ebef761f63d2cb31f3fac3ea1f4c455c4865b5d7"
+metafile = true
+
+[[files]]
 file = "mods/fwaystones.pw.toml"
 hash = "441cff497c5902f5edf251399d92a6bc72024205a82828d0364b510062755034"
 metafile = true
@@ -513,11 +398,6 @@ hash = "afa516c65cdb2a6fec89788b29bb1f5f5750c50d108b6c39c236abc58ff8b057"
 metafile = true
 
 [[files]]
-file = "mods/glitchcore.pw.toml"
-hash = "52345ebb3005a84237949ed6edba48818f0ffa4435c9984a1853b867c2edb862"
-metafile = true
-
-[[files]]
 file = "mods/iceberg.pw.toml"
 hash = "a057772b4efe7895d4eece7a191f2153fb91bdd2f46d8cb721d39c0d4e4ae090"
 metafile = true
@@ -528,13 +408,13 @@ hash = "5cb0258fa683003042aacc0ac651287d760e45a700348f29e595aec2506cc00a"
 metafile = true
 
 [[files]]
-file = "mods/immersive-lanterns.pw.toml"
-hash = "e5f3f3751108efb34f69b7a68dceadf2939a5c59f6aa25e6843221cd3b28fe38"
+file = "mods/immersive-snow.pw.toml"
+hash = "2f1c66507ba65fec6c277eccff93d2bac5397ce0d164a608f112a5fd40ce6ba1"
 metafile = true
 
 [[files]]
-file = "mods/immersive-snow.pw.toml"
-hash = "2f1c66507ba65fec6c277eccff93d2bac5397ce0d164a608f112a5fd40ce6ba1"
+file = "mods/incendium.pw.toml"
+hash = "c1945e477f4a6e6bfac1fd65718052014c4743fb36a36c84a9abbe2438a34449"
 metafile = true
 
 [[files]]
@@ -588,13 +468,23 @@ hash = "65879a3ac71a0de799a52bb3fcb4c75e505393e0b25f67e415f59fa8b1926db9"
 metafile = true
 
 [[files]]
-file = "mods/loot-inject.pw.toml"
-hash = "e13794be3fedee6bc851c10010aa9af5c574d505958890c0efa9957d77ea8e36"
+file = "mods/mes-moogs-end-structures.pw.toml"
+hash = "eb7cdc291229c25d46dab08792eae852bae743f4b7ae416e6867740f841f9246"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "4e5ece344fead5d0aef6a4285458334f48766789df6dfb09963f622ac654dfba"
 metafile = true
 
 [[files]]
 file = "mods/mixintrace.pw.toml"
 hash = "b89656eaf7e4404d8d2c5b1e1155aae85a839939f83cab6d1b5e791412ad5f86"
+metafile = true
+
+[[files]]
+file = "mods/mob-armor-trims.pw.toml"
+hash = "f023a1f55354bfdd8091d2be29f40b1ef02543a8208cebb53fa34f66e2d7395c"
 metafile = true
 
 [[files]]
@@ -614,17 +504,22 @@ metafile = true
 
 [[files]]
 file = "mods/moonlight.pw.toml"
-hash = "3c9187d58b115f64662e6ecd4b2f8f4b2ae100d71440b61a34c1e9d35131d2ab"
+hash = "f62b1703a77e97d1cce332e1b3d517ac00382b991bb4b2378f67746164cb75af"
+metafile = true
+
+[[files]]
+file = "mods/mooshroom-tweaks.pw.toml"
+hash = "8b8cf794f6ae2ac81ec390db4d28bec46bf7a8f1b701bb6735d7b7146b078cec"
+metafile = true
+
+[[files]]
+file = "mods/more-mobs.pw.toml"
+hash = "d145de458656e554b173e8f30311938fe4db8ccf3045540e8a7bf7b615e76913"
 metafile = true
 
 [[files]]
 file = "mods/moreculling.pw.toml"
 hash = "4fd5671eb8156292bc41e13be08b841ccb0c040d91cba6783a1b6561833f2a34"
-metafile = true
-
-[[files]]
-file = "mods/my-nethers-delight-refabricated.pw.toml"
-hash = "90317b6dca23210f235389a4998aa67c4c761d3613d40b2bc0600e3e0a802749"
 metafile = true
 
 [[files]]
@@ -638,6 +533,11 @@ hash = "798a43192f616b04957e01e787c7f375ccbd741ca8392e83d7f248a6f159e68a"
 metafile = true
 
 [[files]]
+file = "mods/netherweather.pw.toml"
+hash = "a6b2128678904b3f02e0aae4b6a56a630cfe3a00e6cb65c90e562aa1f31850cd"
+metafile = true
+
+[[files]]
 file = "mods/noisium.pw.toml"
 hash = "85984b4af80646c0d92388512daeb1ef5404ec76b83fd0958103b3b38e98fff1"
 metafile = true
@@ -645,6 +545,11 @@ metafile = true
 [[files]]
 file = "mods/nullscape.pw.toml"
 hash = "ba27bd9b6dac77d7c57a998bd1764172cc9ce6c4356720632733a795d899f4db"
+metafile = true
+
+[[files]]
+file = "mods/omnicut-better-wood-stone-cutter.pw.toml"
+hash = "e800ee1c91ac979cec7055111584da387b51cb4be42e7124e4fe61aeb3e6ae05"
 metafile = true
 
 [[files]]
@@ -697,6 +602,11 @@ hash = "fb3a7a71f99a1a16ab75e1ffaf8634dcc94189da065c6cc98628fad9c4fb1f68"
 metafile = true
 
 [[files]]
+file = "mods/quicker-copper.pw.toml"
+hash = "304800bab653949af985fa1ca3ca7cdb871a04a30b86110d262249d606fd337a"
+metafile = true
+
+[[files]]
 file = "mods/ready-player-fun.pw.toml"
 hash = "45496e8879099035e5646a85bd57d4e58e84a9d367e749ee66ccedadaba51326"
 metafile = true
@@ -729,6 +639,11 @@ metafile = true
 [[files]]
 file = "mods/respawning-shulkers.pw.toml"
 hash = "7c77bbf4995a070e06cd2da0e171034edddf150d41d3d62065b12b75f11d7c3c"
+metafile = true
+
+[[files]]
+file = "mods/roguelikedungeons.pw.toml"
+hash = "92c73f1bb6239e39a37781aebc1998f052e0ac7cc07fff72f13aa6f748e51d6b"
 metafile = true
 
 [[files]]
@@ -772,8 +687,8 @@ hash = "a2e13f5e10b9757b2d4d319299c9975c87f50d460b5cf7f8d4f66da34d453e62"
 metafile = true
 
 [[files]]
-file = "mods/supermartijn642s-config-lib.pw.toml"
-hash = "a694429e03e20de9d94ddfe3964321ad981c16008f449789ee9ebb1c5c4470bc"
+file = "mods/stellarity.pw.toml"
+hash = "1ad39a2abddf368789026633c855abd0e4f408a2463382bcfa4b4ad12dcb6133"
 metafile = true
 
 [[files]]
@@ -792,11 +707,6 @@ hash = "1143f51e1bab2075190330ed6c86d5036c6706cb1a76df3a80108bc9edef63ef"
 metafile = true
 
 [[files]]
-file = "mods/terrablender.pw.toml"
-hash = "52fe561d29125d391795de8e7a9d240674d3eb3ba5675aca264b8c0e66d22c50"
-metafile = true
-
-[[files]]
 file = "mods/terralith.pw.toml"
 hash = "ff412b6f34c86715af5dff154bfcedb7cb5e7b28e77ab9b21abcd42bfae9ca80"
 metafile = true
@@ -804,11 +714,6 @@ metafile = true
 [[files]]
 file = "mods/threadtweak.pw.toml"
 hash = "aa9b0a592e0c8cd791e1194455a8569667d5a3f1e8b52a60bef79052474a0db8"
-metafile = true
-
-[[files]]
-file = "mods/tool-trims.pw.toml"
-hash = "7c7c73cdb6c30a6729a7ea06cbafe76fb0a222e7690e2613b1e1b23e3405b108"
 metafile = true
 
 [[files]]
@@ -824,6 +729,11 @@ metafile = true
 [[files]]
 file = "mods/universal-graves.pw.toml"
 hash = "0ed54b1edcc610d683565b957af9921940c7e913160b2c88c108959f4056ac8e"
+metafile = true
+
+[[files]]
+file = "mods/upgraded-mobs.pw.toml"
+hash = "249589335ab9f4008e84bc4ace4c8739ecf1276fe348ff1a6b86d70df58fb397"
 metafile = true
 
 [[files]]
@@ -844,11 +754,6 @@ metafile = true
 [[files]]
 file = "mods/whats-that-slot.pw.toml"
 hash = "8b26ae2979f6d7c326dfd3f9f866ed3bb2b65a3aa743056f96a8e092efce684a"
-metafile = true
-
-[[files]]
-file = "mods/worldweaver.pw.toml"
-hash = "91195be1b38d66cf028420212ef1426564e1e2f02da598d0054e6108c2ba92c1"
 metafile = true
 
 [[files]]
@@ -889,11 +794,6 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-ocean-monuments.pw.toml"
 hash = "1a4c115ce16216cb6f8458f5c72dfee5657cb990847b3afb7f28e2ed2f41ef91"
-metafile = true
-
-[[files]]
-file = "mods/yungs-better-strongholds.pw.toml"
-hash = "b42be4f6432114634883856b034435ac4638629e8e790af879435534f9af3b5f"
 metafile = true
 
 [[files]]
